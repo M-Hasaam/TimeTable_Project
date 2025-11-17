@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-17 11:10:58 UTC",
-    "local_time_pkt": "2025-11-17 04:10:58 PM PKT"
+    "last_updated_utc": "2025-11-17 12:24:20 UTC",
+    "local_time_pkt": "2025-11-17 05:24:20 PM PKT"
   },
   "BS": {
     "AI": {
@@ -11002,10 +11002,10 @@
                   "location": "D-404",
                   "sub_Section": null,
                   "info": [
-                    "Cancelled"
+                    "ReSchedule"
                   ],
                   "detailed": {
-                    "Text": "Automata (CS-E) Cancelled",
+                    "Text": "Automata (CS-E) ReSch",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-404",
                     "TimeIntervals": [
@@ -21751,42 +21751,6 @@
                   }
                 }
               ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "02:30",
-                  "AM_PM": "PM",
-                  "value": 870
-                },
-                "end": {
-                  "text": "05:15",
-                  "AM_PM": "PM",
-                  "value": 1035
-                }
-              },
-              "classes": [
-                {
-                  "name": "DB Lab",
-                  "type": "Lab",
-                  "location": "Rawal 3 (B-232)",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "DB Lab (CY-A)ReSch",
-                    "CourseBatch": "BS CY (2023)",
-                    "RoomName": "Rawal 3 (B-232)",
-                    "TimeIntervals": [
-                      {
-                        "text": "02:30-05:15",
-                        "AM_PM": "PM"
-                      }
-                    ]
-                  }
-                }
-              ]
             }
           ]
         },
@@ -21992,42 +21956,6 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "02:30",
-                  "AM_PM": "PM",
-                  "value": 870
-                },
-                "end": {
-                  "text": "05:15",
-                  "AM_PM": "PM",
-                  "value": 1035
-                }
-              },
-              "classes": [
-                {
-                  "name": "DB Lab",
-                  "type": "Lab",
-                  "location": "Rawal 3 (B-232)",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "DB Lab (CY-B)ReSch",
-                    "CourseBatch": "BS CY (2023)",
-                    "RoomName": "Rawal 3 (B-232)",
-                    "TimeIntervals": [
-                      {
-                        "text": "02:30-05:15",
-                        "AM_PM": "PM"
                       }
                     ]
                   }
