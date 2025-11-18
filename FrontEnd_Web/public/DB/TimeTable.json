@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-18 05:12:41 UTC",
-    "local_time_pkt": "2025-11-18 10:12:41 AM PKT"
+    "last_updated_utc": "2025-11-18 06:18:45 UTC",
+    "local_time_pkt": "2025-11-18 11:18:45 AM PKT"
   },
   "BS": {
     "AI": {
@@ -463,6 +463,78 @@
             {
               "time": {
                 "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Adv AI",
+                  "type": "Class",
+                  "location": "C-304",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Adv AI (AI-A)ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "C-304",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "03:55",
+                  "AM_PM": "PM",
+                  "value": 955
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "Adv AI",
+                  "type": "Class",
+                  "location": "C-304",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Adv AI (AI-A)ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "C-304",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:55-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
                   "text": "05:20",
                   "AM_PM": "PM",
                   "value": 1040
@@ -479,11 +551,9 @@
                   "type": "Class",
                   "location": "D-304",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Adv AI (AI-A)Cancelled",
+                    "Text": "Adv AI (AI-A)",
                     "CourseBatch": "BS CS (2022)",
                     "RoomName": "D-304",
                     "TimeIntervals": [
@@ -515,11 +585,9 @@
                   "type": "Class",
                   "location": "D-304",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Adv AI (AI-A)Cancelled",
+                    "Text": "Adv AI (AI-A)",
                     "CourseBatch": "BS CS (2022)",
                     "RoomName": "D-304",
                     "TimeIntervals": [
@@ -11536,6 +11604,44 @@
                       {
                         "text": "11:30-02:15",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "Comp Net Lab",
+                  "type": "Lab",
+                  "location": "A-Mehran 1",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Comp Net Lab (CS-F)ReSch",
+                    "CourseBatch": "BS CS (2023)",
+                    "RoomName": "A-Mehran 1",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-05:15",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -25359,6 +25465,42 @@
                   }
                 }
               ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Comp Net",
+                  "type": "Class",
+                  "location": "D-501",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Comp Net (DS-A)ReSch",
+                    "CourseBatch": "BS DS (2022)",
+                    "RoomName": "D-501",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ]
         },
@@ -33098,6 +33240,44 @@
                     "Text": "Data St (SE-A)",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-407",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "Prob & Stats",
+                  "type": "Class",
+                  "location": "C-403",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Prob & Stats (SE-A) ReSch",
+                    "CourseBatch": "BS SE (2024)",
+                    "RoomName": "C-403",
                     "TimeIntervals": [
                       {
                         "text": "11:30-12:50",
@@ -45390,40 +45570,6 @@
                       "TimeIntervals": [
                         {
                           "text": "10:00-11:20",
-                          "AM_PM": "AM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "11:30",
-                    "AM_PM": "AM",
-                    "value": 690
-                  },
-                  "end": {
-                    "text": "12:50",
-                    "AM_PM": "PM",
-                    "value": 770
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "FYP/Thesis Evaluations",
-                    "type": "Class",
-                    "location": "C-403",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "FYP/Thesis Evaluations",
-                      "CourseBatch": "",
-                      "RoomName": "C-403",
-                      "TimeIntervals": [
-                        {
-                          "text": "11:30-12:50",
                           "AM_PM": "AM"
                         }
                       ]
