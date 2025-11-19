@@ -5,6 +5,7 @@ function StepSelection({ label, value, options, onChange }) {
     <div className="flex flex-col items-center w-full">
       <label className="font-semibold text-blue-300 mb-2 text-base md:text-lg">
         {label}
+        
       </label>
 
       <div className="flex flex-wrap justify-center gap-4">
