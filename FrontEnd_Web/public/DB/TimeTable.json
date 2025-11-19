@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-19 12:24:27 UTC",
-    "local_time_pkt": "2025-11-19 05:24:27 PM PKT"
+    "last_updated_utc": "2025-11-19 13:26:38 UTC",
+    "local_time_pkt": "2025-11-19 06:26:38 PM PKT"
   },
   "BS": {
     "AI": {
@@ -15145,9 +15145,11 @@
                   "type": "Class",
                   "location": "D-303",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Discrete (CS-F)",
+                    "Text": "Discrete (CS-F)Cancelled",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-303",
                     "TimeIntervals": [
