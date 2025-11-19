@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-19 13:26:38 UTC",
-    "local_time_pkt": "2025-11-19 06:26:38 PM PKT"
+    "last_updated_utc": "2025-11-19 14:12:19 UTC",
+    "local_time_pkt": "2025-11-19 07:12:19 PM PKT"
   },
   "BS": {
     "AI": {
@@ -6293,6 +6293,42 @@
             {
               "time": {
                 "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "MLOPs",
+                  "type": "Class",
+                  "location": "C-402",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "MLOPs (CS-A, G-1) ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "C-402",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
                   "text": "10:00",
                   "AM_PM": "AM",
                   "value": 600
@@ -7272,6 +7308,42 @@
             }
           ],
           "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "MLOPs",
+                  "type": "Class",
+                  "location": "C-309",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "MLOPs (CS-B, G-1) ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "C-309",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "time": {
                 "start": {
