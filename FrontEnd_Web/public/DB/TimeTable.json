@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-20 03:38:51 UTC",
-    "local_time_pkt": "2025-11-20 08:38:51 AM PKT"
+    "last_updated_utc": "2025-11-20 04:14:43 UTC",
+    "local_time_pkt": "2025-11-20 09:14:43 AM PKT"
   },
   "BS": {
     "AI": {
@@ -15853,7 +15853,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Func Eng (CS-A) 11:30-01:15",
+                    "Text": "Func Eng (CS-A) 11:30-01:15Extended till 02:20",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-302",
                     "TimeIntervals": [
@@ -17495,7 +17495,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Func Eng (CS-D) 02:30-04:15",
+                    "Text": "Func Eng (CS-D) 02:30-04:15Extended till 05:15",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-304",
                     "TimeIntervals": [
@@ -18027,7 +18027,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Func Eng (CS-E) 02:30-04:15",
+                    "Text": "Func Eng (CS-E) 02:30-04:15Extended till 05:15",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-301",
                     "TimeIntervals": [
@@ -18465,7 +18465,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Func Eng (CS-F) 11:30-01:15",
+                    "Text": "Func Eng (CS-F) 11:30-01:15Extended till 02:20",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-307",
                     "TimeIntervals": [
@@ -46899,6 +46899,40 @@
               }
             ],
             "Thursday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "D-505",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-505",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
               {
                 "time": {
                   "start": {
