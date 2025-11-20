@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-20 02:26:55 UTC",
-    "local_time_pkt": "2025-11-20 07:26:55 AM PKT"
+    "last_updated_utc": "2025-11-20 03:38:51 UTC",
+    "local_time_pkt": "2025-11-20 08:38:51 AM PKT"
   },
   "BS": {
     "AI": {
@@ -34973,9 +34973,11 @@
                   "type": "Class",
                   "location": "C-401",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Discrete (SE-A)",
+                    "Text": "Discrete (SE-A)Cancelled",
                     "CourseBatch": "BS SE (2025)",
                     "RoomName": "C-401",
                     "TimeIntervals": [
@@ -35471,9 +35473,11 @@
                   "type": "Class",
                   "location": "C-402",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Discrete (SE-B)",
+                    "Text": "Discrete (SE-B)Cancelled",
                     "CourseBatch": "BS SE (2025)",
                     "RoomName": "C-402",
                     "TimeIntervals": [
