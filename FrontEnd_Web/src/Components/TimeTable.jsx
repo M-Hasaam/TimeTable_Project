@@ -486,7 +486,7 @@ const FASTTimetable = () => {
                         : "bg-slate-800 border-slate-700 hover:bg-slate-700"
                     }`}
                   >
-                    <div className="flex justify-between items-center gap-1 ">
+                    <div className="flex justify-between items-center ">
                       <div className="text-blue-300 font-semibold">
                         {cls.start} - {cls.end}
                       </div>
