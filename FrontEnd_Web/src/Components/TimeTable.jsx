@@ -486,12 +486,12 @@ const FASTTimetable = () => {
                         : "bg-slate-800 border-slate-700 hover:bg-slate-700"
                     }`}
                   >
-                    <div className="flex justify-between items-center ">
+                    <div className="flex justify-between items-center gap-x-0.5 ">
                       <div className="text-blue-300 font-semibold">
                         {cls.start} - {cls.end}
                       </div>
                       {isHighlighted && (
-                        <span className="bg-white text-blue-600 text-xs font-bold px-2 py-0.5 rounded-full">
+                        <span className="bg-white text-blue-600 text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap md:text-xs text-[10px]">
                           {isCurrent ? "CURRENT" : "UP NEXT"}
                         </span>
                       )}
