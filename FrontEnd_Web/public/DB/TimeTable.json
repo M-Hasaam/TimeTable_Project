@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-20 11:11:14 UTC",
-    "local_time_pkt": "2025-11-20 04:11:14 PM PKT"
+    "last_updated_utc": "2025-11-20 12:24:12 UTC",
+    "local_time_pkt": "2025-11-20 05:24:12 PM PKT"
   },
   "BS": {
     "AI": {
@@ -24703,6 +24703,80 @@
               ]
             },
             "B2": {
+              "Tuesday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "02:30",
+                      "AM_PM": "PM",
+                      "value": 870
+                    },
+                    "end": {
+                      "text": "03:50",
+                      "AM_PM": "PM",
+                      "value": 950
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-310",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CY-B2) ReSch",
+                        "CourseBatch": "BS CY (2025)",
+                        "RoomName": "C-310",
+                        "TimeIntervals": [
+                          {
+                            "text": "02:30-03:50",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "time": {
+                    "start": {
+                      "text": "03:55",
+                      "AM_PM": "PM",
+                      "value": 955
+                    },
+                    "end": {
+                      "text": "05:15",
+                      "AM_PM": "PM",
+                      "value": 1035
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-310",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CY-B2) ReSch",
+                        "CourseBatch": "BS CY (2025)",
+                        "RoomName": "C-310",
+                        "TimeIntervals": [
+                          {
+                            "text": "03:55-05:15",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ],
               "Wednesday": [
                 {
                   "time": {
@@ -24738,85 +24812,83 @@
                     }
                   ]
                 }
+              ],
+              "Friday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "08:30",
+                      "AM_PM": "AM",
+                      "value": 510
+                    },
+                    "end": {
+                      "text": "09:50",
+                      "AM_PM": "AM",
+                      "value": 590
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-403",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CY-B2)  ReSch",
+                        "CourseBatch": "BS CY (2025)",
+                        "RoomName": "C-403",
+                        "TimeIntervals": [
+                          {
+                            "text": "08:30-09:50",
+                            "AM_PM": "AM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "time": {
+                    "start": {
+                      "text": "10:00",
+                      "AM_PM": "AM",
+                      "value": 600
+                    },
+                    "end": {
+                      "text": "11:20",
+                      "AM_PM": "AM",
+                      "value": 680
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-403",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CY-B2)  ReSch",
+                        "CourseBatch": "BS CY (2025)",
+                        "RoomName": "C-403",
+                        "TimeIntervals": [
+                          {
+                            "text": "10:00-11:20",
+                            "AM_PM": "AM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
               ]
             }
           }
-        },
-        "B2 & C2": {
-          "Friday": [
-            {
-              "time": {
-                "start": {
-                  "text": "08:30",
-                  "AM_PM": "AM",
-                  "value": 510
-                },
-                "end": {
-                  "text": "09:50",
-                  "AM_PM": "AM",
-                  "value": 590
-                }
-              },
-              "classes": [
-                {
-                  "name": "Func Eng Lab",
-                  "type": "Lab",
-                  "location": "C-403",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "Func Eng Lab (CY-B2 & C2) ReSch",
-                    "CourseBatch": "BS CY (2025)",
-                    "RoomName": "C-403",
-                    "TimeIntervals": [
-                      {
-                        "text": "08:30-09:50",
-                        "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "10:00",
-                  "AM_PM": "AM",
-                  "value": 600
-                },
-                "end": {
-                  "text": "11:20",
-                  "AM_PM": "AM",
-                  "value": 680
-                }
-              },
-              "classes": [
-                {
-                  "name": "Func Eng Lab",
-                  "type": "Lab",
-                  "location": "C-403",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "Func Eng Lab (CY-B2 & C2) ReSch",
-                    "CourseBatch": "BS CY (2025)",
-                    "RoomName": "C-403",
-                    "TimeIntervals": [
-                      {
-                        "text": "10:00-11:20",
-                        "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ]
         },
         "C": {
           "Monday": [
@@ -25387,41 +25459,7 @@
               ]
             },
             "C2": {
-              "Thursday": [
-                {
-                  "time": {
-                    "start": {
-                      "text": "01:00",
-                      "AM_PM": "PM",
-                      "value": 780
-                    },
-                    "end": {
-                      "text": "02:20",
-                      "AM_PM": "PM",
-                      "value": 860
-                    }
-                  },
-                  "classes": [
-                    {
-                      "name": "Func Eng Lab",
-                      "type": "Lab",
-                      "location": "D-506",
-                      "sub_Section": null,
-                      "info": [],
-                      "detailed": {
-                        "Text": "Func Eng Lab (CY-C2)",
-                        "CourseBatch": "BS CY (2025)",
-                        "RoomName": "D-506",
-                        "TimeIntervals": [
-                          {
-                            "text": "01:00-02:20",
-                            "AM_PM": "PM"
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                },
+              "Monday": [
                 {
                   "time": {
                     "start": {
@@ -25439,13 +25477,15 @@
                     {
                       "name": "Func Eng Lab",
                       "type": "Lab",
-                      "location": "D-506",
+                      "location": "C-308",
                       "sub_Section": null,
-                      "info": [],
+                      "info": [
+                        "ReSchedule"
+                      ],
                       "detailed": {
-                        "Text": "Func Eng Lab (CY-C2)",
+                        "Text": "Func Eng Lab (CY-C2) ReSch",
                         "CourseBatch": "BS CY (2025)",
-                        "RoomName": "D-506",
+                        "RoomName": "C-308",
                         "TimeIntervals": [
                           {
                             "text": "02:30-03:50",
@@ -25459,14 +25499,52 @@
                 {
                   "time": {
                     "start": {
-                      "text": "01:00",
+                      "text": "03:55",
                       "AM_PM": "PM",
-                      "value": 780
+                      "value": 955
                     },
                     "end": {
-                      "text": "04:00",
+                      "text": "05:15",
                       "AM_PM": "PM",
-                      "value": 960
+                      "value": 1035
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-308",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CY-C2) ReSch",
+                        "CourseBatch": "BS CY (2025)",
+                        "RoomName": "C-308",
+                        "TimeIntervals": [
+                          {
+                            "text": "03:55-05:15",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ],
+              "Thursday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "02:30",
+                      "AM_PM": "PM",
+                      "value": 870
+                    },
+                    "end": {
+                      "text": "05:15",
+                      "AM_PM": "PM",
+                      "value": 1035
                     }
                   },
                   "classes": [
@@ -25477,12 +25555,12 @@
                       "sub_Section": null,
                       "info": [],
                       "detailed": {
-                        "Text": "Func Eng Lab (CY-C2) D-506 ( 01:00-04:00)",
+                        "Text": "Func Eng Lab (CY-C2)",
                         "CourseBatch": "BS CY (2025)",
                         "RoomName": "A-CALL-1",
                         "TimeIntervals": [
                           {
-                            "text": "01:00-04:00",
+                            "text": "02:30-05:15",
                             "AM_PM": "PM"
                           }
                         ]
@@ -32773,11 +32851,9 @@
                   "type": "Class",
                   "location": "C-405",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "S/w Qual Engg (SE-B)Cancelled",
+                    "Text": "S/w Qual Engg (SE-B)",
                     "CourseBatch": "BS SE (2023)",
                     "RoomName": "C-405",
                     "TimeIntervals": [
