@@ -215,7 +215,7 @@ const FASTTimetable = () => {
   const loadTimetableData = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch("DB/TimeTable2.json?v=" + Date.now());
+      const response = await fetch("DB/TimeTable.json?v=" + Date.now());
       const data = await response.json();
       setTimetableData(data);
 
