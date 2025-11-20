@@ -163,7 +163,14 @@ function FormSection({
   );
 }
 
-function TimetableSection({ isLoading, renderTimetable, day, setDay }) {
+function TimetableSection({
+  isLoading,
+  renderTimetable,
+  day,
+  setDay,
+  autoMode,
+  setAutoMode,
+}) {
   const days = [
     "Monday",
     "Tuesday",
@@ -173,26 +180,59 @@ function TimetableSection({ isLoading, renderTimetable, day, setDay }) {
     "Whole Week",
   ];
 
+  const handleDayChange = (value) => {
+    if (value === "Auto") {
+      setAutoMode(true);
+    } else {
+      setAutoMode(false);
+      setDay(value);
+    }
+  };
+
   return (
-    <div className="bg-gradient-to-r from-slate-800 to-slate-700 rounded-2xl shadow-2xl border border-slate-600 overflow-hidden">
-      <div className="flex justify-center items-center p-6 border-b border-slate-700 bg-slate-800">
-        <label className="font-semibold text-blue-300 mr-3">View Day:</label>
-        <select
-          value={day}
-          onChange={(e) => setDay(e.target.value)}
-          className="p-3 rounded-lg bg-slate-700 text-white border border-slate-600 hover:border-blue-400 transition-all duration-200"
+    <div className="bg-gradient-to-r from-slate-800 to-slate-700 rounded-2xl shadow-2xl border border-slate-600 overflow-hidden py-6 px-1 md:px-6">
+      <label className="font-semibold text-blue-300 mb-3 block mx-8">
+        View Day:
+      </label>
+      <div className="flex flex-wrap gap-2 mx-6">
+        {/* Auto button */}
+        <button
+          onClick={() => handleDayChange("Auto")}
+          className={`px-4 py-2 rounded-full font-semibold transition ${
+            autoMode
+              ? "bg-blue-900 text-white"
+              : "bg-slate-700 text-slate-300 hover:bg-blue-400 hover:text-white"
+          }`}
         >
-          {days.map((d) => (
-            <option key={d} value={d}>
-              {d}
-            </option>
-          ))}
-        </select>
+          Auto
+        </button>
+
+        {/* Day buttons */}
+        {days.map((d, idx) => {
+          // Short names for mobile
+          const shortNames = ["Mon", "Tues", "Wed", "Thurs", "Fri", "All"];
+          return (
+            <button
+              key={d}
+              onClick={() => handleDayChange(d)}
+              className={`px-4 py-2 rounded-full font-semibold transition ${
+                !autoMode && day === d
+                  ? "bg-blue-900 text-white"
+                  : "bg-slate-700 text-slate-300 hover:bg-blue-400 hover:text-white"
+              }`}
+            >
+              {/* Full name on md and above */}
+              <span className="hidden md:inline">{d}</span>
+              {/* Short name on mobile */}
+              <span className="inline md:hidden">{shortNames[idx]}</span>
+            </button>
+          );
+        })}
       </div>
 
       {isLoading ? (
         <div className="flex flex-col items-center justify-center p-12 text-center">
-          <div className="w-16 h-16 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mb-6"></div>
+          <div className="w-16 h-16 border-4 border-blue-900 border-t-transparent rounded-full animate-spin mb-6"></div>
           <p className="text-slate-300 text-xl">Loading timetable data...</p>
         </div>
       ) : (
@@ -211,7 +251,10 @@ const FASTTimetable = () => {
   const [section, setSection] = useState("");
   const [day, setDay] = useState("");
   const [lastUpdated, setLastUpdated] = useState("");
+  const [autoMode, setAutoMode] = useState(true);
+  const [highlightedClass, setHighlightedClass] = useState(null);
 
+  // Load timetable
   const loadTimetableData = async () => {
     setIsLoading(true);
     try {
@@ -220,13 +263,11 @@ const FASTTimetable = () => {
       setTimetableData(data);
 
       const localTime = data?.Update?.local_time_pkt || "";
-
       const formatDateTime = (datetimeStr) => {
         const parts = datetimeStr.split(" ");
         const datePart = parts[0];
         const timePart = parts[1] || "";
         const ampm = parts[2] || "";
-
         const [year, month, day] = datePart.split("-").map(Number);
         const months = [
           "Jan",
@@ -243,18 +284,14 @@ const FASTTimetable = () => {
           "Dec",
         ];
         const formattedDate = `${day}-${months[month - 1]}-${year}`;
-
         let formattedTime = "";
         if (timePart) {
           const [hh, mm] = timePart.split(":");
           formattedTime = `${hh}:${mm} ${ampm}`;
         }
-
         return `${formattedDate}${formattedTime ? " " + formattedTime : ""}`;
       };
-
-      const formatted = formatDateTime(localTime);
-      setLastUpdated(formatted);
+      setLastUpdated(formatDateTime(localTime));
     } catch (error) {
       console.error("Error loading timetable data: ", error);
     } finally {
@@ -262,8 +299,13 @@ const FASTTimetable = () => {
     }
   };
 
+  useEffect(() => {
+    loadTimetableData();
+    setDefaultDay();
+  }, []);
+
   const setDefaultDay = () => {
-    const days = [
+    const daysArr = [
       "Sunday",
       "Monday",
       "Tuesday",
@@ -272,31 +314,23 @@ const FASTTimetable = () => {
       "Friday",
       "Saturday",
     ];
-    let today = days[new Date().getDay()];
+    let today = daysArr[new Date().getDay()];
     if (today === "Saturday" || today === "Sunday") today = "Monday";
     setDay(today);
   };
-
-  useEffect(() => {
-    loadTimetableData();
-    setDefaultDay();
-  }, []);
 
   const getPrograms = () =>
     Object.keys(timetableData).filter(
       (k) => !["Update", "Other", "PHD"].includes(k)
     );
-
   const getDepartments = () =>
     program && timetableData[program]
       ? Object.keys(timetableData[program])
       : [];
-
   const getBatchYears = () =>
     program && department
       ? Object.keys(timetableData[program][department] || {})
       : [];
-
   const getSections = () =>
     program && department && batchYear
       ? Object.keys(timetableData[program][department][batchYear] || {}).filter(
@@ -311,18 +345,16 @@ const FASTTimetable = () => {
       timetableData[program]?.[department]?.[batchYear]?.["null"] || {};
 
     const dedupeSlots = (slotsArray) => {
-      const seenClassKeys = new Set();
-      const result = [];
-
+      const seen = new Set();
+      const res = [];
       for (const cls of slotsArray || []) {
         const key = `${cls.start}-${cls.end}||${cls.name}||${cls.location}||${cls.type}`;
-        if (!seenClassKeys.has(key)) {
-          seenClassKeys.add(key);
-          result.push(cls);
+        if (!seen.has(key)) {
+          seen.add(key);
+          res.push(cls);
         }
       }
-
-      return result;
+      return res;
     };
 
     const mainRaw = [
@@ -337,7 +369,6 @@ const FASTTimetable = () => {
     for (const [subName, subObj] of Object.entries(subsectionsRaw)) {
       const subDayArr = subObj[selectedDay] || [];
       if (!subDayArr || subDayArr.length === 0) continue;
-
       const deduped = (() => {
         const seen = new Set();
         const res = [];
@@ -350,23 +381,54 @@ const FASTTimetable = () => {
         }
         return res;
       })();
-
       if (deduped.length > 0) subsectionsUnique[subName] = deduped;
     }
 
-    return {
-      main: mainUnique,
-      subsections: subsectionsUnique,
-    };
+    return { main: mainUnique, subsections: subsectionsUnique };
   };
 
+  // Auto mode: find next day with a class
+  const getNextDayWithClass = () => {
+    const daysOrder = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+    const now = new Date();
+    const currentMinutes = now.getHours() * 60 + now.getMinutes();
+
+    for (let i = 0; i < daysOrder.length; i++) {
+      const dayName = daysOrder[(now.getDay() - 1 + i) % 5];
+      const { main: mainSlots } = getDayData(dayName);
+      if (mainSlots && mainSlots.length > 0) {
+        const nextCls =
+          mainSlots.find((cls) => {
+            const [h, m] = cls.start.split(" ")[0].split(":").map(Number);
+            const mer = cls.start.split(" ")[1];
+            let startMin = h * 60 + m;
+            if (mer === "PM" && h !== 12) startMin += 12 * 60;
+            if (mer === "AM" && h === 12) startMin = m;
+            return startMin >= currentMinutes;
+          }) || mainSlots[0];
+
+        setHighlightedClass(nextCls);
+        return dayName;
+      }
+    }
+    return "Monday"; // fallback
+  };
+
+  useEffect(() => {
+    if (autoMode) {
+      const nextDay = getNextDayWithClass();
+      setDay(nextDay);
+    }
+  }, [autoMode, timetableData, program, department, batchYear, section]);
+
   const renderTimetable = () => {
-    if (!program || !department || !batchYear || !section)
+    if (!program || !department || !batchYear || !section) {
       return (
         <div className="p-10 text-center text-slate-400">
           Please select all fields to view timetable.
         </div>
       );
+    }
 
     const renderDayBlock = (d) => {
       const { main: mainSlots, subsections } = getDayData(d);
@@ -393,30 +455,64 @@ const FASTTimetable = () => {
 
           {sortedMain.length > 0 && (
             <div className="space-y-4 mb-4">
-              {sortedMain.map((cls, i) => (
-                <div
-                  key={`main-${i}`}
-                  className="bg-slate-800 p-4 rounded-lg border border-slate-700 hover:bg-slate-700 transition"
-                >
-                  <div className="text-blue-300 font-semibold">
-                    {cls.start} - {cls.end}
-                  </div>
-                  <div className="mt-2 text-slate-200">
-                    <div className="font-bold">{cls.name}</div>
-                    {cls.location && (
-                      <div className="text-sm">Venue: {cls.location}</div>
-                    )}
-                    <div className="text-xs mt-1 text-slate-400">
-                      {cls.type}
-                    </div>
-                    {cls.info && cls.info.length > 0 && (
-                      <div className="mt-1 text-xs text-yellow-300">
-                        {cls.info.join(", ")}
+              {sortedMain.map((cls, i) => {
+                const isHighlighted =
+                  autoMode && highlightedClass && cls === highlightedClass;
+
+                // Determine if class is currently ongoing
+                const [startHour, startMin] = cls.start.split(":").map(Number);
+                const [endHour, endMin] = cls.end.split(":").map(Number);
+                const startTime = new Date();
+                startTime.setHours(
+                  startHour +
+                    (cls.start.includes("PM") && startHour !== 12 ? 12 : 0)
+                );
+                startTime.setMinutes(startMin);
+                const endTime = new Date();
+                endTime.setHours(
+                  endHour + (cls.end.includes("PM") && endHour !== 12 ? 12 : 0)
+                );
+                endTime.setMinutes(endMin);
+                const now = new Date();
+                const isCurrent =
+                  isHighlighted && now >= startTime && now <= endTime;
+
+                return (
+                  <div
+                    key={`main-${i}`}
+                    className={`p-4 rounded-lg border transition ${
+                      isHighlighted
+                        ? "bg-blue-950 text-white border-blue-900"
+                        : "bg-slate-800 border-slate-700 hover:bg-slate-700"
+                    }`}
+                  >
+                    <div className="flex justify-between items-center">
+                      <div className="text-blue-300 font-semibold">
+                        {cls.start} - {cls.end}
                       </div>
-                    )}
+                      {isHighlighted && (
+                        <span className="bg-white text-blue-600 text-xs font-bold px-2 py-0.5 rounded-full">
+                          {isCurrent ? "CURRENT" : "UP NEXT"}
+                        </span>
+                      )}
+                    </div>
+                    <div className="mt-2 text-slate-200">
+                      <div className="font-bold">{cls.name}</div>
+                      {cls.location && (
+                        <div className="text-sm">Venue: {cls.location}</div>
+                      )}
+                      <div className="text-xs mt-1 text-slate-400">
+                        {cls.type}
+                      </div>
+                      {cls.info && cls.info.length > 0 && (
+                        <div className="mt-1 text-xs text-yellow-300">
+                          {cls.info.join(", ")}
+                        </div>
+                      )}
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )}
 
@@ -433,6 +529,7 @@ const FASTTimetable = () => {
                 return getMinutes(a.start) - getMinutes(b.start);
               });
               if (sortedSub.length === 0) return null;
+
               return (
                 <div key={`sub-${subName}`} className="mb-6">
                   <div className="bg-slate-700 px-4 py-2 rounded-lg mb-2">
@@ -535,6 +632,8 @@ const FASTTimetable = () => {
             renderTimetable={renderTimetable}
             day={day}
             setDay={setDay}
+            autoMode={autoMode}
+            setAutoMode={setAutoMode}
           />
         )}
 
