@@ -5,14 +5,13 @@ function StepSelection({ label, value, options, onChange }) {
     <div className="flex flex-col items-center w-full">
       <label className="font-semibold text-blue-300 mb-2 text-base md:text-lg">
         {label}
-        
       </label>
 
       <div className="flex flex-wrap justify-center gap-4">
         {options.map((opt) => {
           const isBatchYear = label === "Batch Year";
           const isSelected = isBatchYear ? value.endsWith(opt) : value === opt;
- 
+
           return (
             <label key={opt} className="cursor-pointer">
               <input
@@ -26,9 +25,7 @@ function StepSelection({ label, value, options, onChange }) {
               <span
                 className={`block px-4 py-1 rounded-lg font-medium transition ${
                   isSelected
-                    ? isBatchYear
-                      ? "bg-gray-500 text-gray-900"
-                      : "bg-gray-500 text-gray-900"
+                    ? "bg-gray-500 text-gray-900"
                     : "bg-gray-200 text-gray-800 hover:bg-gray-300"
                 }`}
               >
@@ -218,7 +215,7 @@ const FASTTimetable = () => {
   const loadTimetableData = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch("DB/TimeTable.json?v=" + Date.now());
+      const response = await fetch("DB/TimeTable2.json?v=" + Date.now());
       const data = await response.json();
       setTimetableData(data);
 
@@ -317,23 +314,11 @@ const FASTTimetable = () => {
       const seenClassKeys = new Set();
       const result = [];
 
-      for (const slot of slotsArray) {
-        const timeKey = `${slot.time.start.value}-${slot.time.end.value}`;
-        const newClasses = [];
-
-        for (const cls of slot.classes || []) {
-          const key = `${timeKey}||${cls.name}||${cls.location}||${cls.type}`;
-          if (!seenClassKeys.has(key)) {
-            seenClassKeys.add(key);
-            newClasses.push(cls);
-          }
-        }
-
-        if (newClasses.length > 0) {
-          result.push({
-            ...slot,
-            classes: newClasses,
-          });
+      for (const cls of slotsArray || []) {
+        const key = `${cls.start}-${cls.end}||${cls.name}||${cls.location}||${cls.type}`;
+        if (!seenClassKeys.has(key)) {
+          seenClassKeys.add(key);
+          result.push(cls);
         }
       }
 
@@ -357,17 +342,10 @@ const FASTTimetable = () => {
         const seen = new Set();
         const res = [];
         for (const slot of subDayArr) {
-          const timeKey = `${slot.time.start.value}-${slot.time.end.value}`;
-          const newClasses = [];
-          for (const cls of slot.classes || []) {
-            const key = `${timeKey}||${cls.name}||${cls.location}||${cls.type}`;
-            if (!seen.has(key)) {
-              seen.add(key);
-              newClasses.push(cls);
-            }
-          }
-          if (newClasses.length > 0) {
-            res.push({ ...slot, classes: newClasses });
+          const key = `${slot.start}-${slot.end}||${slot.name}||${slot.location}||${slot.type}`;
+          if (!seen.has(key)) {
+            seen.add(key);
+            res.push(slot);
           }
         }
         return res;
@@ -396,9 +374,16 @@ const FASTTimetable = () => {
       const hasSubs = subsections && Object.keys(subsections).length > 0;
       if (!hasMain && !hasSubs) return null;
 
-      const sortedMain = [...(mainSlots || [])].sort(
-        (a, b) => a.time.start.value - b.time.start.value
-      );
+      const sortedMain = [...(mainSlots || [])].sort((a, b) => {
+        const getMinutes = (str) => {
+          const [time, mer] = str.split(" ");
+          let [h, m] = time.split(":").map(Number);
+          if (mer === "PM" && h !== 12) h += 12;
+          if (mer === "AM" && h === 12) h = 0;
+          return h * 60 + m;
+        };
+        return getMinutes(a.start) - getMinutes(b.start);
+      });
 
       return (
         <div key={d} className="mb-8">
@@ -408,29 +393,28 @@ const FASTTimetable = () => {
 
           {sortedMain.length > 0 && (
             <div className="space-y-4 mb-4">
-              {sortedMain.map((slot, i) => (
+              {sortedMain.map((cls, i) => (
                 <div
                   key={`main-${i}`}
                   className="bg-slate-800 p-4 rounded-lg border border-slate-700 hover:bg-slate-700 transition"
                 >
                   <div className="text-blue-300 font-semibold">
-                    {slot.time.start.text} {slot.time.start.AM_PM} -{" "}
-                    {slot.time.end.text} {slot.time.end.AM_PM}
+                    {cls.start} - {cls.end}
                   </div>
-                  {slot.classes.map((cls, idx) => (
-                    <div key={idx} className="mt-2 text-slate-200">
-                      <div className="font-bold">{cls.name}</div>
+                  <div className="mt-2 text-slate-200">
+                    <div className="font-bold">{cls.name}</div>
+                    {cls.location && (
                       <div className="text-sm">Venue: {cls.location}</div>
-                      <div className="text-xs mt-1 text-slate-400">
-                        {cls.type}
-                      </div>
-                      {cls.info && cls.info.length > 0 && (
-                        <div className="mt-1 text-xs text-yellow-300">
-                          {cls.info.join(", ")}
-                        </div>
-                      )}
+                    )}
+                    <div className="text-xs mt-1 text-slate-400">
+                      {cls.type}
                     </div>
-                  ))}
+                    {cls.info && cls.info.length > 0 && (
+                      <div className="mt-1 text-xs text-yellow-300">
+                        {cls.info.join(", ")}
+                      </div>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -438,9 +422,16 @@ const FASTTimetable = () => {
 
           {hasSubs &&
             Object.entries(subsections).map(([subName, subSlots]) => {
-              const sortedSub = [...subSlots].sort(
-                (a, b) => a.time.start.value - b.time.start.value
-              );
+              const sortedSub = [...subSlots].sort((a, b) => {
+                const getMinutes = (str) => {
+                  const [time, mer] = str.split(" ");
+                  let [h, m] = time.split(":").map(Number);
+                  if (mer === "PM" && h !== 12) h += 12;
+                  if (mer === "AM" && h === 12) h = 0;
+                  return h * 60 + m;
+                };
+                return getMinutes(a.start) - getMinutes(b.start);
+              });
               if (sortedSub.length === 0) return null;
               return (
                 <div key={`sub-${subName}`} className="mb-6">
@@ -450,29 +441,28 @@ const FASTTimetable = () => {
                     </h4>
                   </div>
                   <div className="space-y-4">
-                    {sortedSub.map((slot, i) => (
+                    {sortedSub.map((cls, idx) => (
                       <div
-                        key={`sub-${subName}-${i}`}
+                        key={`sub-${subName}-${idx}`}
                         className="bg-slate-800 p-4 rounded-lg border border-slate-700 hover:bg-slate-700 transition"
                       >
                         <div className="text-blue-300 font-semibold">
-                          {slot.time.start.text} {slot.time.start.AM_PM} -{" "}
-                          {slot.time.end.text} {slot.time.end.AM_PM}
+                          {cls.start} - {cls.end}
                         </div>
-                        {slot.classes.map((cls, idx) => (
-                          <div key={idx} className="mt-2 text-slate-200">
-                            <div className="font-bold">{cls.name}</div>
+                        <div className="mt-2 text-slate-200">
+                          <div className="font-bold">{cls.name}</div>
+                          {cls.location && (
                             <div className="text-sm">Venue: {cls.location}</div>
-                            <div className="text-xs mt-1 text-slate-400">
-                              {cls.type}
-                            </div>
-                            {cls.info && cls.info.length > 0 && (
-                              <div className="mt-1 text-xs text-yellow-300">
-                                {cls.info.join(", ")}
-                              </div>
-                            )}
+                          )}
+                          <div className="text-xs mt-1 text-slate-400">
+                            {cls.type}
                           </div>
-                        ))}
+                          {cls.info && cls.info.length > 0 && (
+                            <div className="mt-1 text-xs text-yellow-300">
+                              {cls.info.join(", ")}
+                            </div>
+                          )}
+                        </div>
                       </div>
                     ))}
                   </div>
