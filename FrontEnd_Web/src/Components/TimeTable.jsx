@@ -1,5 +1,60 @@
 import React, { useState, useEffect } from "react";
 
+function getDateWithTime(dayName, timeStr) {
+  const [time, mer] = timeStr.split(" ");
+  let [h, m] = time.split(":").map(Number);
+
+  if (mer === "PM" && h !== 12) h += 12;
+  if (mer === "AM" && h === 12) h = 0;
+
+  const date = new Date();
+  const todayIndex = date.getDay(); // 1=Mon, 5=Fri
+  const dayIndexMap = {
+    Monday: 1,
+    Tuesday: 2,
+    Wednesday: 3,
+    Thursday: 4,
+    Friday: 5,
+  };
+
+  function findHighlightedClass(dayName, mainSlots) {
+    const now = new Date();
+
+    // Build full date/time objects for today only
+    const classTimes = mainSlots.map((cls) => {
+      const start = getDateWithTime(dayName, cls.start);
+      const end = getDateWithTime(dayName, cls.end);
+      return { cls, start, end };
+    });
+
+    // 1️⃣ First, check if any class is CURRENT
+    for (const c of classTimes) {
+      if (now >= c.start && now <= c.end) {
+        return c.cls; // CURRENT class wins
+      }
+    }
+
+    // 2️⃣ Next, find nearest FUTURE class
+    let future = classTimes.filter((c) => now < c.start);
+    if (future.length > 0) {
+      future.sort((a, b) => a.start - b.start);
+      return future[0].cls; // next class of the day
+    }
+
+    // 3️⃣ No classes today → pick the FIRST class of next day
+    return mainSlots.length > 0 ? mainSlots[0] : null;
+  }
+
+  const classIndex = dayIndexMap[dayName];
+  let diff = classIndex - todayIndex;
+  if (diff < 0) diff += 7; // next week handling
+
+  date.setDate(date.getDate() + diff);
+  date.setHours(h, m, 0, 0);
+
+  return date;
+}
+
 function StepSelection({ label, value, options, onChange }) {
   return (
     <div className="flex flex-col items-center w-full">
@@ -388,30 +443,45 @@ const FASTTimetable = () => {
   };
 
   // Auto mode: find next day with a class
+  // Auto mode: find next day with a class (corrected)
   const getNextDayWithClass = () => {
     const daysOrder = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
     const now = new Date();
+    const todayIndex = now.getDay() - 1; // Monday=0
+
     const currentMinutes = now.getHours() * 60 + now.getMinutes();
 
-    for (let i = 0; i < daysOrder.length; i++) {
-      const dayName = daysOrder[(now.getDay() - 1 + i) % 5];
+    for (let offset = 0; offset < 5; offset++) {
+      const dayName = daysOrder[(todayIndex + offset + 5) % 5];
       const { main: mainSlots } = getDayData(dayName);
-      if (mainSlots && mainSlots.length > 0) {
-        const nextCls =
-          mainSlots.find((cls) => {
-            const [h, m] = cls.start.split(" ")[0].split(":").map(Number);
-            const mer = cls.start.split(" ")[1];
-            let startMin = h * 60 + m;
-            if (mer === "PM" && h !== 12) startMin += 12 * 60;
-            if (mer === "AM" && h === 12) startMin = m;
-            return startMin >= currentMinutes;
-          }) || mainSlots[0];
 
-        setHighlightedClass(nextCls);
-        return dayName;
+      if (!mainSlots || mainSlots.length === 0) continue;
+
+      // If checking TODAY → compare times
+      if (offset === 0) {
+        const upcoming = mainSlots.find((cls) => {
+          const [time, mer] = cls.start.split(" ");
+          let [h, m] = time.split(":").map(Number);
+
+          let start = h * 60 + m;
+          if (mer === "PM" && h !== 12) start += 12 * 60;
+          if (mer === "AM" && h === 12) start = m;
+
+          return start >= currentMinutes;
+        });
+
+        if (upcoming) {
+          setHighlightedClass(upcoming);
+          return dayName;
+        }
       }
+
+      // For FUTURE DAYS → always choose the FIRST class (correct)
+      setHighlightedClass(mainSlots[0]);
+      return dayName;
     }
-    return "Monday"; // fallback
+
+    return "Monday"; // should never happen
   };
 
   useEffect(() => {
@@ -447,55 +517,63 @@ const FASTTimetable = () => {
         return getMinutes(a.start) - getMinutes(b.start);
       });
 
+      // Determine CURRENT and UP NEXT
+      const now = new Date();
+      let currentIndex = -1;
+      for (let i = 0; i < sortedMain.length; i++) {
+        const startTime = getDateWithTime(d, sortedMain[i].start);
+        const endTime = getDateWithTime(d, sortedMain[i].end);
+        if (now >= startTime && now <= endTime) {
+          currentIndex = i;
+          break;
+        }
+      }
+      let nextIndex = -1;
+      for (let i = currentIndex + 1; i < sortedMain.length; i++) {
+        const startTime = getDateWithTime(d, sortedMain[i].start);
+        if (now < startTime) {
+          nextIndex = i;
+          break;
+        }
+      }
+
       return (
         <div key={d} className="mb-8">
           <h3 className="text-xl font-semibold text-blue-300 mb-4 border-b border-slate-600 pb-2">
             {d}
           </h3>
 
+          {/* MAIN CLASSES */}
           {sortedMain.length > 0 && (
             <div className="space-y-4 mb-4">
               {sortedMain.map((cls, i) => {
-                const isHighlighted =
-                  autoMode && highlightedClass && cls === highlightedClass;
-
-                // Determine if class is currently ongoing
-                const [startHour, startMin] = cls.start.split(":").map(Number);
-                const [endHour, endMin] = cls.end.split(":").map(Number);
-                const startTime = new Date();
-                startTime.setHours(
-                  startHour +
-                    (cls.start.includes("PM") && startHour !== 12 ? 12 : 0)
-                );
-                startTime.setMinutes(startMin);
-                const endTime = new Date();
-                endTime.setHours(
-                  endHour + (cls.end.includes("PM") && endHour !== 12 ? 12 : 0)
-                );
-                endTime.setMinutes(endMin);
-                const now = new Date();
-                const isCurrent =
-                  isHighlighted && now >= startTime && now <= endTime;
+                const startTime = getDateWithTime(d, cls.start);
+                const endTime = getDateWithTime(d, cls.end);
+                const isCurrent = i === currentIndex;
+                const isNext = i === nextIndex;
 
                 return (
                   <div
                     key={`main-${i}`}
-                    className={`p-4 rounded-lg border transition ${
-                      isHighlighted
-                        ? "bg-blue-950 text-white border-blue-900"
-                        : "bg-slate-800 border-slate-700 hover:bg-slate-700"
-                    }`}
+                    className={`p-4 rounded-lg border transition bg-slate-800 border-slate-700 hover:bg-slate-700`}
                   >
-                    <div className="flex justify-between items-center gap-x-0.5 ">
+                    <div className="flex justify-between items-center gap-x-0.5">
                       <div className="text-blue-300 font-semibold">
                         {cls.start} - {cls.end}
                       </div>
-                      {isHighlighted && (
-                        <span className="bg-white text-blue-600 text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap md:text-xs text-[10px]">
-                          {isCurrent ? "CURRENT" : "UP NEXT"}
+
+                      {isCurrent && (
+                        <span className="bg-green-400 text-black text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap">
+                          CURRENT
+                        </span>
+                      )}
+                      {!isCurrent && isNext && (
+                        <span className="bg-yellow-300 text-black text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap">
+                          UP NEXT
                         </span>
                       )}
                     </div>
+
                     <div className="mt-2 text-slate-200">
                       <div className="font-bold">{cls.name}</div>
                       {cls.location && (
@@ -516,6 +594,7 @@ const FASTTimetable = () => {
             </div>
           )}
 
+          {/* SUBSECTIONS */}
           {hasSubs &&
             Object.entries(subsections).map(([subName, subSlots]) => {
               const sortedSub = [...subSlots].sort((a, b) => {
@@ -537,6 +616,7 @@ const FASTTimetable = () => {
                       Subsection {subName}
                     </h4>
                   </div>
+
                   <div className="space-y-4">
                     {sortedSub.map((cls, idx) => (
                       <div
@@ -546,6 +626,7 @@ const FASTTimetable = () => {
                         <div className="text-blue-300 font-semibold">
                           {cls.start} - {cls.end}
                         </div>
+
                         <div className="mt-2 text-slate-200">
                           <div className="font-bold">{cls.name}</div>
                           {cls.location && (
