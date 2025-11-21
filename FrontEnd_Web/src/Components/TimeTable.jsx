@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+
+
 
 function getDateWithTime(dayName, timeStr) {
   const [time, mer] = timeStr.split(" ");
@@ -125,6 +128,8 @@ function FormSection({
     return [...cleaned];
   };
 
+  const navigate = useNavigate();
+
   const programOptions = cleanOptions(getPrograms());
   const departmentOptions = program ? cleanOptions(getDepartments()) : [];
 
@@ -171,10 +176,13 @@ function FormSection({
   }, [batchYear]);
 
   return (
-    <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-600 p-8 mb-8 shadow-2xl">
-      <h2 className="text-3xl font-bold text-center mb-10 bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">
-        Select Your Schedule
-      </h2>
+    <div className="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-600 p-8 mb-8 shadow-2xl">
+      {/* Centered Title */}
+      <div className="flex justify-center mb-10">
+        <h2 className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent text-center">
+          Select Your Schedule
+        </h2>
+      </div>
 
       <div className="flex flex-col gap-y-6 justify-center items-center">
         <StepSelection
@@ -684,10 +692,25 @@ const FASTTimetable = () => {
     return <div className="p-6">{singleBlock}</div>;
   };
 
+  const navigate = useNavigate();
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-gray-900 to-black text-white flex flex-col">
-      <nav className="bg-gradient-to-r from-slate-800 to-slate-700 p-6 text-center text-lg font-semibold">
-        FAST Timetable App
+      <nav className="bg-gradient-to-r from-slate-800 to-slate-700 p-6 text-lg font-semibold relative">
+        {/* Centered Title */}
+        <span className="block text-center w-full">FAST Timetable App</span>
+
+        {/* Top-Right Button */}
+        <button
+          onClick={() => navigate("/more")}
+          className="absolute top-1/2 right-4 -translate-y-1/2 px-4 py-1.5 rounded-full 
+      bg-white/10 hover:bg-white/20 
+      backdrop-blur-md border border-white/20
+      text-blue-300 hover:text-blue-400 
+      font-semibold text-sm transition-all shadow-lg"
+        >
+          More →
+        </button>
       </nav>
 
       <div className="flex-1 w-full max-w-5xl mx-auto mt-8 px-6">
