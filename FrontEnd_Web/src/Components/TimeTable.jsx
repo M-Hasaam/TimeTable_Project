@@ -564,7 +564,7 @@ const FASTTimetable = () => {
 
                       {isCurrent && (
                         <span className="bg-green-400 text-black text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap">
-                          CURRENT
+                          ON GOING
                         </span>
                       )}
                       {!isCurrent && isNext && (
