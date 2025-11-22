@@ -21,6 +21,9 @@
 !JSON/
 !JSON/**
 
+!IMP/
+!IMP/**
+
 # ✅ Keep this .gitignore file itself
 !.gitignore
 

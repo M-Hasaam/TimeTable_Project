@@ -1,105 +1,156 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
-<head>
-  <meta charset="utf-8">
-  <title>FAST Timetable — Admin Panel</title>
-  <style>
-    body { font-family: Arial; max-width:1100px; margin:20px auto; }
-    h2 { margin-top:40px; }
-    textarea { width:100%; height:260px; font-family: monospace; font-size:13px; margin-top:6px; }
-    button { padding:7px 12px; margin:6px 0; }
-    .box { padding:15px; border:1px solid #ccc; margin-bottom:25px; border-radius:6px; }
-  </style>
-</head>
+  <head>
+    <meta charset="utf-8" />
+    <title>FAST Timetable — Admin Panel</title>
 
-<body>
-
-<h1>FAST Timetable — Admin Database Panel</h1>
-<p style="color:#555;">Manage MongoDB Collections: LINKS, DATA, TOEDIT, TOHIDE</p>
-
-<script>
-// ===============================
-// CONFIG
-// ===============================
-const API = "https://timetable-server-gxld.onrender.com";
-const ADMIN_SECRET = "FASTadmin2025";
-
-// ===============================
-// LOAD COLLECTION
-// ===============================
-async function loadCollection(name) {
-  const res = await fetch(`${API}/api/${name}`);
-  const data = await res.json();
-  document.getElementById(`${name}_area`).value = JSON.stringify(data, null, 2);
-}
-
-// ===============================
-// UPDATE COLLECTION (FULL DELETE + INSERT)
-// ===============================
-async function updateCollection(name) {
-  const text = document.getElementById(`${name}_area`).value;
-
-  try {
-    const arr = JSON.parse(text);
-    if (!Array.isArray(arr)) {
-      alert("JSON must be an array!");
-      return;
-    }
-
-    // DELETE ALL DOCUMENTS AT ONCE
-    await fetch(`${API}/api/${name}/all`, {
-      method: "DELETE",
-      headers: {
-        "x-admin-secret": ADMIN_SECRET
-      }
-    });
-
-    // INSERT NEW ITEMS
-    for (let obj of arr) {
-      if (obj._id) delete obj._id;
-      await fetch(`${API}/api/${name}`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-admin-secret": ADMIN_SECRET
-        },
-        body: JSON.stringify(obj)
-      });
-    }
-
-    // RELOAD COLLECTION TO VIEW UPDATED DATA
-    await loadCollection(name);
-
-    alert(name.toUpperCase() + " updated successfully!");
-  } catch (err) {
-    alert("Invalid JSON format!");
+ <style>
+  body {
+    font-family: "Inter", Arial, sans-serif;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #0f172a; /* deep navy */
+    color: #e2e8f0;
   }
-}
 
-// ===============================
-// UI GENERATOR
-// ===============================
-function createUI(name) {
-  document.write(`
-    <div class="box">
-      <h2>${name.toUpperCase()} Collection</h2>
-      <button onclick="updateCollection('${name}')">Update JSON</button>
-      <textarea id="${name}_area">[]</textarea>
-    </div>
-  `);
-}
+  h1 {
+    text-align: center;
+    color: #f8fafc;
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 5px;
+  }
 
-// Build UI
-createUI("links");
-createUI("data");
-createUI("toedit");
-createUI("tohide");
+  p {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 35px;
+  }
 
-// Auto-load everything on page load
-window.onload = () => {
-  ["links", "data", "toedit", "tohide"].forEach(loadCollection);
-};
-</script>
+  .box {
+    padding: 20px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    transition: 0.15s ease-in-out;
+  }
 
-</body>
+  .box:hover {
+    transform: translateY(-3px);
+    border-color: rgba(148, 163, 184, 0.3);
+  }
+
+  h2 {
+    color: #f1f5f9;
+    font-size: 21px;
+    margin-bottom: 12px;
+  }
+
+  button {
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    margin-bottom: 10px;
+  }
+
+  button:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+  }
+
+  textarea {
+    width: 100%;
+    height: 260px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px;
+    color: #e2e8f0;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    outline: none;
+    resize: vertical;
+    transition: 0.15s ease-in-out;
+  }
+
+  textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+    background: rgba(15, 23, 42, 1);
+  }
+</style>
+
+  </head>
+
+  <body>
+    <h1>FAST Timetable — Admin Database Panel</h1>
+    <p>Manage MongoDB Collections: LINKS, TOEDIT, TOHIDE</p>
+
+    <script>
+      const API = "https://timetable-server-gxld.onrender.com";
+      const ADMIN_SECRET = "FASTadmin2025";
+
+      async function loadCollection(name) {
+        const res = await fetch(`${API}/api/${name}`);
+        const data = await res.json();
+        document.getElementById(`${name}_area`).value = JSON.stringify(
+          data,
+          null,
+          2
+        );
+      }
+
+      async function updateCollection(name) {
+        const text = document.getElementById(`${name}_area`).value;
+
+        try {
+          const arr = JSON.parse(text);
+
+          const res = await fetch(`${API}/api/replace/${name}`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-admin-secret": ADMIN_SECRET,
+            },
+            body: JSON.stringify(arr),
+          });
+
+          const out = await res.json();
+          alert(`${name.toUpperCase()} replaced with ${out.replaced} items`);
+        } catch (err) {
+          alert("Invalid JSON!");
+        }
+      }
+
+      function createUI(name) {
+        document.write(`
+        <div class="box">
+          <h2>${name.toUpperCase()} Collection</h2>
+          <button onclick="updateCollection('${name}')">Update JSON</button>
+          <textarea id="${name}_area">[]</textarea>
+        </div>
+      `);
+      }
+
+      createUI("links");
+      // createUI("data");
+      createUI("toedit");
+      createUI("tohide");
+
+      window.onload = () => {
+        ["links", "data", "toedit", "tohide"].forEach(loadCollection);
+      };
+    </script>
+  </body>
 </html>
