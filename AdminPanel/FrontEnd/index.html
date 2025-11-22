@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Admin Panel — Timetable</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:900px; margin:24px auto; }
+    textarea { width:100%; height:320px; font-family: monospace; font-size:13px; }
+    .row { display:flex; gap:8px; margin-bottom:8px; }
+    .col { flex:1; }
+    button { padding:8px 12px; }
+    input[type=file] { padding:6px 0; }
+    .small { font-size:13px; color:#555; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <h2>Admin Panel — Timetable Manual Overrides</h2>
+
+  <div class="row">
+    <div class="col">
+      <button id="loadBtn">Load overrides</button>
+      <button id="saveBtn">Save overrides</button>
+      <button id="downloadBtn">Download overrides</button>
+    </div>
+    <div class="col">
+      <input id="excelFile" type="file" accept=".xlsx,.xls">
+      <button id="uploadExcelBtn">Upload Excel</button>
+    </div>
+  </div>
+
+  <label>Quick single-slot patch (JSON):</label>
+  <textarea id="patchArea">{}</textarea>
+  <div class="row">
+    <button id="applyPatchBtn">Apply patch</button>
+    <div class="small">Example: {"{"}"BSCS-3A":{"Monday 9AM":{"room":"C-12"}}{"}"}</div>
+  </div>
+
+  <hr>
+
+  <label>Full manual overrides JSON:</label>
+  <textarea id="mainArea">{}</textarea>
+
+  <script>
+    const API = "http://localhost:8001";
+
+    async function load() {
+      const res = await fetch(API + "/overrides");
+      const data = await res.json();
+      document.getElementById("mainArea").value = JSON.stringify(data, null, 2);
+    }
+
+    async function save() {
+      let txt = document.getElementById("mainArea").value;
+      try {
+        const obj = JSON.parse(txt);
+        await fetch(API + "/overrides", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({data: obj})
+        });
+        alert("saved");
+      } catch (e) {
+        alert("invalid json");
+      }
+    }
+
+    async function download() {
+      window.open(API + "/download_manual", "_blank");
+    }
+
+    async function applyPatch() {
+      let txt = document.getElementById("patchArea").value;
+      try {
+        const obj = JSON.parse(txt);
+        await fetch(API + "/override/slot", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({data: obj})
+        });
+        alert("patch applied")
+        await load();
+      } catch (e) {
+        alert("invalid json");
+      }
+    }
+
+    async function uploadExcel() {
+      const f = document.getElementById("excelFile").files[0];
+      if (!f) { alert("choose file"); return; }
+      const fd = new FormData();
+      fd.append("file", f);
+      const res = await fetch(API + "/upload_excel", { method: "POST", body: fd });
+      const j = await res.json();
+      if (res.ok) alert("uploaded: " + j.filename); else alert("upload failed");
+    }
+
+    document.getElementById("loadBtn").onclick = load;
+    document.getElementById("saveBtn").onclick = save;
+    document.getElementById("downloadBtn").onclick = download;
+    document.getElementById("applyPatchBtn").onclick = applyPatch;
+    document.getElementById("uploadExcelBtn").onclick = uploadExcel;
+
+    load();
+  </script>
+</body>
+</html>
