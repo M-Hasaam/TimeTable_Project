@@ -36,23 +36,24 @@
       }
 
       .box {
-        padding: 20px;
-        border-radius: 14px;
-        background: rgba(30, 41, 59, 0.75);
+        padding: 22px;
+        border-radius: 16px;
+        background: rgba(15, 23, 42, 0.9);
         border: 1px solid rgba(148, 163, 184, 0.15);
-        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-        backdrop-filter: blur(8px);
-        transition: 0.15s ease-in-out;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+        backdrop-filter: blur(6px);
+        transition: 0.2s ease-in-out;
       }
 
       .box:hover {
-        transform: translateY(-3px);
-        border-color: rgba(148, 163, 184, 0.3);
+        transform: translateY(-4px);
+        border-color: rgba(148, 163, 184, 0.35);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
       }
 
       h2 {
-        font-size: 21px;
-        margin-bottom: 12px;
+        font-size: 22px;
+        margin-bottom: 14px;
         color: #f1f5f9;
       }
 
@@ -61,36 +62,56 @@
         background: linear-gradient(135deg, #3b82f6, #2563eb);
         color: white;
         border: none;
-        border-radius: 8px;
+        border-radius: 10px;
         font-size: 14px;
         cursor: pointer;
-        margin-bottom: 10px;
-        transition: 0.2s;
+        margin-bottom: 12px;
+        transition: 0.15s ease;
       }
 
       button:hover {
         background: linear-gradient(135deg, #2563eb, #1d4ed8);
         transform: translateY(-2px);
-        box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        box-shadow: 0 0 12px rgba(59, 130, 246, 0.55);
       }
 
       textarea {
-        width: 100%;
+        width: 90%;
         height: 260px;
-        background: rgba(15, 23, 42, 0.85);
-        border: 1px solid #334155;
-        border-radius: 10px;
-        padding: 12px;
+        background: rgba(30, 41, 59, 0.85);
+        border: 1px solid #475569;
+        border-radius: 12px;
+        padding: 14px;
         color: #e2e8f0;
         font-family: "JetBrains Mono", monospace;
         font-size: 14px;
         resize: vertical;
-        transition: 0.15s;
+        line-height: 1.5;
+        transition: 0.15s ease;
+        overflow-y: auto;
+        display: block;
+        margin: 0 auto; /* <— centers the textarea */
       }
 
-      textarea:focus {
-        border-color: #3b82f6;
-        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+      /* Modern Smooth Scrollbar */
+      textarea::-webkit-scrollbar {
+        width: 12px;
+      }
+
+      textarea::-webkit-scrollbar-track {
+        background: rgba(15, 23, 42, 0.3);
+        border-radius: 12px;
+        margin: 6px; /* prevents bar from touching edges */
+      }
+
+      textarea::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #3b82f6, #1e40af);
+        border-radius: 12px;
+        border: 2px solid rgba(15, 23, 42, 0.9); /* creates a pill effect */
+      }
+
+      textarea::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #60a5fa, #1d4ed8);
       }
     </style>
   </head>
@@ -109,15 +130,12 @@
         const res = await fetch(`${API}/api/${name}`);
         const data = await res.json();
         const box = document.getElementById(`${name}_area`);
-        if (box)
-          box.value = JSON.stringify(data, null, 2);
+        if (box) box.value = JSON.stringify(data, null, 2);
       }
 
       async function updateCollection(name) {
         const entered = prompt("Enter Admin Password:");
-
         if (!entered) return alert("Update cancelled!");
-
         if (entered !== "admin1234") return alert("❌ Incorrect password!");
 
         try {
@@ -150,17 +168,12 @@
             <textarea id="${name}_area">[]</textarea>
           </div>
         `;
-
         panel.insertAdjacentHTML("beforeend", html);
       }
 
-      // Create boxes in order
       ["links", "toedit", "tohide"].forEach(addBox);
-
-      // Load data
-      window.onload = () => {
+      window.onload = () =>
         ["links", "toedit", "tohide"].forEach(loadCollection);
-      };
     </script>
   </body>
 </html>
