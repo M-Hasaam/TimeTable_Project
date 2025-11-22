@@ -40,11 +40,11 @@ jobs:
           python "7)_Structured_to_Simple.py"
           cd ..
 
-      - name: Organize output
+      - name: Organize output inside Python folder
         run: |
-          mkdir -p HTML JSON
-          mv Python/*.html HTML/ || true
-          mv Python/*.json JSON/ || true
+          mkdir -p Python/HTML Python/JSON
+          mv Python/*.html Python/HTML/ || true
+          mv Python/*.json Python/JSON/ || true
 
       - name: Push updated JSON + HTML to SAME repository
         env:
@@ -53,12 +53,12 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
-          cp "JSON/7)_Structured_Simple.json" "FrontEnd_Web/public/DB/TimeTable.json"
+          cp "Python/JSON/7)_Structured_Simple.json" "FrontEnd_Web/public/DB/TimeTable.json"
 
           DATE_PKT=$(TZ='Asia/Karachi' date '+%Y-%m-%d %I:%M:%S %p PKT')
           COMMIT_MESSAGE="🕒 Auto-updated timetable data - ${DATE_PKT}"
 
-          git add HTML JSON FrontEnd_Web/public/DB/TimeTable.json
+          git add Python/HTML Python/JSON FrontEnd_Web/public/DB/TimeTable.json
           git commit -m "$COMMIT_MESSAGE" || echo "No changes to commit"
 
           git remote set-url origin "https://x-access-token:${GH_PAT}@github.com/M-Hasaam/group6_classEase.git"
