@@ -23,10 +23,10 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate vite.config.js (temporary)
+      - name: Write vite.config.js
         working-directory: ./FrontEnd_Web
         run: |
-          cat > vite.config.js <<'EOF'
+          cat > vite.config.js << 'EOF'
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
@@ -37,10 +37,10 @@ export default defineConfig({
 });
 EOF
 
-      - name: Generate main.jsx (temporary router basename)
+      - name: Patch Router basename
         working-directory: ./FrontEnd_Web/src
         run: |
-          cat > main.jsx <<'EOF'
+          cat > main.jsx << 'EOF'
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
@@ -55,35 +55,22 @@ EOF
 
       - name: Install dependencies
         working-directory: ./FrontEnd_Web
-        run: npm ci
+        run: npm install
 
       - name: Build project
         working-directory: ./FrontEnd_Web
         run: npm run build
 
-      - name: Deploy dist to public repo
+      - name: Deploy to public FAST_TimeTable repo
         env:
           PUBLIC_REPO_PAT: ${{ secrets.PUBLIC_REPO_PAT }}
         run: |
           git clone "https://x-access-token:${PUBLIC_REPO_PAT}@github.com/M-Hasaam/FAST_TimeTable.git" public_repo
-          # remove all tracked files while keeping .git
-          cd public_repo
-          git rm -rf . || true
-          cd ..
-          # copy build files
+          rm -rf public_repo/*
           cp -r FrontEnd_Web/dist/* public_repo/
           cd public_repo
-          if [ ! -f index.html ]; then
-            echo "index.html missing in dist/ - aborting" >&2
-            exit 1
-          fi
-          git add -A
-          if git diff --staged --quiet; then
-            echo "No changes to deploy"
-          else
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git config user.name "github-actions[bot]"
-            DATE_PKT=$(TZ='Asia/Karachi' date '+%Y-%m-%d %I:%M %p PKT')
-            git commit -m "Auto-deploy from private repo - ${DATE_PKT}"
-            git push origin main
-          fi
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add .
+          git commit -m "Auto deploy" || echo "No changes"
+          git push origin main
