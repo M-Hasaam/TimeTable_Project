@@ -1,0 +1,41 @@
+# Ignore everything by default
+*
+
+<<<<<<< HEAD
+# But keep all Python scripts
+!*.py
+
+# Also keep this .gitignore file itself
+!.gitignore
+
+# Optionally, keep a README if you add one later
+!README.md
+=======
+# ✅ Keep all Python scripts
+!*.py
+
+# ✅ Keep these generated folders
+!HTML/
+!HTML/**
+
+!JSON/
+!JSON/**
+
+# ✅ Keep this .gitignore file itself
+!.gitignore
+
+# ✅ Keep readme (case-insensitive)
+!README.md
+!readme.md
+
+# ✅ Keep GitHub workflow folder
+!.github/
+!.github/**
+
+>>>>>>> 4116e4a40b895051b4c71601eb496074ea719c78
+
+# Ignore common system/junk files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

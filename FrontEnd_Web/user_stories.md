@@ -11,16 +11,6 @@ REMAINING USER STORIES:
 
 
 
-Story ID: US-11
-Story Title: Highlight Ongoing/Next Class
-User Story: As a student, I want to see an "Ongoing/Next Class" highlighted at the top of the page, so that I can immediately see what my current or upcoming commitment is.
-Importance: Medium
-Estimate: 5
-Acceptance Criteria: Top-of-page widget highlights current/next class based on system time.
-Suggested Label: Frontend
-Suggested Assigned To: Shaiman
-
-
 Story ID: US-18
 Story Title: Upload Timetable via Admin Panel
 User Story: As a system administrator, I want to be able to upload a new timetable Excel file through a secure admin panel, so that I can update the schedules for a new semester.
