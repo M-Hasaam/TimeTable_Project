@@ -1,43 +1,38 @@
 # Ignore everything by default
 *
 
-<<<<<<< HEAD
-# But keep all Python scripts
-!*.py
+# --- KEEP THESE FILE TYPES ---
 
-# Also keep this .gitignore file itself
-!.gitignore
+# Keep encrypted Python files ONLY
+!*.py.enc
 
-# Optionally, keep a README if you add one later
-!README.md
-=======
-# ✅ Keep all Python scripts
-!*.py
-
-# ✅ Keep these generated folders
+# Keep HTML folder
 !HTML/
 !HTML/**
 
+# Keep JSON folder
 !JSON/
 !JSON/**
 
+# Keep IMP folder
 !IMP/
 !IMP/**
 
-# ✅ Keep this .gitignore file itself
-!.gitignore
-
-# ✅ Keep readme (case-insensitive)
-!README.md
-!readme.md
-
-# ✅ Keep GitHub workflow folder
+# Keep GitHub workflow folder
 !.github/
 !.github/**
 
->>>>>>> 4116e4a40b895051b4c71601eb496074ea719c78
+# Keep this file
+!.gitignore
 
-# Ignore common system/junk files
+# Keep readme (case-insensitive)
+!README.md
+!readme.md
+
+# --- IGNORE PYTHON SOURCES ---
+*.py
+
+# Ignore junk/system files
 __pycache__/
 *.pyc
 .DS_Store
