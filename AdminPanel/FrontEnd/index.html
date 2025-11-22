@@ -2,152 +2,103 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Admin Panel — FAST Timetable DB</title>
+  <title>FAST Timetable — Admin Panel</title>
   <style>
     body { font-family: Arial; max-width:1100px; margin:20px auto; }
     h2 { margin-top:40px; }
-    textarea { width:100%; height:260px; font-family: monospace; font-size:13px; margin-top:6px;}
-    button { padding:7px 12px; margin-right:6px; }
-    input { padding:6px; width:260px; }
+    textarea { width:100%; height:260px; font-family: monospace; font-size:13px; margin-top:6px; }
+    button { padding:7px 12px; margin:6px 0; }
     .box { padding:15px; border:1px solid #ccc; margin-bottom:25px; border-radius:6px; }
   </style>
 </head>
 
 <body>
 
-<h1>FAST TimeTable — Admin Database Panel</h1>
-<p style="color:#555;">Manage MongoDB Collections: DATA, ToEdit, ToHide, LINKS</p>
+<h1>FAST Timetable — Admin Database Panel</h1>
+<p style="color:#555;">Manage MongoDB Collections: LINKS, DATA, TOEDIT, TOHIDE</p>
 
 <script>
-// =====================================
+// ===============================
 // CONFIG
-// =====================================
-const API = "http://localhost:5000";
-const ADMIN_SECRET = "FASTadmin2025";   // <-- Your admin secret here
+// ===============================
+const API = "https://timetable-server-gxld.onrender.com";
+const ADMIN_SECRET = "FASTadmin2025";
 
-// =====================================
-// LOAD FULL COLLECTION
-// =====================================
+// ===============================
+// LOAD COLLECTION
+// ===============================
 async function loadCollection(name) {
   const res = await fetch(`${API}/api/${name}`);
   const data = await res.json();
-  document.getElementById(name + "_area").value = JSON.stringify(data, null, 2);
+  document.getElementById(`${name}_area`).value = JSON.stringify(data, null, 2);
 }
 
-// =====================================
-// SAVE FULL COLLECTION (DELETE + INSERT)
-// =====================================
-async function saveCollection(name) {
-  const txt = document.getElementById(name + "_area").value;
+// ===============================
+// UPDATE COLLECTION (FULL DELETE + INSERT)
+// ===============================
+async function updateCollection(name) {
+  const text = document.getElementById(`${name}_area`).value;
 
   try {
-    const arr = JSON.parse(txt);
-
+    const arr = JSON.parse(text);
     if (!Array.isArray(arr)) {
       alert("JSON must be an array!");
       return;
     }
 
-    // First delete all items one-by-one
-    const existing = await fetch(`${API}/api/${name}`).then(r => r.json());
+    // DELETE ALL DOCUMENTS AT ONCE
+    await fetch(`${API}/api/${name}/all`, {
+      method: "DELETE",
+      headers: {
+        "x-admin-secret": ADMIN_SECRET
+      }
+    });
 
-    for (let item of existing) {
-      await fetch(`${API}/api/${name}/${item._id}`, {
-        method: "DELETE",
-        headers: { "x-admin-secret": ADMIN_SECRET }
-      });
-    }
-
-    // Insert new ones
-    for (let item of arr) {
-      if (item._id) delete item._id;
-
+    // INSERT NEW ITEMS
+    for (let obj of arr) {
+      if (obj._id) delete obj._id;
       await fetch(`${API}/api/${name}`, {
         method: "POST",
-        headers: { 
+        headers: {
           "Content-Type": "application/json",
           "x-admin-secret": ADMIN_SECRET
         },
-        body: JSON.stringify(item)
+        body: JSON.stringify(obj)
       });
     }
 
-    alert(name + " saved successfully!");
-  } catch (e) {
-    alert("Invalid JSON!");
+    // RELOAD COLLECTION TO VIEW UPDATED DATA
+    await loadCollection(name);
+
+    alert(name.toUpperCase() + " updated successfully!");
+  } catch (err) {
+    alert("Invalid JSON format!");
   }
 }
 
-// =====================================
-// UPDATE BY ID
-// =====================================
-async function updateById(name) {
-  const id = document.getElementById(name + "_id").value;
-  const txt = document.getElementById(name + "_single").value;
-
-  try {
-    const obj = JSON.parse(txt);
-
-    await fetch(`${API}/api/${name}/${id}`, {
-      method: "PUT",
-      headers: { 
-        "Content-Type": "application/json",
-        "x-admin-secret": ADMIN_SECRET
-      },
-      body: JSON.stringify(obj)
-    });
-
-    alert("Updated!");
-  } catch (e) {
-    alert("Invalid JSON!");
-  }
-}
-
-// =====================================
-// DELETE BY ID
-// =====================================
-async function deleteById(name) {
-  const id = document.getElementById(name + "_id").value;
-
-  await fetch(`${API}/api/${name}/${id}`, {
-    method: "DELETE",
-    headers: { "x-admin-secret": ADMIN_SECRET }
-  });
-
-  alert("Deleted!");
-}
-</script>
-
-
-<!-- ========================= -->
-<!-- COLLECTION UI GENERATOR   -->
-<!-- ========================= -->
-<script>
-function createCollectionUI(name) {
+// ===============================
+// UI GENERATOR
+// ===============================
+function createUI(name) {
   document.write(`
     <div class="box">
       <h2>${name.toUpperCase()} Collection</h2>
-
-      <button onclick="loadCollection('${name}')">Load</button>
-      <button onclick="saveCollection('${name}')">Save All</button>
-
-      <h4>Full JSON Array:</h4>
+      <button onclick="updateCollection('${name}')">Update JSON</button>
       <textarea id="${name}_area">[]</textarea>
-
-      <h4>Update/Delete Single Document:</h4>
-      <input id="${name}_id" placeholder="Enter Document _id"><br><br>
-      <textarea id="${name}_single">{}</textarea><br>
-      <button onclick="updateById('${name}')">Update by ID</button>
-      <button onclick="deleteById('${name}')">Delete by ID</button>
     </div>
   `);
 }
 
-// lowercase collections (must match backend)
-createCollectionUI("links");
-createCollectionUI("data");
-createCollectionUI("toedit");
-createCollectionUI("tohide");
+// Build UI
+createUI("links");
+createUI("data");
+createUI("toedit");
+createUI("tohide");
+
+// Auto-load everything on page load
+window.onload = () => {
+  ["links", "data", "toedit", "tohide"].forEach(loadCollection);
+};
 </script>
 
 </body>

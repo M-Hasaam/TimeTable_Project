@@ -98,6 +98,33 @@ collectionRoutes("toedit");
 collectionRoutes("tohide");
 collectionRoutes("links");
 
+app.post("/api/replace/:name", async (req, res) => {
+  if (!protect(req, res)) return;
+
+  try {
+    const name = req.params.name;
+    const newData = req.body;
+
+    if (!Array.isArray(newData)) {
+      return res.status(400).json({ error: "Body must be an array" });
+    }
+
+    const db = client.db("FAST_TimeTable_Admin");
+    const col = db.collection(name);
+
+    await col.deleteMany({});
+    if (newData.length > 0) {
+      await col.insertMany(newData);
+    }
+
+    res.json({ ok: true, replaced: newData.length });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: "Failed to replace data" });
+  }
+});
+
+
 app.use((req, res) => {
   res.send("Backend running");
 });
