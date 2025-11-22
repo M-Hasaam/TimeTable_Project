@@ -30903,56 +30903,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Info Sec (CS-C) ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 9,
-          "left": 22,
-          "bottom": 9,
-          "right": 25
-        },
-        "row_idx": 8,
-        "col": 22,
-        "RoomName": "C-302",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Deep Learning (CS-B, G-2)ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 9,
-          "left": 27,
-          "bottom": 9,
-          "right": 30
-        },
-        "row_idx": 8,
-        "col": 27,
-        "RoomName": "C-302",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "Research Methodology (DS)",
         "bgColor": "#bfbfbf",
         "fgColor": "#bfbfbf",
@@ -31028,56 +30978,6 @@
           }
         ],
         "CourseBatch": "BS AI (2023)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Sessional-II Retake Exam",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 10,
-          "left": 22,
-          "bottom": 10,
-          "right": 25
-        },
-        "row_idx": 9,
-        "col": 22,
-        "RoomName": "C-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Sessional-II Retake Exam",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 10,
-          "left": 27,
-          "bottom": 10,
-          "right": 30
-        },
-        "row_idx": 9,
-        "col": 27,
-        "RoomName": "C-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Friday",
@@ -31165,35 +31065,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Adv AI (AI-A)ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 11,
-          "left": 22,
-          "bottom": 11,
-          "right": 30
-        },
-        "row_idx": 10,
-        "col": 22,
-        "RoomName": "C-304",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          },
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "Adv AI (AI-A)",
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
@@ -31277,35 +31148,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-H) 02:30-04:15 ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 12,
-          "left": 22,
-          "bottom": 12,
-          "right": 28
-        },
-        "row_idx": 11,
-        "col": 22,
-        "RoomName": "C-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          },
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "Reserved for FSM",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
@@ -31349,56 +31191,6 @@
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2024)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Prog for AI (AI-A)ReSch",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
-        "position": {
-          "top": 13,
-          "left": 22,
-          "bottom": 13,
-          "right": 25
-        },
-        "row_idx": 12,
-        "col": 22,
-        "RoomName": "C-307",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS AI (2024)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Prog for AI (AI-B)ReSch",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
-        "position": {
-          "top": 13,
-          "left": 27,
-          "bottom": 13,
-          "right": 30
-        },
-        "row_idx": 12,
-        "col": 27,
-        "RoomName": "C-307",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
           }
         ],
         "CourseBatch": "BS AI (2024)"
@@ -31452,35 +31244,6 @@
           }
         ],
         "CourseBatch": "BS SE (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "PF Lab (CY-C)ReSch Karakoram I",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
-        "position": {
-          "top": 14,
-          "left": 22,
-          "bottom": 14,
-          "right": 30
-        },
-        "row_idx": 13,
-        "col": 22,
-        "RoomName": "C-308",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          },
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CY (2025)"
       },
       {
         "sheet": "Friday",
@@ -31568,7 +31331,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Algo (SE-A)Cancelled",
+        "text": "Algo (SE-A)",
         "bgColor": "#dd7e6b",
         "fgColor": "#dd7e6b",
         "position": {
@@ -31643,35 +31406,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "IICT Lab (CS-C) ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 16,
-          "left": 22,
-          "bottom": 16,
-          "right": 30
-        },
-        "row_idx": 15,
-        "col": 22,
-        "RoomName": "C-310",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          },
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "S/w Const (SE-B)",
         "bgColor": "#dd7e6b",
         "fgColor": "#dd7e6b",
@@ -31697,7 +31431,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Algo (SE-B)Cancelled",
+        "text": "Algo (SE-B)",
         "bgColor": "#dd7e6b",
         "fgColor": "#dd7e6b",
         "position": {
@@ -31802,81 +31536,6 @@
         "fgColor": "#ffffff",
         "position": {
           "top": 18,
-          "left": 4,
-          "bottom": 18,
-          "right": 7
-        },
-        "row_idx": 17,
-        "col": 4,
-        "RoomName": "C-401",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Tech Mgt (CS)ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 18,
-          "left": 9,
-          "bottom": 18,
-          "right": 12
-        },
-        "row_idx": 17,
-        "col": 9,
-        "RoomName": "C-401",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Tech Mgt (CS)ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 18,
-          "left": 14,
-          "bottom": 18,
-          "right": 17
-        },
-        "row_idx": 17,
-        "col": 14,
-        "RoomName": "C-401",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 18,
           "left": 22,
           "bottom": 18,
           "right": 25
@@ -31918,110 +31577,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Calculus (AI-B)ReSch",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
-        "position": {
-          "top": 19,
-          "left": 4,
-          "bottom": 19,
-          "right": 7
-        },
-        "row_idx": 18,
-        "col": 4,
-        "RoomName": "C-402",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Calculus (AI-B)ReSch",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
-        "position": {
-          "top": 19,
-          "left": 9,
-          "bottom": 19,
-          "right": 12
-        },
-        "row_idx": 18,
-        "col": 9,
-        "RoomName": "C-402",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Deep Learning (CS-A, G-2)  ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 19,
-          "left": 14,
-          "bottom": 19,
-          "right": 17
-        },
-        "row_idx": 18,
-        "col": 14,
-        "RoomName": "C-402",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Reserved for Prog for AI Lab (AI-C)",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
-        "position": {
-          "top": 19,
-          "left": 22,
-          "bottom": 19,
-          "right": 30
-        },
-        "row_idx": 18,
-        "col": 22,
-        "RoomName": "C-402",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          },
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS AI (2024)"
       },
       {
         "sheet": "Friday",
@@ -32076,60 +31631,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Islamic (SE-C) 09:00-10:45 ReSch",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
-        "position": {
-          "top": 21,
-          "left": 4,
-          "bottom": 21,
-          "right": 9
-        },
-        "row_idx": 20,
-        "col": 4,
-        "RoomName": "C-404",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS SE (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Ideology of Pak (AI-B) ReSch 01:15",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
-        "position": {
-          "top": 21,
-          "left": 14,
-          "bottom": 21,
-          "right": 17
-        },
-        "row_idx": 20,
-        "col": 14,
-        "RoomName": "C-404",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -32176,35 +31677,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Func Eng Lab (CS-E2)  ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 22,
-          "left": 4,
-          "bottom": 22,
-          "right": 12
-        },
-        "row_idx": 21,
-        "col": 4,
-        "RoomName": "C-405",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",
@@ -32259,35 +31731,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "IICT Lab (CY-C) ReSch",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
-        "position": {
-          "top": 23,
-          "left": 4,
-          "bottom": 23,
-          "right": 12
-        },
-        "row_idx": 22,
-        "col": 4,
-        "RoomName": "C-406",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CY (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -32334,60 +31777,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Comp Vision Lab (AI-C)ReSch",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 24,
-          "left": 4,
-          "bottom": 24,
-          "right": 12
-        },
-        "row_idx": 23,
-        "col": 4,
-        "RoomName": "C-407",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "COAL (CS-C)ReSch",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
-        "position": {
-          "top": 24,
-          "left": 14,
-          "bottom": 24,
-          "right": 17
-        },
-        "row_idx": 23,
-        "col": 14,
-        "RoomName": "C-407",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2024)"
       },
       {
         "sheet": "Friday",
@@ -32447,31 +31836,6 @@
         "fgColor": "#ffffff",
         "position": {
           "top": 25,
-          "left": 4,
-          "bottom": 25,
-          "right": 7
-        },
-        "row_idx": 24,
-        "col": 4,
-        "RoomName": "C-408",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
           "left": 27,
           "bottom": 25,
           "right": 30
@@ -32488,60 +31852,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 4,
-          "bottom": 26,
-          "right": 7
-        },
-        "row_idx": 25,
-        "col": 4,
-        "RoomName": "C-409",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-A) 11:30-01:15 ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 26,
-          "left": 11,
-          "bottom": 26,
-          "right": 17
-        },
-        "row_idx": 25,
-        "col": 11,
-        "RoomName": "C-409",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",
@@ -32592,35 +31902,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Comp Vision Lab (AI-A)ReSch",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 27,
-          "left": 4,
-          "bottom": 27,
-          "right": 12
-        },
-        "row_idx": 26,
-        "col": 4,
-        "RoomName": "C-410",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2022)"
       },
       {
         "sheet": "Friday",
@@ -32646,85 +31927,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Comp Vision Lab (AI-B)ReSch",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 27,
-          "left": 22,
-          "bottom": 27,
-          "right": 25
-        },
-        "row_idx": 26,
-        "col": 22,
-        "RoomName": "C-410",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 27,
-          "left": 27,
-          "bottom": 27,
-          "right": 30
-        },
-        "row_idx": 26,
-        "col": 27,
-        "RoomName": "C-410",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "IICT Lab (CS-D) ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 28,
-          "left": 4,
-          "bottom": 28,
-          "right": 12
-        },
-        "row_idx": 27,
-        "col": 4,
-        "RoomName": "D-301",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",
@@ -32779,35 +31981,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (SE-D) 09:00-10:45 ReSch",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
-        "position": {
-          "top": 29,
-          "left": 4,
-          "bottom": 29,
-          "right": 9
-        },
-        "row_idx": 28,
-        "col": 4,
-        "RoomName": "D-302",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS SE (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "OOP (CS-A)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -32829,60 +32002,6 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Data St Lab (SE-C)ReSch",
-        "bgColor": "#85200c",
-        "fgColor": "#85200c",
-        "position": {
-          "top": 30,
-          "left": 4,
-          "bottom": 30,
-          "right": 12
-        },
-        "row_idx": 29,
-        "col": 4,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS SE (2024)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "LA (CS-B) ReSch",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
-        "position": {
-          "top": 30,
-          "left": 14,
-          "bottom": 30,
-          "right": 17
-        },
-        "row_idx": 29,
-        "col": 14,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2024)"
       },
       {
         "sheet": "Friday",
@@ -33212,26 +32331,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "Comp Vision Lab (AI) Sessional Exam",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 41,
-          "left": 14,
-          "bottom": 41,
-          "right": 17
-        },
-        "row_idx": 40,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "D-IT Lab 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "P  R  A  Y  E  R     B  R  E  A  K",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -33302,26 +32401,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "Comp Vision Lab (AI) Sessional Exam",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 42,
-          "left": 14,
-          "bottom": 42,
-          "right": 17
-        },
-        "row_idx": 41,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "D-IT Lab 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "ML Lab (AI-B)",
         "bgColor": "#6aa84f",
         "fgColor": "#6aa84f",
@@ -33372,26 +32451,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "Comp Vision Lab (AI) Sessional Exam",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 43,
-          "left": 14,
-          "bottom": 43,
-          "right": 17
-        },
-        "row_idx": 42,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "D-IT Lab 3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "OS Lab (AI-A)",
         "bgColor": "#6aa84f",
         "fgColor": "#6aa84f",
@@ -33438,51 +32497,6 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "Comp Vision Lab (AI) Sessional Exam",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 44,
-          "left": 14,
-          "bottom": 44,
-          "right": 17
-        },
-        "row_idx": 43,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "D-IT Lab 4",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "Data St Lab (DS-A)ReSch",
-        "bgColor": "#351c75",
-        "fgColor": "#351c75",
-        "position": {
-          "top": 44,
-          "left": 22,
-          "bottom": 44,
-          "right": 30
-        },
-        "row_idx": 43,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "D-IT Lab 4",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS DS (2024)"
       },
       {
         "sheet": "Friday",
@@ -33607,31 +32621,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 47,
-          "left": 4,
-          "bottom": 47,
-          "right": 8
-        },
-        "row_idx": 46,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "C-Margala 4",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "COAL Lab (AI-B) 10:30-01:15",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -33653,31 +32642,6 @@
           }
         ],
         "CourseBatch": "BS AI (2024)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "PF Lab (CY-B)ReSch",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
-        "position": {
-          "top": 47,
-          "left": 22,
-          "bottom": 47,
-          "right": 30
-        },
-        "row_idx": 46,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "C-Margala 4",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CY (2025)"
       },
       {
         "sheet": "Friday",
@@ -33732,56 +32696,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "PF Lab (CS-C) ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 49,
-          "left": 4,
-          "bottom": 49,
-          "right": 12
-        },
-        "row_idx": 48,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "Rawal 3 (B-232)",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "PF Lab (CS-E) ReSch Mehran - 1",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 49,
-          "left": 22,
-          "bottom": 49,
-          "right": 30
-        },
-        "row_idx": 48,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "Rawal 3 (B-232)",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "DB Lab (CY, 22)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -33803,31 +32717,6 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "IICT Lab (CS-B)ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 50,
-          "left": 22,
-          "bottom": 50,
-          "right": 30
-        },
-        "row_idx": 49,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "C-Rawal 4",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",
@@ -33927,56 +32816,6 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "IICT Lab (CS-J)ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 53,
-          "left": 4,
-          "bottom": 53,
-          "right": 12
-        },
-        "row_idx": 52,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "A-Mehran 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 53,
-          "left": 22,
-          "bottom": 53,
-          "right": 30
-        },
-        "row_idx": 52,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "A-Mehran 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
         "text": "Func Eng Lab (SE-A1)",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
@@ -33998,26 +32837,6 @@
           }
         ],
         "CourseBatch": "BS SE (2025)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "Func Eng Lab (CS-J1)ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 54,
-          "left": 14,
-          "bottom": 54,
-          "right": 17
-        },
-        "row_idx": 53,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "A-Mehran 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [],
-        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",
