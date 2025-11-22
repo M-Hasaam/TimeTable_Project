@@ -1,11 +1,11 @@
 name: 🔄 Sync DB (main → github_io)
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'FrontEnd_Web/public/DB/**'   # only trigger when DB files change
+  # push:
+  #   branches:
+  #     - main
+  #   paths:
+  #     - 'FrontEnd_Web/public/DB/**'   # only trigger when DB files change
   workflow_dispatch:  # allow manual run
 
 permissions:
