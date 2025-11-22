@@ -2439,9 +2439,9 @@
         },
         {
           "col": 24,
-          "text": "Tutorial (25)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "Retake Exam Sessional-II",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 9,
             "left": 24,
@@ -2463,7 +2463,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Retake Exam Sessional-II",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -3633,36 +3633,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng Lab (CY-C1) ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 15,
             "left": 24,
-            "bottom": 15,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 15,
-            "left": 28,
-            "bottom": 15,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 15,
-            "left": 29,
             "bottom": 15,
             "right": 32
           }
@@ -3861,29 +3837,41 @@
             "top": 16,
             "left": 24,
             "bottom": 16,
-            "right": 27
+            "right": 24
           }
         },
         {
-          "col": 28,
+          "col": 25,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 16,
-            "left": 28,
+            "left": 25,
             "bottom": 16,
-            "right": 28
+            "right": 25
           }
         },
         {
-          "col": 29,
+          "col": 26,
+          "text": "Islamic (SE-A) 03:00-04:45 ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 16,
+            "left": 26,
+            "bottom": 16,
+            "right": 31
+          }
+        },
+        {
+          "col": 32,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 16,
-            "left": 29,
+            "left": 32,
             "bottom": 16,
             "right": 32
           }
@@ -4075,9 +4063,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Tutorial (25)",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 17,
             "left": 24,
@@ -5084,9 +5072,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Discrete (SE-A) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 22,
             "left": 9,
@@ -6679,9 +6667,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St (CS-E) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 29,
             "left": 29,
@@ -11726,7 +11714,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved LADS Nexus",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11750,7 +11738,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved LADS Nexus",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11923,9 +11911,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-F)  ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 53,
             "left": 19,
@@ -11947,7 +11935,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved LADS Nexus",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11971,7 +11959,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved LADS Nexus",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -12341,12 +12329,36 @@
         },
         {
           "col": 14,
+          "text": "Psychology (AI-B) ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
+          "position": {
+            "top": 55,
+            "left": 14,
+            "bottom": 55,
+            "right": 17
+          }
+        },
+        {
+          "col": 18,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 55,
-            "left": 14,
+            "left": 18,
+            "bottom": 55,
+            "right": 18
+          }
+        },
+        {
+          "col": 19,
+          "text": "Psychology (AI-A) ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
+          "position": {
+            "top": 55,
+            "left": 19,
             "bottom": 55,
             "right": 22
           }
@@ -13677,9 +13689,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PF Lab (CY-A) ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 63,
             "left": 14,
@@ -14814,9 +14826,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng Lab (SE-A1) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 72,
             "left": 14,
@@ -19979,9 +19991,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Ideology of Pak (SE-D) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 23,
             "left": 19,
@@ -23419,9 +23431,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CS-D) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 39,
             "left": 4,
@@ -28180,7 +28192,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -28545,9 +28557,9 @@
         },
         {
           "col": 29,
-          "text": "Civics Session CS (E, F, G) 18 Nov",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "",
+          "bgColor": "#000000",
+          "fgColor": "#000000",
           "position": {
             "top": 61,
             "left": 29,
@@ -35126,9 +35138,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Islamic (CY-C) 10:00-11:00 ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 21,
             "left": 9,
@@ -37903,9 +37915,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Discrete (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 34,
             "left": 4,
@@ -40555,9 +40567,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Org Behavior (AI-C) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 46,
             "left": 4,
@@ -49591,7 +49603,7 @@
         },
         {
           "col": 14,
-          "text": "Discrete (SE-A)Cancelled",
+          "text": "Discrete (SE-A)",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -49627,7 +49639,7 @@
         },
         {
           "col": 25,
-          "text": "Islamic (SE-C) 03:00-04:45Cancelled",
+          "text": "Islamic (SE-C) 03:00-04:45",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -49812,7 +49824,7 @@
         },
         {
           "col": 19,
-          "text": "Discrete (SE-B)Cancelled",
+          "text": "Discrete (SE-B)",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -49843,41 +49855,29 @@
             "top": 19,
             "left": 24,
             "bottom": 19,
-            "right": 24
+            "right": 27
           }
         },
         {
-          "col": 25,
+          "col": 28,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 19,
-            "left": 25,
+            "left": 28,
             "bottom": 19,
-            "right": 25
+            "right": 28
           }
         },
         {
-          "col": 26,
+          "col": 29,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 19,
-            "left": 26,
-            "bottom": 19,
-            "right": 31
-          }
-        },
-        {
-          "col": 32,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 19,
-            "left": 32,
+            "left": 29,
             "bottom": 19,
             "right": 32
           }
@@ -51568,9 +51568,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Ideology of Pak (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 27,
             "left": 14,
@@ -51605,8 +51605,8 @@
         {
           "col": 23,
           "text": "",
-          "bgColor": "#f1c232",
-          "fgColor": "#f1c232",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 27,
             "left": 23,
@@ -52207,7 +52207,7 @@
         },
         {
           "col": 19,
-          "text": "Discrete (CS-F)Cancelled",
+          "text": "Discrete (CS-F)",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -52255,9 +52255,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St (CS-D) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 30,
             "left": 29,
@@ -56161,9 +56161,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Discrete (DS-B) ReSch",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
           "position": {
             "top": 48,
             "left": 14,
@@ -59361,9 +59361,9 @@
         },
         {
           "col": 24,
-          "text": "COAL Lab (CS-B)",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "Reserved for Quantum Workshop",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 64,
             "left": 24,
@@ -59885,9 +59885,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "COAL Lab (CS-B)",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 68,
             "left": 24,
@@ -63804,9 +63804,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Numerical (CS, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 15,
             "left": 22,
@@ -64669,12 +64669,36 @@
         },
         {
           "col": 4,
-          "text": "Func Eng Lab (CY-B2)  ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 20,
             "left": 4,
+            "bottom": 20,
+            "right": 7
+          }
+        },
+        {
+          "col": 8,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 8,
+            "bottom": 20,
+            "right": 8
+          }
+        },
+        {
+          "col": 9,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 9,
             "bottom": 20,
             "right": 12
           }
@@ -64693,9 +64717,9 @@
         },
         {
           "col": 14,
-          "text": "Prob & Stats (SE-A) ReSch",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 20,
             "left": 14,
@@ -65051,9 +65075,9 @@
         },
         {
           "col": 14,
-          "text": "LA (DS-A)  ReSch",
-          "bgColor": "#351c75",
-          "fgColor": "#351c75",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 22,
             "left": 14,
@@ -65224,9 +65248,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (CS-B)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 23,
             "left": 14,
@@ -65570,9 +65594,9 @@
         },
         {
           "col": 9,
-          "text": "PF (CS-H) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 9,
@@ -65594,9 +65618,9 @@
         },
         {
           "col": 14,
-          "text": "PF (CS-C) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 14,
@@ -65618,9 +65642,9 @@
         },
         {
           "col": 22,
-          "text": "PF (CS-J) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 22,
@@ -66632,7 +66656,7 @@
         },
         {
           "col": 4,
-          "text": "GDGOC",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66656,7 +66680,7 @@
         },
         {
           "col": 9,
-          "text": "GDGOC",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66680,7 +66704,7 @@
         },
         {
           "col": 14,
-          "text": "GDGOC",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66704,7 +66728,7 @@
         },
         {
           "col": 22,
-          "text": "GDGOC",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66728,7 +66752,7 @@
         },
         {
           "col": 27,
-          "text": "GDGOC",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66829,7 +66853,7 @@
         },
         {
           "col": 4,
-          "text": "AI&DS Welcome",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -67247,9 +67271,9 @@
         },
         {
           "col": 9,
-          "text": "Gen AI (CS-A, G-1) ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 34,
             "left": 9,
@@ -67444,9 +67468,9 @@
         },
         {
           "col": 9,
-          "text": "Gen AI (CS-B, G-1) ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 35,
             "left": 9,
@@ -67641,9 +67665,9 @@
         },
         {
           "col": 9,
-          "text": "Gen AI (CS-C, G-1) ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 36,
             "left": 9,
@@ -67814,7 +67838,7 @@
         },
         {
           "col": 4,
-          "text": "PF Demos",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -67838,9 +67862,9 @@
         },
         {
           "col": 9,
-          "text": "Gen AI (CS-D, G-1) ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 37,
             "left": 9,
@@ -67862,7 +67886,7 @@
         },
         {
           "col": 14,
-          "text": "PF Demos",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -69304,7 +69328,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -69590,7 +69614,7 @@
         },
         {
           "col": 22,
-          "text": "PF Lab (CS-E) ReSch",
+          "text": "PF Lab (CS-E) ReSch Mehran - 1",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -70066,9 +70090,9 @@
         },
         {
           "col": 22,
-          "text": "Comp Vision Lab (AI-D)ReSch",
-          "bgColor": "#b6d7a8",
-          "fgColor": "#b6d7a8",
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 53,
             "left": 22,
