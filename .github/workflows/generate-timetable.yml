@@ -1,9 +1,6 @@
 name: Generate Timetable Data
 
 on:
-  # push:
-  #   branches:
-  #     - main
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
@@ -28,6 +25,27 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4 pytz
 
+      # ------------------------------
+      # 🔥 DECRYPT ALL .py.enc FILES
+      # ------------------------------
+      - name: Decrypt Python scripts
+        env:
+          PY_PASSWORD: ${{ secrets.PY_PASSWORD }}
+        run: |
+          cd Python
+          for f in *.py.enc; do
+            base="${f%.py.enc}"
+            echo "Decrypting $f -> $base.py"
+            openssl enc -aes-256-cbc -d -pbkdf2 -iter 100000 \
+              -in "$f" \
+              -out "$base.py" \
+              -pass pass:"$PY_PASSWORD"
+          done
+          cd ..
+
+      # ------------------------------
+      # RUN decrypted Python scripts
+      # ------------------------------
       - name: Run Python scripts
         run: |
           cd Python
