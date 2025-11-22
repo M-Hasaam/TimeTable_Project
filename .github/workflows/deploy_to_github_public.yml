@@ -23,23 +23,22 @@ jobs:
         with:
           node-version: 20
 
-      - name: 📝 Apply temporary fixes to vite.config.js
+      ###############################################
+      #  SAFE HEREDOC → NO RED UNDERLINES
+      ###############################################
+      - name: 📝 Apply temporary vite.config.js
         working-directory: ./FrontEnd_Web
         run: |
-          echo "import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
+          cat <<EOF > vite.config.js
+import { defineConfig } from "vite"
+import react from "@vitejs/plugin-react"
+import tailwindcss from "@tailwindcss/vite"
 
 export default defineConfig({
-  base: '/FAST_TimeTable/',
-  plugins: [react(), tailwindcss()],
-})" > vite.config.js
-
-      - name: 📝 (Optional) Fix package.json if needed
-        working-directory: ./FrontEnd_Web
-        run: |
-          jq '.homepage="https://m-hasaam.github.io/FAST_TimeTable/"' package.json > package.tmp.json
-          mv package.tmp.json package.json
+  base: "/FAST_TimeTable/",
+  plugins: [react(), tailwindcss()]
+})
+EOF
 
       - name: 📦 Install frontend dependencies
         working-directory: ./FrontEnd_Web
@@ -49,7 +48,10 @@ export default defineConfig({
         working-directory: ./FrontEnd_Web
         run: npm run build
 
-      - name: 📤 Deploy dist/ to PUBLIC repo FAST_TimeTable
+      ###############################################
+      # DEPLOY TO PUBLIC REPO
+      ###############################################
+      - name: 📤 Deploy to FAST_TimeTable public repo
         run: |
           git clone "https://x-access-token:${{ secrets.PUBLIC_REPO_PAT }}@github.com/M-Hasaam/FAST_TimeTable.git" public_repo
 
