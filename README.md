@@ -6,14 +6,13 @@
 
 ## 🌐 Live Demos  
 
-| Platform | Link |
-|----------|------|
-| Web (GitHub Pages) | [https://m-hasaam.github.io/FAST_TimeTable/](https://m-hasaam.github.io/FAST_TimeTable/) |
-| Web (Render) | [https://fast-timetable.onrender.com/](https://fast-timetable.onrender.com/) |
-| Web (Vercel) | [https://fast-isb-timetable.vercel.app/](https://fast-isb-timetable.vercel.app/) |
-
-
-
+| Type | Platform | URL |
+|------|----------|-----|
+| 🎓 **Main Timetable (Frontend)** | GitHub Pages | https://m-hasaam.github.io/FAST_TimeTable/ |
+| 🌍 **Main Timetable (Frontend)** | Render | https://fast-timetable.onrender.com/ |
+| ⚡ **Main Timetable (Frontend)** | Vercel | https://fast-isb-timetable.vercel.app/ |
+| 🔐 **Admin Panel** | Vercel | https://timetable-admin.vercel.app/ |
+| 🖥️ **Backend API** | Render | https://timetable-server-gxld.onrender.com/ |
 
 ---
 
