@@ -8,7 +8,7 @@
 
 | Platform | Link |
 |----------|------|
-| Web (GitHub Pages) | [https://m-hasaam.github.io/group6_classEase/](https://m-hasaam.github.io/group6_classEase/) |
+| Web (GitHub Pages) | [https://m-hasaam.github.io/FAST_TimeTable/](https://m-hasaam.github.io/FAST_TimeTable/) |
 | Web (Render) | [https://fast-timetable.onrender.com/](https://fast-timetable.onrender.com/) |
 | Web (Vercel) | [https://fast-isb-timetable.vercel.app/](https://fast-isb-timetable.vercel.app/) |
 
