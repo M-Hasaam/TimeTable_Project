@@ -1,4 +1,4 @@
-name: 🚀 Deploy Frontend to FAST_TimeTable
+name: "🚀 Deploy Frontend to FAST_TimeTable"
 
 on:
   push:
@@ -13,23 +13,20 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 🧩 Checkout PRIVATE repo
+      - name: "🧩 Checkout PRIVATE repo"
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GH_PAT }}
 
-      - name: 🧰 Set up Node.js
+      - name: "🧰 Set up Node.js"
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      ###############################################
-      #  SAFE HEREDOC → NO RED UNDERLINES
-      ###############################################
-      - name: 📝 Apply temporary vite.config.js
+      - name: "📝 Apply temporary vite.config.js"
         working-directory: ./FrontEnd_Web
         run: |
-          cat <<EOF > vite.config.js
+          cat << 'EOF' > vite.config.js
 import { defineConfig } from "vite"
 import react from "@vitejs/plugin-react"
 import tailwindcss from "@tailwindcss/vite"
@@ -40,18 +37,15 @@ export default defineConfig({
 })
 EOF
 
-      - name: 📦 Install frontend dependencies
+      - name: "📦 Install frontend dependencies"
         working-directory: ./FrontEnd_Web
         run: npm install
 
-      - name: 🏗 Build frontend
+      - name: "🏗 Build frontend"
         working-directory: ./FrontEnd_Web
         run: npm run build
 
-      ###############################################
-      # DEPLOY TO PUBLIC REPO
-      ###############################################
-      - name: 📤 Deploy to FAST_TimeTable public repo
+      - name: "📤 Deploy to FAST_TimeTable public repo"
         run: |
           git clone "https://x-access-token:${{ secrets.PUBLIC_REPO_PAT }}@github.com/M-Hasaam/FAST_TimeTable.git" public_repo
 
