@@ -2,105 +2,153 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Admin Panel — Timetable</title>
+  <title>Admin Panel — FAST Timetable DB</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width:900px; margin:24px auto; }
-    textarea { width:100%; height:320px; font-family: monospace; font-size:13px; }
-    .row { display:flex; gap:8px; margin-bottom:8px; }
-    .col { flex:1; }
-    button { padding:8px 12px; }
-    input[type=file] { padding:6px 0; }
-    .small { font-size:13px; color:#555; margin-top:8px; }
+    body { font-family: Arial; max-width:1100px; margin:20px auto; }
+    h2 { margin-top:40px; }
+    textarea { width:100%; height:260px; font-family: monospace; font-size:13px; margin-top:6px;}
+    button { padding:7px 12px; margin-right:6px; }
+    input { padding:6px; width:260px; }
+    .box { padding:15px; border:1px solid #ccc; margin-bottom:25px; border-radius:6px; }
   </style>
 </head>
+
 <body>
-  <h2>Admin Panel — Timetable Manual Overrides</h2>
 
-  <div class="row">
-    <div class="col">
-      <button id="loadBtn">Load overrides</button>
-      <button id="saveBtn">Save overrides</button>
-      <button id="downloadBtn">Download overrides</button>
+<h1>FAST TimeTable — Admin Database Panel</h1>
+<p style="color:#555;">Manage MongoDB Collections: DATA, ToEdit, ToHide, LINKS</p>
+
+<script>
+// =====================================
+// CONFIG
+// =====================================
+const API = "http://localhost:5000";
+const ADMIN_SECRET = "FASTadmin2025";   // <-- Your admin secret here
+
+// =====================================
+// LOAD FULL COLLECTION
+// =====================================
+async function loadCollection(name) {
+  const res = await fetch(`${API}/api/${name}`);
+  const data = await res.json();
+  document.getElementById(name + "_area").value = JSON.stringify(data, null, 2);
+}
+
+// =====================================
+// SAVE FULL COLLECTION (DELETE + INSERT)
+// =====================================
+async function saveCollection(name) {
+  const txt = document.getElementById(name + "_area").value;
+
+  try {
+    const arr = JSON.parse(txt);
+
+    if (!Array.isArray(arr)) {
+      alert("JSON must be an array!");
+      return;
+    }
+
+    // First delete all items one-by-one
+    const existing = await fetch(`${API}/api/${name}`).then(r => r.json());
+
+    for (let item of existing) {
+      await fetch(`${API}/api/${name}/${item._id}`, {
+        method: "DELETE",
+        headers: { "x-admin-secret": ADMIN_SECRET }
+      });
+    }
+
+    // Insert new ones
+    for (let item of arr) {
+      if (item._id) delete item._id;
+
+      await fetch(`${API}/api/${name}`, {
+        method: "POST",
+        headers: { 
+          "Content-Type": "application/json",
+          "x-admin-secret": ADMIN_SECRET
+        },
+        body: JSON.stringify(item)
+      });
+    }
+
+    alert(name + " saved successfully!");
+  } catch (e) {
+    alert("Invalid JSON!");
+  }
+}
+
+// =====================================
+// UPDATE BY ID
+// =====================================
+async function updateById(name) {
+  const id = document.getElementById(name + "_id").value;
+  const txt = document.getElementById(name + "_single").value;
+
+  try {
+    const obj = JSON.parse(txt);
+
+    await fetch(`${API}/api/${name}/${id}`, {
+      method: "PUT",
+      headers: { 
+        "Content-Type": "application/json",
+        "x-admin-secret": ADMIN_SECRET
+      },
+      body: JSON.stringify(obj)
+    });
+
+    alert("Updated!");
+  } catch (e) {
+    alert("Invalid JSON!");
+  }
+}
+
+// =====================================
+// DELETE BY ID
+// =====================================
+async function deleteById(name) {
+  const id = document.getElementById(name + "_id").value;
+
+  await fetch(`${API}/api/${name}/${id}`, {
+    method: "DELETE",
+    headers: { "x-admin-secret": ADMIN_SECRET }
+  });
+
+  alert("Deleted!");
+}
+</script>
+
+
+<!-- ========================= -->
+<!-- COLLECTION UI GENERATOR   -->
+<!-- ========================= -->
+<script>
+function createCollectionUI(name) {
+  document.write(`
+    <div class="box">
+      <h2>${name.toUpperCase()} Collection</h2>
+
+      <button onclick="loadCollection('${name}')">Load</button>
+      <button onclick="saveCollection('${name}')">Save All</button>
+
+      <h4>Full JSON Array:</h4>
+      <textarea id="${name}_area">[]</textarea>
+
+      <h4>Update/Delete Single Document:</h4>
+      <input id="${name}_id" placeholder="Enter Document _id"><br><br>
+      <textarea id="${name}_single">{}</textarea><br>
+      <button onclick="updateById('${name}')">Update by ID</button>
+      <button onclick="deleteById('${name}')">Delete by ID</button>
     </div>
-    <div class="col">
-      <input id="excelFile" type="file" accept=".xlsx,.xls">
-      <button id="uploadExcelBtn">Upload Excel</button>
-    </div>
-  </div>
+  `);
+}
 
-  <label>Quick single-slot patch (JSON):</label>
-  <textarea id="patchArea">{}</textarea>
-  <div class="row">
-    <button id="applyPatchBtn">Apply patch</button>
-    <div class="small">Example: {"{"}"BSCS-3A":{"Monday 9AM":{"room":"C-12"}}{"}"}</div>
-  </div>
+// lowercase collections (must match backend)
+createCollectionUI("links");
+createCollectionUI("data");
+createCollectionUI("toedit");
+createCollectionUI("tohide");
+</script>
 
-  <hr>
-
-  <label>Full manual overrides JSON:</label>
-  <textarea id="mainArea">{}</textarea>
-
-  <script>
-    const API = "http://localhost:8001";
-
-    async function load() {
-      const res = await fetch(API + "/overrides");
-      const data = await res.json();
-      document.getElementById("mainArea").value = JSON.stringify(data, null, 2);
-    }
-
-    async function save() {
-      let txt = document.getElementById("mainArea").value;
-      try {
-        const obj = JSON.parse(txt);
-        await fetch(API + "/overrides", {
-          method: "POST",
-          headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({data: obj})
-        });
-        alert("saved");
-      } catch (e) {
-        alert("invalid json");
-      }
-    }
-
-    async function download() {
-      window.open(API + "/download_manual", "_blank");
-    }
-
-    async function applyPatch() {
-      let txt = document.getElementById("patchArea").value;
-      try {
-        const obj = JSON.parse(txt);
-        await fetch(API + "/override/slot", {
-          method: "POST",
-          headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({data: obj})
-        });
-        alert("patch applied")
-        await load();
-      } catch (e) {
-        alert("invalid json");
-      }
-    }
-
-    async function uploadExcel() {
-      const f = document.getElementById("excelFile").files[0];
-      if (!f) { alert("choose file"); return; }
-      const fd = new FormData();
-      fd.append("file", f);
-      const res = await fetch(API + "/upload_excel", { method: "POST", body: fd });
-      const j = await res.json();
-      if (res.ok) alert("uploaded: " + j.filename); else alert("upload failed");
-    }
-
-    document.getElementById("loadBtn").onclick = load;
-    document.getElementById("saveBtn").onclick = save;
-    document.getElementById("downloadBtn").onclick = download;
-    document.getElementById("applyPatchBtn").onclick = applyPatch;
-    document.getElementById("uploadExcelBtn").onclick = uploadExcel;
-
-    load();
-  </script>
 </body>
 </html>
