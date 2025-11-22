@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-  pull_request:
-    branches:
-      - main
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
@@ -18,6 +15,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -47,7 +46,9 @@ jobs:
           mv Python/*.html HTML/ || true
           mv Python/*.json JSON/ || true
 
-      - name: Push generated files inside same repo
+      - name: Push updated JSON + HTML to SAME repository
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -59,4 +60,7 @@ jobs:
 
           git add HTML JSON FrontEnd_Web/public/DB/TimeTable.json
           git commit -m "$COMMIT_MESSAGE" || echo "No changes to commit"
-          git push
+
+          git remote set-url origin "https://x-access-token:${GH_PAT}@github.com/M-Hasaam/group6_classEase.git"
+
+          git push origin main
