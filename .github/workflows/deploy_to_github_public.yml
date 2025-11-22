@@ -26,16 +26,22 @@ jobs:
       - name: "Generate vite.config.js"
         working-directory: ./FrontEnd_Web
         run: |
-          cat > vite.config.js <<'EOF'
+          cat > vite.config.js << 'EOF'
           import { defineConfig } from "vite"
           import react from "@vitejs/plugin-react"
           import tailwindcss from "@tailwindcss/vite"
-          
+
           export default defineConfig({
             base: "/FAST_TimeTable/",
             plugins: [react(), tailwindcss()]
           })
           EOF
+
+      # ✅ TEMPORARY: Inject basename for GitHub Pages
+      - name: "Inject basename into App.jsx"
+        working-directory: ./FrontEnd_Web
+        run: |
+          sed -i 's|<BrowserRouter>|<BrowserRouter basename="/FAST_TimeTable">|' src/App.jsx
 
       - name: "Install frontend dependencies"
         working-directory: ./FrontEnd_Web
@@ -44,6 +50,12 @@ jobs:
       - name: "Build frontend"
         working-directory: ./FrontEnd_Web
         run: npm run build
+
+      # ✅ Restore original App.jsx so Vercel / Render remain clean
+      - name: "Restore original App.jsx (remove basename)"
+        working-directory: ./FrontEnd_Web
+        run: |
+          sed -i 's|<BrowserRouter basename="/FAST_TimeTable">|<BrowserRouter>|' src/App.jsx
 
       - name: "Deploy to FAST_TimeTable public repo"
         run: |
