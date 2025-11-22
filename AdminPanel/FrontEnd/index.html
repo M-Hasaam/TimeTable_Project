@@ -4,98 +4,102 @@
     <meta charset="utf-8" />
     <title>FAST Timetable — Admin Panel</title>
 
- <style>
-  body {
-    font-family: "Inter", Arial, sans-serif;
-    max-width: 1100px;
-    margin: 30px auto;
-    background: #0f172a; /* deep navy */
-    color: #e2e8f0;
-  }
+    <style>
+      body {
+        font-family: "Inter", Arial, sans-serif;
+        max-width: 1100px;
+        margin: 30px auto;
+        background: #0f172a;
+        color: #e2e8f0;
+        padding: 0 20px;
+      }
 
-  h1 {
-    text-align: center;
-    color: #f8fafc;
-    font-size: 32px;
-    letter-spacing: -1px;
-    margin-bottom: 5px;
-  }
+      h1 {
+        text-align: center;
+        color: #f8fafc;
+        font-size: 32px;
+        margin-bottom: 8px;
+      }
 
-  p {
-    text-align: center;
-    color: #94a3b8;
-    font-size: 15px;
-    margin-bottom: 35px;
-  }
+      p {
+        text-align: center;
+        color: #94a3b8;
+        margin-bottom: 40px;
+        font-size: 15px;
+      }
 
-  .box {
-    padding: 20px;
-    margin-bottom: 35px;
-    border-radius: 14px;
-    background: rgba(30, 41, 59, 0.75);
-    border: 1px solid rgba(148, 163, 184, 0.15);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(8px);
-    transition: 0.15s ease-in-out;
-  }
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        align-items: stretch;
+      }
 
-  .box:hover {
-    transform: translateY(-3px);
-    border-color: rgba(148, 163, 184, 0.3);
-  }
+      .box {
+        padding: 20px;
+        border-radius: 14px;
+        background: rgba(30, 41, 59, 0.75);
+        border: 1px solid rgba(148, 163, 184, 0.15);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(8px);
+        transition: 0.15s ease-in-out;
+      }
 
-  h2 {
-    color: #f1f5f9;
-    font-size: 21px;
-    margin-bottom: 12px;
-  }
+      .box:hover {
+        transform: translateY(-3px);
+        border-color: rgba(148, 163, 184, 0.3);
+      }
 
-  button {
-    padding: 10px 18px;
-    background: linear-gradient(135deg, #3b82f6, #2563eb);
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s ease-in-out;
-    margin-bottom: 10px;
-  }
+      h2 {
+        font-size: 21px;
+        margin-bottom: 12px;
+        color: #f1f5f9;
+      }
 
-  button:hover {
-    background: linear-gradient(135deg, #2563eb, #1d4ed8);
-    transform: translateY(-2px);
-    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
-  }
+      button {
+        padding: 10px 18px;
+        background: linear-gradient(135deg, #3b82f6, #2563eb);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        cursor: pointer;
+        margin-bottom: 10px;
+        transition: 0.2s;
+      }
 
-  textarea {
-    width: 100%;
-    height: 260px;
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid #334155;
-    border-radius: 10px;
-    padding: 12px;
-    color: #e2e8f0;
-    font-family: "JetBrains Mono", monospace;
-    font-size: 14px;
-    outline: none;
-    resize: vertical;
-    transition: 0.15s ease-in-out;
-  }
+      button:hover {
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        transform: translateY(-2px);
+        box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+      }
 
-  textarea:focus {
-    border-color: #3b82f6;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
-    background: rgba(15, 23, 42, 1);
-  }
-</style>
+      textarea {
+        width: 100%;
+        height: 260px;
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid #334155;
+        border-radius: 10px;
+        padding: 12px;
+        color: #e2e8f0;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px;
+        resize: vertical;
+        transition: 0.15s;
+      }
 
+      textarea:focus {
+        border-color: #3b82f6;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+      }
+    </style>
   </head>
 
   <body>
     <h1>FAST Timetable — Admin Database Panel</h1>
     <p>Manage MongoDB Collections: LINKS, TOEDIT, TOHIDE</p>
+
+    <div class="container" id="panel"></div>
 
     <script>
       const API = "https://timetable-server-gxld.onrender.com";
@@ -104,17 +108,20 @@
       async function loadCollection(name) {
         const res = await fetch(`${API}/api/${name}`);
         const data = await res.json();
-        document.getElementById(`${name}_area`).value = JSON.stringify(
-          data,
-          null,
-          2
-        );
+        const box = document.getElementById(`${name}_area`);
+        if (box)
+          box.value = JSON.stringify(data, null, 2);
       }
 
       async function updateCollection(name) {
-        const text = document.getElementById(`${name}_area`).value;
+        const entered = prompt("Enter Admin Password:");
+
+        if (!entered) return alert("Update cancelled!");
+
+        if (entered !== "admin1234") return alert("❌ Incorrect password!");
 
         try {
+          const text = document.getElementById(`${name}_area`).value;
           const arr = JSON.parse(text);
 
           const res = await fetch(`${API}/api/replace/${name}`, {
@@ -127,29 +134,32 @@
           });
 
           const out = await res.json();
-          alert(`${name.toUpperCase()} replaced with ${out.replaced} items`);
-        } catch (err) {
+          alert(`${name.toUpperCase()} replaced: ${out.replaced} items`);
+        } catch {
           alert("Invalid JSON!");
         }
       }
 
-      function createUI(name) {
-        document.write(`
-        <div class="box">
-          <h2>${name.toUpperCase()} Collection</h2>
-          <button onclick="updateCollection('${name}')">Update JSON</button>
-          <textarea id="${name}_area">[]</textarea>
-        </div>
-      `);
+      function addBox(name) {
+        const panel = document.getElementById("panel");
+
+        const html = `
+          <div class="box">
+            <h2>${name.toUpperCase()} Collection</h2>
+            <button onclick="updateCollection('${name}')">Update JSON</button>
+            <textarea id="${name}_area">[]</textarea>
+          </div>
+        `;
+
+        panel.insertAdjacentHTML("beforeend", html);
       }
 
-      createUI("links");
-      // createUI("data");
-      createUI("toedit");
-      createUI("tohide");
+      // Create boxes in order
+      ["links", "toedit", "tohide"].forEach(addBox);
 
+      // Load data
       window.onload = () => {
-        ["links", "data", "toedit", "tohide"].forEach(loadCollection);
+        ["links", "toedit", "tohide"].forEach(loadCollection);
       };
     </script>
   </body>

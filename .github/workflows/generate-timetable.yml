@@ -38,6 +38,7 @@ jobs:
           python "5)_Classes_to_Detailed.py"
           python "6)_Detailed_Classes_to_Structured.py"
           python "7)_Structured_to_Simple.py"
+          python "8)_Clean_Bug.py"
           cd ..
 
       - name: Organize output inside Python folder
@@ -53,7 +54,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
-          cp "Python/JSON/7)_Structured_Simple.json" "FrontEnd_Web/public/DB/TimeTable.json"
+          cp "Python/JSON/8)_Cleaned.json" "FrontEnd_Web/public/DB/TimeTable.json"
 
           DATE_PKT=$(TZ='Asia/Karachi' date '+%Y-%m-%d %I:%M:%S %p PKT')
           COMMIT_MESSAGE="🕒 Auto-updated timetable data - ${DATE_PKT}"
