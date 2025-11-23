@@ -31438,6 +31438,19 @@
             "right": 12
           },
           "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Prog for AI Lab (AI-C)",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
+          "position": {
+            "top": 44,
+            "left": 22,
+            "bottom": 44,
+            "right": 30
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -31651,19 +31664,6 @@
             "left": 4,
             "bottom": 48,
             "right": 12
-          },
-          "type": "ClassLab"
-        },
-        {
-          "col": 22,
-          "text": "Prog for AI Lab (AI-C)",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
-          "position": {
-            "top": 48,
-            "left": 22,
-            "bottom": 48,
-            "right": 30
           },
           "type": "ClassLab"
         }

@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-23 07:17:48 UTC",
-    "local_time_pkt": "2025-11-23 12:17:48 PM PKT"
+    "last_updated_utc": "2025-11-23 08:23:27 UTC",
+    "local_time_pkt": "2025-11-23 01:23:27 PM PKT"
   },
   "BS": {
     "AI": {
@@ -3813,13 +3813,13 @@
                 {
                   "name": "Prog for AI Lab",
                   "type": "Lab",
-                  "location": "C-Rawal 1",
+                  "location": "D-IT Lab 4",
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
                     "Text": "Prog for AI Lab (AI-C)",
                     "CourseBatch": "BS AI (2024)",
-                    "RoomName": "C-Rawal 1",
+                    "RoomName": "D-IT Lab 4",
                     "TimeIntervals": [
                       {
                         "text": "02:30-05:15",

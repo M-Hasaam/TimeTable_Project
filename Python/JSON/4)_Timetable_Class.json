@@ -32501,6 +32501,31 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
+        "text": "Prog for AI Lab (AI-C)",
+        "bgColor": "#274e13",
+        "fgColor": "#274e13",
+        "position": {
+          "top": 44,
+          "left": 22,
+          "bottom": 44,
+          "right": 30
+        },
+        "row_idx": 43,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "D-IT Lab 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2024)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
         "text": "Data St Lab (AI-A/C)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -32667,31 +32692,6 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassLab",
-        "text": "Prog for AI Lab (AI-C)",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
-        "position": {
-          "top": 48,
-          "left": 22,
-          "bottom": 48,
-          "right": 30
-        },
-        "row_idx": 47,
-        "col": 22,
-        "RoomName": null,
-        "LabName": "C-Rawal 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS AI (2024)"
       },
       {
         "sheet": "Friday",
