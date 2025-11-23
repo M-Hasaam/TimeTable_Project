@@ -4540,6 +4540,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 14,
+          "text": "LA (CY-A)ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
+          "position": {
+            "top": 37,
+            "left": 14,
+            "bottom": 37,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 19,
           "text": "DIP (CS-B, G-2)",
           "bgColor": "#ffe599",
@@ -5047,6 +5060,19 @@
             "left": 19,
             "bottom": 43,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "LA (AI-C)ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
+          "position": {
+            "top": 43,
+            "left": 24,
+            "bottom": 43,
+            "right": 27
           },
           "type": "ClassRoom"
         },

@@ -8363,9 +8363,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CY-A)ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 37,
             "left": 14,
@@ -9737,9 +9737,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (AI-C)ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
           "position": {
             "top": 43,
             "left": 24,
