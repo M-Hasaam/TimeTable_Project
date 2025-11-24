@@ -18488,6 +18488,58 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "TBW (AI-A) ReSch",
+        "bgColor": "#6aa84f",
+        "fgColor": "#6aa84f",
+        "position": {
+          "top": 24,
+          "left": 9,
+          "bottom": 24,
+          "right": 12
+        },
+        "row_idx": 23,
+        "col": 9,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2023)",
+        "ParsedSubject": {
+          "subject": "TBW",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2023",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Data St (SE-A)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",

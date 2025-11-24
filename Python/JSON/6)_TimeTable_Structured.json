@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-24 12:40:28 UTC",
-    "local_time_pkt": "2025-11-24 05:40:28 PM PKT"
+    "last_updated_utc": "2025-11-24 13:32:56 UTC",
+    "local_time_pkt": "2025-11-24 06:32:56 PM PKT"
   },
   "BS": {
     "AI": {
@@ -1598,6 +1598,42 @@
       "2023": {
         "A": {
           "Tuesday": [
+            {
+              "time": {
+                "start": {
+                  "text": "10:00",
+                  "AM_PM": "AM",
+                  "value": 600
+                },
+                "end": {
+                  "text": "11:20",
+                  "AM_PM": "AM",
+                  "value": 680
+                }
+              },
+              "classes": [
+                {
+                  "name": "TBW",
+                  "type": "Class",
+                  "location": "C-407",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "TBW (AI-A) ReSch",
+                    "CourseBatch": "BS AI (2023)",
+                    "RoomName": "C-407",
+                    "TimeIntervals": [
+                      {
+                        "text": "10:00-11:20",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "time": {
                 "start": {
