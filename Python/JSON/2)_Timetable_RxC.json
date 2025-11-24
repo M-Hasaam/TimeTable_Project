@@ -20164,7 +20164,7 @@
         },
         {
           "col": 9,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -38047,9 +38047,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Automata (CS-B) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 34,
             "left": 19,

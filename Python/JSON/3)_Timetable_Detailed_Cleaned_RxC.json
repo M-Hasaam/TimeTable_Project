@@ -10142,19 +10142,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 9,
-          "text": "Reserved",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 24,
-            "left": 9,
-            "bottom": 24,
-            "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 14,
           "text": "Data St (SE-A)",
           "bgColor": "#85200c",
@@ -18353,6 +18340,19 @@
             "left": 14,
             "bottom": 34,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Automata (CS-B) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 34,
+            "left": 19,
+            "bottom": 34,
+            "right": 22
           },
           "type": "ClassRoom"
         },

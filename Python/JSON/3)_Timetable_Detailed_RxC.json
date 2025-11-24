@@ -21814,7 +21814,7 @@
         },
         {
           "col": 9,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -21823,7 +21823,7 @@
             "bottom": 24,
             "right": 12
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 13,
@@ -41162,16 +41162,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Automata (CS-B) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 34,
             "left": 19,
             "bottom": 34,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
