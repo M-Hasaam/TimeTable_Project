@@ -67021,6 +67021,110 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Data St (CY-B) ReSch",
+        "bgColor": "#073763",
+        "fgColor": "#073763",
+        "position": {
+          "top": 25,
+          "left": 4,
+          "bottom": 25,
+          "right": 7
+        },
+        "row_idx": 24,
+        "col": 4,
+        "RoomName": "C-408",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CY (2024)",
+        "ParsedSubject": {
+          "subject": "Data St",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Data St (CY-A) ReSch",
+        "bgColor": "#073763",
+        "fgColor": "#073763",
+        "position": {
+          "top": 25,
+          "left": 9,
+          "bottom": 25,
+          "right": 12
+        },
+        "row_idx": 24,
+        "col": 9,
+        "RoomName": "C-408",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CY (2024)",
+        "ParsedSubject": {
+          "subject": "Data St",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Reserved for Jawad Hassan",
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",

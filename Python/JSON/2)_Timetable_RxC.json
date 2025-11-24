@@ -65846,9 +65846,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St (CY-B) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 25,
             "left": 4,
@@ -65870,9 +65870,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St (CY-A) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 25,
             "left": 9,
