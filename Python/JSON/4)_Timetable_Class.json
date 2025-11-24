@@ -2022,7 +2022,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Psychology (SE-C) 02:30-04:15",
+        "text": "Psychology (SE-C) 02:30-04:15Cancelled",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -9092,6 +9092,35 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Func Eng Lab (AI-A2)  ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 18,
+          "left": 24,
+          "bottom": 18,
+          "right": 32
+        },
+        "row_idx": 17,
+        "col": 24,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Reserved for EE",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -9363,31 +9392,6 @@
         "TimeIntervals": [
           {
             "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "FCSS",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 20,
-          "left": 29,
-          "bottom": 20,
-          "right": 32
-        },
-        "row_idx": 19,
-        "col": 29,
-        "RoomName": "C-403",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
             "AM_PM": "PM"
           }
         ],
@@ -11841,6 +11845,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Stat Modeling (CS, 22)  ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 40,
+          "left": 29,
+          "bottom": 40,
+          "right": 32
+        },
+        "row_idx": 39,
+        "col": 29,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "TBW (AI-B)",
         "bgColor": "#6aa84f",
         "fgColor": "#6aa84f",
@@ -12916,6 +12945,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "LA (CS-F) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 49,
+          "left": 14,
+          "bottom": 49,
+          "right": 17
+        },
+        "row_idx": 48,
+        "col": 14,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "S/w Re-Engg (SE-G)",
         "bgColor": "#f4cccc",
         "fgColor": "#f4cccc",
@@ -13287,6 +13341,31 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Stat Modeling (CS, 22)ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
       },
       {
         "sheet": "Tuesday",
@@ -16770,31 +16849,6 @@
           }
         ],
         "CourseBatch": "BS AI (2025)"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 18,
-          "left": 20,
-          "bottom": 18,
-          "right": 22
-        },
-        "row_idx": 17,
-        "col": 20,
-        "RoomName": "C-401",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -24652,6 +24706,56 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 24,
+          "bottom": 19,
+          "right": 27
+        },
+        "row_idx": 18,
+        "col": 24,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 29,
+          "bottom": 19,
+          "right": 32
+        },
+        "row_idx": 18,
+        "col": 29,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "PF (CY-A)",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
@@ -24752,6 +24856,56 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 24,
+          "bottom": 20,
+          "right": 27
+        },
+        "row_idx": 19,
+        "col": 24,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 29,
+          "bottom": 20,
+          "right": 32
+        },
+        "row_idx": 19,
+        "col": 29,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Ideology of Pak (CY-C) 09:00-10:45",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
@@ -24827,6 +24981,56 @@
           }
         ],
         "CourseBatch": "BS SE (2024)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 24,
+          "bottom": 21,
+          "right": 27
+        },
+        "row_idx": 20,
+        "col": 24,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 29,
+          "bottom": 21,
+          "right": 32
+        },
+        "row_idx": 20,
+        "col": 29,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Thursday",
@@ -24910,6 +25114,56 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 22,
+          "left": 24,
+          "bottom": 22,
+          "right": 27
+        },
+        "row_idx": 21,
+        "col": 24,
+        "RoomName": "C-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 22,
+          "left": 29,
+          "bottom": 22,
+          "right": 32
+        },
+        "row_idx": 21,
+        "col": 29,
+        "RoomName": "C-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "DLD (SE-A)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -24964,9 +25218,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Intro to SE (SE-B)",
-        "bgColor": "#85200c",
-        "fgColor": "#85200c",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 23,
           "left": 24,
@@ -24984,7 +25238,32 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS SE (2024)"
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 23,
+          "left": 29,
+          "bottom": 23,
+          "right": 32
+        },
+        "row_idx": 22,
+        "col": 29,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Thursday",
@@ -25085,6 +25364,56 @@
           }
         ],
         "CourseBatch": "BS SE (2023)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 24,
+          "left": 24,
+          "bottom": 24,
+          "right": 27
+        },
+        "row_idx": 23,
+        "col": 24,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 24,
+          "left": 29,
+          "bottom": 24,
+          "right": 32
+        },
+        "row_idx": 23,
+        "col": 29,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Thursday",
@@ -25385,6 +25714,31 @@
           }
         ],
         "CourseBatch": "BS SE (2025)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Intro to SE (SE-B)",
+        "bgColor": "#85200c",
+        "fgColor": "#85200c",
+        "position": {
+          "top": 27,
+          "left": 24,
+          "bottom": 27,
+          "right": 27
+        },
+        "row_idx": 26,
+        "col": 24,
+        "RoomName": "C-410",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS SE (2024)"
       },
       {
         "sheet": "Thursday",
@@ -26018,6 +26372,31 @@
           }
         ],
         "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Stat Modeling (CS, 22)  ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 32,
+          "left": 29,
+          "bottom": 32,
+          "right": 32
+        },
+        "row_idx": 31,
+        "col": 29,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
       },
       {
         "sheet": "Thursday",
@@ -28847,6 +29226,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "COAL (CS-F) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 56,
+          "left": 14,
+          "bottom": 56,
+          "right": 17
+        },
+        "row_idx": 55,
+        "col": 14,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Algo (CY-B)",
         "bgColor": "#599dda",
         "fgColor": "#599dda",
@@ -29972,6 +30376,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "PF Lab (AI-A) ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 70,
+          "left": 24,
+          "bottom": 70,
+          "right": 32
+        },
+        "row_idx": 69,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "Rawal 3 (B-232)",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "COAL Lab (AI-A)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -30851,7 +31280,7 @@
         "position": {
           "top": 8,
           "left": 19,
-          "bottom": 39,
+          "bottom": 60,
           "right": 21
         },
         "row_idx": 7,
@@ -31606,6 +32035,56 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 4,
+          "bottom": 18,
+          "right": 7
+        },
+        "row_idx": 17,
+        "col": 4,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 9,
+          "bottom": 18,
+          "right": 12
+        },
+        "row_idx": 17,
+        "col": 9,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Comp Net (CS, 22) ReSch",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -31631,7 +32110,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31656,7 +32135,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31681,7 +32160,207 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 4,
+          "bottom": 19,
+          "right": 7
+        },
+        "row_idx": 18,
+        "col": 4,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 9,
+          "bottom": 19,
+          "right": 12
+        },
+        "row_idx": 18,
+        "col": 9,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 14,
+          "bottom": 19,
+          "right": 17
+        },
+        "row_idx": 18,
+        "col": 14,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 22,
+          "bottom": 19,
+          "right": 25
+        },
+        "row_idx": 18,
+        "col": 22,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 27,
+          "bottom": 19,
+          "right": 30
+        },
+        "row_idx": 18,
+        "col": 27,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 4,
+          "bottom": 20,
+          "right": 7
+        },
+        "row_idx": 19,
+        "col": 4,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 9,
+          "bottom": 20,
+          "right": 12
+        },
+        "row_idx": 19,
+        "col": 9,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 14,
+          "bottom": 20,
+          "right": 17
+        },
+        "row_idx": 19,
+        "col": 14,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31706,7 +32385,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31731,7 +32410,82 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 4,
+          "bottom": 21,
+          "right": 7
+        },
+        "row_idx": 20,
+        "col": 4,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 9,
+          "bottom": 21,
+          "right": 12
+        },
+        "row_idx": 20,
+        "col": 9,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 14,
+          "bottom": 21,
+          "right": 17
+        },
+        "row_idx": 20,
+        "col": 14,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31756,7 +32510,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31781,7 +32535,82 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 22,
+          "left": 4,
+          "bottom": 22,
+          "right": 7
+        },
+        "row_idx": 21,
+        "col": 4,
+        "RoomName": "C-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 22,
+          "left": 9,
+          "bottom": 22,
+          "right": 12
+        },
+        "row_idx": 21,
+        "col": 9,
+        "RoomName": "C-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 22,
+          "left": 14,
+          "bottom": 22,
+          "right": 17
+        },
+        "row_idx": 21,
+        "col": 14,
+        "RoomName": "C-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -31806,7 +32635,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Suventure",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -32106,18 +32935,43 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FSM",
+        "text": "Comp Net (CS, 22) ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 30,
+          "left": 14,
+          "bottom": 30,
+          "right": 17
+        },
+        "row_idx": 29,
+        "col": 14,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 40,
           "left": 4,
-          "bottom": 38,
+          "bottom": 40,
           "right": 7
         },
-        "row_idx": 37,
+        "row_idx": 39,
         "col": 4,
-        "RoomName": "B-230",
+        "RoomName": "D-401",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -32131,18 +32985,18 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FSM",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 40,
           "left": 9,
-          "bottom": 38,
+          "bottom": 40,
           "right": 12
         },
-        "row_idx": 37,
+        "row_idx": 39,
         "col": 9,
-        "RoomName": "B-230",
+        "RoomName": "D-401",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -32156,18 +33010,18 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FSM",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 40,
           "left": 14,
-          "bottom": 38,
+          "bottom": 40,
           "right": 17
         },
-        "row_idx": 37,
+        "row_idx": 39,
         "col": 14,
-        "RoomName": "B-230",
+        "RoomName": "D-401",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -32181,18 +33035,18 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FSM",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 40,
           "left": 22,
-          "bottom": 38,
+          "bottom": 40,
           "right": 25
         },
-        "row_idx": 37,
+        "row_idx": 39,
         "col": 22,
-        "RoomName": "B-230",
+        "RoomName": "D-401",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -32206,18 +33060,18 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FSM",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 40,
           "left": 27,
-          "bottom": 38,
+          "bottom": 40,
           "right": 30
         },
-        "row_idx": 37,
+        "row_idx": 39,
         "col": 27,
-        "RoomName": "B-230",
+        "RoomName": "D-401",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -32231,141 +33085,3216 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
+        "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 39,
-          "left": 4,
-          "bottom": 39,
-          "right": 7
-        },
-        "row_idx": 38,
-        "col": 4,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 39,
-          "left": 9,
-          "bottom": 39,
-          "right": 12
-        },
-        "row_idx": 38,
-        "col": 9,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 39,
-          "left": 14,
-          "bottom": 39,
-          "right": 17
-        },
-        "row_idx": 38,
-        "col": 14,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 39,
-          "left": 22,
-          "bottom": 39,
-          "right": 25
-        },
-        "row_idx": 38,
-        "col": 22,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 39,
-          "left": 27,
-          "bottom": 39,
-          "right": 30
-        },
-        "row_idx": 38,
-        "col": 27,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Suventure 28 Nov",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 39,
+          "top": 40,
           "left": 32,
-          "bottom": 39,
+          "bottom": 40,
           "right": 35
         },
-        "row_idx": 38,
+        "row_idx": 39,
+        "col": 32,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 40,
+          "left": 37,
+          "bottom": 40,
+          "right": 40
+        },
+        "row_idx": 39,
+        "col": 37,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 4,
+          "bottom": 41,
+          "right": 7
+        },
+        "row_idx": 40,
+        "col": 4,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 9,
+          "bottom": 41,
+          "right": 12
+        },
+        "row_idx": 40,
+        "col": 9,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 14,
+          "bottom": 41,
+          "right": 17
+        },
+        "row_idx": 40,
+        "col": 14,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 22,
+          "bottom": 41,
+          "right": 25
+        },
+        "row_idx": 40,
+        "col": 22,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 27,
+          "bottom": 41,
+          "right": 30
+        },
+        "row_idx": 40,
+        "col": 27,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 32,
+          "bottom": 41,
+          "right": 35
+        },
+        "row_idx": 40,
+        "col": 32,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 37,
+          "bottom": 41,
+          "right": 40
+        },
+        "row_idx": 40,
+        "col": 37,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 4,
+          "bottom": 42,
+          "right": 7
+        },
+        "row_idx": 41,
+        "col": 4,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 9,
+          "bottom": 42,
+          "right": 12
+        },
+        "row_idx": 41,
+        "col": 9,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 14,
+          "bottom": 42,
+          "right": 17
+        },
+        "row_idx": 41,
+        "col": 14,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 22,
+          "bottom": 42,
+          "right": 25
+        },
+        "row_idx": 41,
+        "col": 22,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 27,
+          "bottom": 42,
+          "right": 30
+        },
+        "row_idx": 41,
+        "col": 27,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 32,
+          "bottom": 42,
+          "right": 35
+        },
+        "row_idx": 41,
+        "col": 32,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 37,
+          "bottom": 42,
+          "right": 40
+        },
+        "row_idx": 41,
+        "col": 37,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 4,
+          "bottom": 43,
+          "right": 7
+        },
+        "row_idx": 42,
+        "col": 4,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 9,
+          "bottom": 43,
+          "right": 12
+        },
+        "row_idx": 42,
+        "col": 9,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 14,
+          "bottom": 43,
+          "right": 17
+        },
+        "row_idx": 42,
+        "col": 14,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 22,
+          "bottom": 43,
+          "right": 25
+        },
+        "row_idx": 42,
+        "col": 22,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 27,
+          "bottom": 43,
+          "right": 30
+        },
+        "row_idx": 42,
+        "col": 27,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 32,
+          "bottom": 43,
+          "right": 35
+        },
+        "row_idx": 42,
+        "col": 32,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 37,
+          "bottom": 43,
+          "right": 40
+        },
+        "row_idx": 42,
+        "col": 37,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 4,
+          "bottom": 44,
+          "right": 7
+        },
+        "row_idx": 43,
+        "col": 4,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 9,
+          "bottom": 44,
+          "right": 12
+        },
+        "row_idx": 43,
+        "col": 9,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 14,
+          "bottom": 44,
+          "right": 17
+        },
+        "row_idx": 43,
+        "col": 14,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 22,
+          "bottom": 44,
+          "right": 25
+        },
+        "row_idx": 43,
+        "col": 22,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 27,
+          "bottom": 44,
+          "right": 30
+        },
+        "row_idx": 43,
+        "col": 27,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 32,
+          "bottom": 44,
+          "right": 35
+        },
+        "row_idx": 43,
+        "col": 32,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 44,
+          "left": 37,
+          "bottom": 44,
+          "right": 40
+        },
+        "row_idx": 43,
+        "col": 37,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 4,
+          "bottom": 45,
+          "right": 7
+        },
+        "row_idx": 44,
+        "col": 4,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 9,
+          "bottom": 45,
+          "right": 12
+        },
+        "row_idx": 44,
+        "col": 9,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 14,
+          "bottom": 45,
+          "right": 17
+        },
+        "row_idx": 44,
+        "col": 14,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 22,
+          "bottom": 45,
+          "right": 25
+        },
+        "row_idx": 44,
+        "col": 22,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 27,
+          "bottom": 45,
+          "right": 30
+        },
+        "row_idx": 44,
+        "col": 27,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 32,
+          "bottom": 45,
+          "right": 35
+        },
+        "row_idx": 44,
+        "col": 32,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 37,
+          "bottom": 45,
+          "right": 40
+        },
+        "row_idx": 44,
+        "col": 37,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 4,
+          "bottom": 46,
+          "right": 7
+        },
+        "row_idx": 45,
+        "col": 4,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 9,
+          "bottom": 46,
+          "right": 12
+        },
+        "row_idx": 45,
+        "col": 9,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 14,
+          "bottom": 46,
+          "right": 17
+        },
+        "row_idx": 45,
+        "col": 14,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 22,
+          "bottom": 46,
+          "right": 25
+        },
+        "row_idx": 45,
+        "col": 22,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 27,
+          "bottom": 46,
+          "right": 30
+        },
+        "row_idx": 45,
+        "col": 27,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 32,
+          "bottom": 46,
+          "right": 35
+        },
+        "row_idx": 45,
+        "col": 32,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 37,
+          "bottom": 46,
+          "right": 40
+        },
+        "row_idx": 45,
+        "col": 37,
+        "RoomName": "D-411",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 4,
+          "bottom": 47,
+          "right": 7
+        },
+        "row_idx": 46,
+        "col": 4,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 9,
+          "bottom": 47,
+          "right": 12
+        },
+        "row_idx": 46,
+        "col": 9,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 14,
+          "bottom": 47,
+          "right": 17
+        },
+        "row_idx": 46,
+        "col": 14,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 22,
+          "bottom": 47,
+          "right": 25
+        },
+        "row_idx": 46,
+        "col": 22,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 27,
+          "bottom": 47,
+          "right": 30
+        },
+        "row_idx": 46,
+        "col": 27,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 32,
+          "bottom": 47,
+          "right": 35
+        },
+        "row_idx": 46,
+        "col": 32,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 47,
+          "left": 37,
+          "bottom": 47,
+          "right": 40
+        },
+        "row_idx": 46,
+        "col": 37,
+        "RoomName": "D-412",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 4,
+          "bottom": 48,
+          "right": 7
+        },
+        "row_idx": 47,
+        "col": 4,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 9,
+          "bottom": 48,
+          "right": 12
+        },
+        "row_idx": 47,
+        "col": 9,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 14,
+          "bottom": 48,
+          "right": 17
+        },
+        "row_idx": 47,
+        "col": 14,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 22,
+          "bottom": 48,
+          "right": 25
+        },
+        "row_idx": 47,
+        "col": 22,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 27,
+          "bottom": 48,
+          "right": 30
+        },
+        "row_idx": 47,
+        "col": 27,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 32,
+          "bottom": 48,
+          "right": 35
+        },
+        "row_idx": 47,
+        "col": 32,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 48,
+          "left": 37,
+          "bottom": 48,
+          "right": 40
+        },
+        "row_idx": 47,
+        "col": 37,
+        "RoomName": "D-413",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 4,
+          "bottom": 49,
+          "right": 7
+        },
+        "row_idx": 48,
+        "col": 4,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 9,
+          "bottom": 49,
+          "right": 12
+        },
+        "row_idx": 48,
+        "col": 9,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 14,
+          "bottom": 49,
+          "right": 17
+        },
+        "row_idx": 48,
+        "col": 14,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 22,
+          "bottom": 49,
+          "right": 25
+        },
+        "row_idx": 48,
+        "col": 22,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 27,
+          "bottom": 49,
+          "right": 30
+        },
+        "row_idx": 48,
+        "col": 27,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 32,
+          "bottom": 49,
+          "right": 35
+        },
+        "row_idx": 48,
+        "col": 32,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 37,
+          "bottom": 49,
+          "right": 40
+        },
+        "row_idx": 48,
+        "col": 37,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 4,
+          "bottom": 50,
+          "right": 7
+        },
+        "row_idx": 49,
+        "col": 4,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 9,
+          "bottom": 50,
+          "right": 12
+        },
+        "row_idx": 49,
+        "col": 9,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 14,
+          "bottom": 50,
+          "right": 17
+        },
+        "row_idx": 49,
+        "col": 14,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 22,
+          "bottom": 50,
+          "right": 25
+        },
+        "row_idx": 49,
+        "col": 22,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 27,
+          "bottom": 50,
+          "right": 30
+        },
+        "row_idx": 49,
+        "col": 27,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 32,
+          "bottom": 50,
+          "right": 35
+        },
+        "row_idx": 49,
+        "col": 32,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 50,
+          "left": 37,
+          "bottom": 50,
+          "right": 40
+        },
+        "row_idx": 49,
+        "col": 37,
+        "RoomName": "D-415",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 4,
+          "bottom": 51,
+          "right": 7
+        },
+        "row_idx": 50,
+        "col": 4,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 9,
+          "bottom": 51,
+          "right": 12
+        },
+        "row_idx": 50,
+        "col": 9,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 14,
+          "bottom": 51,
+          "right": 17
+        },
+        "row_idx": 50,
+        "col": 14,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 22,
+          "bottom": 51,
+          "right": 25
+        },
+        "row_idx": 50,
+        "col": 22,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 27,
+          "bottom": 51,
+          "right": 30
+        },
+        "row_idx": 50,
+        "col": 27,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 32,
+          "bottom": 51,
+          "right": 35
+        },
+        "row_idx": 50,
+        "col": 32,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FYP/Thesis Evaluations",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 51,
+          "left": 37,
+          "bottom": 51,
+          "right": 40
+        },
+        "row_idx": 50,
+        "col": 37,
+        "RoomName": "D-416",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 4,
+          "bottom": 52,
+          "right": 7
+        },
+        "row_idx": 51,
+        "col": 4,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 9,
+          "bottom": 52,
+          "right": 12
+        },
+        "row_idx": 51,
+        "col": 9,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 14,
+          "bottom": 52,
+          "right": 17
+        },
+        "row_idx": 51,
+        "col": 14,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 22,
+          "bottom": 52,
+          "right": 25
+        },
+        "row_idx": 51,
+        "col": 22,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 27,
+          "bottom": 52,
+          "right": 30
+        },
+        "row_idx": 51,
+        "col": 27,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 32,
+          "bottom": 52,
+          "right": 35
+        },
+        "row_idx": 51,
+        "col": 32,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 37,
+          "bottom": 52,
+          "right": 40
+        },
+        "row_idx": 51,
+        "col": 37,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 9,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 9,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 14,
+          "bottom": 53,
+          "right": 17
+        },
+        "row_idx": 52,
+        "col": 14,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 22,
+          "bottom": 53,
+          "right": 25
+        },
+        "row_idx": 52,
+        "col": 22,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 27,
+          "bottom": 53,
+          "right": 30
+        },
+        "row_idx": 52,
+        "col": 27,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 32,
+          "bottom": 53,
+          "right": 35
+        },
+        "row_idx": 52,
+        "col": 32,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 37,
+          "bottom": 53,
+          "right": 40
+        },
+        "row_idx": 52,
+        "col": 37,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 4,
+          "bottom": 54,
+          "right": 7
+        },
+        "row_idx": 53,
+        "col": 4,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 9,
+          "bottom": 54,
+          "right": 12
+        },
+        "row_idx": 53,
+        "col": 9,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 14,
+          "bottom": 54,
+          "right": 17
+        },
+        "row_idx": 53,
+        "col": 14,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 22,
+          "bottom": 54,
+          "right": 25
+        },
+        "row_idx": 53,
+        "col": 22,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 27,
+          "bottom": 54,
+          "right": 30
+        },
+        "row_idx": 53,
+        "col": 27,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 32,
+          "bottom": 54,
+          "right": 35
+        },
+        "row_idx": 53,
+        "col": 32,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 54,
+          "left": 37,
+          "bottom": 54,
+          "right": 40
+        },
+        "row_idx": 53,
+        "col": 37,
+        "RoomName": "D-503",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 4,
+          "bottom": 55,
+          "right": 7
+        },
+        "row_idx": 54,
+        "col": 4,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 9,
+          "bottom": 55,
+          "right": 12
+        },
+        "row_idx": 54,
+        "col": 9,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 14,
+          "bottom": 55,
+          "right": 17
+        },
+        "row_idx": 54,
+        "col": 14,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 22,
+          "bottom": 55,
+          "right": 25
+        },
+        "row_idx": 54,
+        "col": 22,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 27,
+          "bottom": 55,
+          "right": 30
+        },
+        "row_idx": 54,
+        "col": 27,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 32,
+          "bottom": 55,
+          "right": 35
+        },
+        "row_idx": 54,
+        "col": 32,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 37,
+          "bottom": 55,
+          "right": 40
+        },
+        "row_idx": 54,
+        "col": 37,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 4,
+          "bottom": 56,
+          "right": 7
+        },
+        "row_idx": 55,
+        "col": 4,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 9,
+          "bottom": 56,
+          "right": 12
+        },
+        "row_idx": 55,
+        "col": 9,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 14,
+          "bottom": 56,
+          "right": 17
+        },
+        "row_idx": 55,
+        "col": 14,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 22,
+          "bottom": 56,
+          "right": 25
+        },
+        "row_idx": 55,
+        "col": 22,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 27,
+          "bottom": 56,
+          "right": 30
+        },
+        "row_idx": 55,
+        "col": 27,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 32,
+          "bottom": 56,
+          "right": 35
+        },
+        "row_idx": 55,
+        "col": 32,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 37,
+          "bottom": 56,
+          "right": 40
+        },
+        "row_idx": 55,
+        "col": 37,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 57,
+          "left": 22,
+          "bottom": 57,
+          "right": 25
+        },
+        "row_idx": 56,
+        "col": 22,
+        "RoomName": "D-506",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 57,
+          "left": 27,
+          "bottom": 57,
+          "right": 30
+        },
+        "row_idx": 56,
+        "col": 27,
+        "RoomName": "D-506",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 57,
+          "left": 32,
+          "bottom": 57,
+          "right": 35
+        },
+        "row_idx": 56,
+        "col": 32,
+        "RoomName": "D-506",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 57,
+          "left": 37,
+          "bottom": 57,
+          "right": 40
+        },
+        "row_idx": 56,
+        "col": 37,
+        "RoomName": "D-506",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FSM",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 59,
+          "left": 4,
+          "bottom": 59,
+          "right": 7
+        },
+        "row_idx": 58,
+        "col": 4,
+        "RoomName": "B-230",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FSM",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 59,
+          "left": 9,
+          "bottom": 59,
+          "right": 12
+        },
+        "row_idx": 58,
+        "col": 9,
+        "RoomName": "B-230",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FSM",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 59,
+          "left": 14,
+          "bottom": 59,
+          "right": 17
+        },
+        "row_idx": 58,
+        "col": 14,
+        "RoomName": "B-230",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FSM",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 59,
+          "left": 22,
+          "bottom": 59,
+          "right": 25
+        },
+        "row_idx": 58,
+        "col": 22,
+        "RoomName": "B-230",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "FSM",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 59,
+          "left": 27,
+          "bottom": 59,
+          "right": 30
+        },
+        "row_idx": 58,
+        "col": 27,
+        "RoomName": "B-230",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 4,
+          "bottom": 60,
+          "right": 7
+        },
+        "row_idx": 59,
+        "col": 4,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 9,
+          "bottom": 60,
+          "right": 12
+        },
+        "row_idx": 59,
+        "col": 9,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 14,
+          "bottom": 60,
+          "right": 17
+        },
+        "row_idx": 59,
+        "col": 14,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 22,
+          "bottom": 60,
+          "right": 25
+        },
+        "row_idx": 59,
+        "col": 22,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 27,
+          "bottom": 60,
+          "right": 30
+        },
+        "row_idx": 59,
+        "col": 27,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Suventure 28 Nov",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 32,
+          "bottom": 60,
+          "right": 35
+        },
+        "row_idx": 59,
         "col": 32,
         "RoomName": "C-110",
         "LabName": null,
@@ -32385,12 +36314,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 39,
+          "top": 60,
           "left": 37,
-          "bottom": 39,
+          "bottom": 60,
           "right": 40
         },
-        "row_idx": 38,
+        "row_idx": 59,
         "col": 37,
         "RoomName": "C-110",
         "LabName": null,
@@ -32410,12 +36339,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 41,
+          "top": 62,
           "left": 4,
-          "bottom": 41,
+          "bottom": 62,
           "right": 12
         },
-        "row_idx": 40,
+        "row_idx": 61,
         "col": 4,
         "RoomName": null,
         "LabName": "D-IT Lab 1",
@@ -32435,12 +36364,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 41,
+          "top": 62,
           "left": 19,
-          "bottom": 58,
+          "bottom": 79,
           "right": 21
         },
-        "row_idx": 40,
+        "row_idx": 61,
         "col": 19,
         "RoomName": null,
         "LabName": "D-IT Lab 1",
@@ -32455,12 +36384,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 41,
+          "top": 62,
           "left": 22,
-          "bottom": 41,
+          "bottom": 62,
           "right": 30
         },
-        "row_idx": 40,
+        "row_idx": 61,
         "col": 22,
         "RoomName": null,
         "LabName": "D-IT Lab 1",
@@ -32480,12 +36409,12 @@
         "bgColor": "#b17fd7",
         "fgColor": "#b17fd7",
         "position": {
-          "top": 42,
+          "top": 63,
           "left": 4,
-          "bottom": 42,
+          "bottom": 63,
           "right": 12
         },
-        "row_idx": 41,
+        "row_idx": 62,
         "col": 4,
         "RoomName": null,
         "LabName": "D-IT Lab 2",
@@ -32505,12 +36434,12 @@
         "bgColor": "#6aa84f",
         "fgColor": "#6aa84f",
         "position": {
-          "top": 42,
+          "top": 63,
           "left": 22,
-          "bottom": 42,
+          "bottom": 63,
           "right": 30
         },
-        "row_idx": 41,
+        "row_idx": 62,
         "col": 22,
         "RoomName": null,
         "LabName": "D-IT Lab 2",
@@ -32530,12 +36459,12 @@
         "bgColor": "#b17fd7",
         "fgColor": "#b17fd7",
         "position": {
-          "top": 43,
+          "top": 64,
           "left": 4,
-          "bottom": 43,
+          "bottom": 64,
           "right": 12
         },
-        "row_idx": 42,
+        "row_idx": 63,
         "col": 4,
         "RoomName": null,
         "LabName": "D-IT Lab 3",
@@ -32555,12 +36484,12 @@
         "bgColor": "#6aa84f",
         "fgColor": "#6aa84f",
         "position": {
-          "top": 43,
+          "top": 64,
           "left": 22,
-          "bottom": 43,
+          "bottom": 64,
           "right": 30
         },
-        "row_idx": 42,
+        "row_idx": 63,
         "col": 22,
         "RoomName": null,
         "LabName": "D-IT Lab 3",
@@ -32580,12 +36509,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 44,
+          "top": 65,
           "left": 4,
-          "bottom": 44,
+          "bottom": 65,
           "right": 12
         },
-        "row_idx": 43,
+        "row_idx": 64,
         "col": 4,
         "RoomName": null,
         "LabName": "D-IT Lab 4",
@@ -32605,12 +36534,12 @@
         "bgColor": "#274e13",
         "fgColor": "#274e13",
         "position": {
-          "top": 44,
+          "top": 65,
           "left": 22,
-          "bottom": 44,
+          "bottom": 65,
           "right": 30
         },
-        "row_idx": 43,
+        "row_idx": 64,
         "col": 22,
         "RoomName": null,
         "LabName": "D-IT Lab 4",
@@ -32630,12 +36559,12 @@
         "bgColor": "#274e13",
         "fgColor": "#274e13",
         "position": {
-          "top": 45,
+          "top": 66,
           "left": 4,
-          "bottom": 45,
+          "bottom": 66,
           "right": 12
         },
-        "row_idx": 44,
+        "row_idx": 65,
         "col": 4,
         "RoomName": null,
         "LabName": "C-Margala 1",
@@ -32655,12 +36584,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 45,
+          "top": 66,
           "left": 14,
-          "bottom": 45,
+          "bottom": 66,
           "right": 17
         },
-        "row_idx": 44,
+        "row_idx": 65,
         "col": 14,
         "RoomName": null,
         "LabName": "C-Margala 1",
@@ -32675,12 +36604,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 45,
+          "top": 66,
           "left": 22,
-          "bottom": 45,
+          "bottom": 66,
           "right": 30
         },
-        "row_idx": 44,
+        "row_idx": 65,
         "col": 22,
         "RoomName": null,
         "LabName": "C-Margala 1",
@@ -32700,12 +36629,12 @@
         "bgColor": "#bfbfbf",
         "fgColor": "#bfbfbf",
         "position": {
-          "top": 45,
+          "top": 66,
           "left": 32,
-          "bottom": 45,
+          "bottom": 66,
           "right": 40
         },
-        "row_idx": 44,
+        "row_idx": 65,
         "col": 32,
         "RoomName": null,
         "LabName": "C-Margala 1",
@@ -32720,12 +36649,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 46,
+          "top": 67,
           "left": 4,
-          "bottom": 46,
+          "bottom": 67,
           "right": 12
         },
-        "row_idx": 45,
+        "row_idx": 66,
         "col": 4,
         "RoomName": null,
         "LabName": "C-Margala 3",
@@ -32745,12 +36674,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 46,
+          "top": 67,
           "left": 14,
-          "bottom": 46,
+          "bottom": 67,
           "right": 17
         },
-        "row_idx": 45,
+        "row_idx": 66,
         "col": 14,
         "RoomName": null,
         "LabName": "C-Margala 3",
@@ -32765,12 +36694,12 @@
         "bgColor": "#b17fd7",
         "fgColor": "#b17fd7",
         "position": {
-          "top": 46,
+          "top": 67,
           "left": 22,
-          "bottom": 46,
+          "bottom": 67,
           "right": 30
         },
-        "row_idx": 45,
+        "row_idx": 66,
         "col": 22,
         "RoomName": null,
         "LabName": "C-Margala 3",
@@ -32790,12 +36719,12 @@
         "bgColor": "#274e13",
         "fgColor": "#274e13",
         "position": {
-          "top": 47,
+          "top": 68,
           "left": 9,
-          "bottom": 47,
+          "bottom": 68,
           "right": 17
         },
-        "row_idx": 46,
+        "row_idx": 67,
         "col": 9,
         "RoomName": null,
         "LabName": "C-Margala 4",
@@ -32811,16 +36740,41 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
+        "text": "Reserved for Suventure",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 68,
+          "left": 22,
+          "bottom": 68,
+          "right": 30
+        },
+        "row_idx": 67,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "C-Margala 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
         "text": "COAL Lab (CS-A, 23)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 48,
+          "top": 69,
           "left": 4,
-          "bottom": 48,
+          "bottom": 69,
           "right": 12
         },
-        "row_idx": 47,
+        "row_idx": 68,
         "col": 4,
         "RoomName": null,
         "LabName": "C-Rawal 1",
@@ -32840,12 +36794,12 @@
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
-          "top": 50,
+          "top": 71,
           "left": 4,
-          "bottom": 50,
+          "bottom": 71,
           "right": 12
         },
-        "row_idx": 49,
+        "row_idx": 70,
         "col": 4,
         "RoomName": null,
         "LabName": "C-Rawal 4",
@@ -32865,12 +36819,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 51,
+          "top": 72,
           "left": 4,
-          "bottom": 51,
+          "bottom": 72,
           "right": 12
         },
-        "row_idx": 50,
+        "row_idx": 71,
         "col": 4,
         "RoomName": null,
         "LabName": "C-GPU Lab",
@@ -32890,12 +36844,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 51,
+          "top": 72,
           "left": 14,
-          "bottom": 51,
+          "bottom": 72,
           "right": 17
         },
-        "row_idx": 50,
+        "row_idx": 71,
         "col": 14,
         "RoomName": null,
         "LabName": "C-GPU Lab",
@@ -32910,12 +36864,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 51,
+          "top": 72,
           "left": 22,
-          "bottom": 51,
+          "bottom": 72,
           "right": 30
         },
-        "row_idx": 50,
+        "row_idx": 71,
         "col": 22,
         "RoomName": null,
         "LabName": "C-GPU Lab",
@@ -32935,12 +36889,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 52,
+          "top": 73,
           "left": 4,
-          "bottom": 52,
+          "bottom": 73,
           "right": 17
         },
-        "row_idx": 51,
+        "row_idx": 72,
         "col": 4,
         "RoomName": null,
         "LabName": "A-Karakoram 3",
@@ -32960,12 +36914,12 @@
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
-          "top": 53,
+          "top": 74,
           "left": 4,
-          "bottom": 53,
+          "bottom": 74,
           "right": 12
         },
-        "row_idx": 52,
+        "row_idx": 73,
         "col": 4,
         "RoomName": null,
         "LabName": "A-Mehran 1",
@@ -32985,12 +36939,12 @@
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
-          "top": 54,
+          "top": 75,
           "left": 4,
-          "bottom": 54,
+          "bottom": 75,
           "right": 12
         },
-        "row_idx": 53,
+        "row_idx": 74,
         "col": 4,
         "RoomName": null,
         "LabName": "A-Mehran 2",
@@ -33010,12 +36964,12 @@
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
-          "top": 54,
+          "top": 75,
           "left": 22,
-          "bottom": 54,
+          "bottom": 75,
           "right": 30
         },
-        "row_idx": 53,
+        "row_idx": 74,
         "col": 22,
         "RoomName": null,
         "LabName": "A-Mehran 2",
@@ -33035,12 +36989,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 55,
+          "top": 76,
           "left": 4,
-          "bottom": 55,
+          "bottom": 76,
           "right": 17
         },
-        "row_idx": 54,
+        "row_idx": 75,
         "col": 4,
         "RoomName": null,
         "LabName": "A-CALL-1",
@@ -33060,12 +37014,12 @@
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
-          "top": 55,
+          "top": 76,
           "left": 22,
-          "bottom": 55,
+          "bottom": 76,
           "right": 30
         },
-        "row_idx": 54,
+        "row_idx": 75,
         "col": 22,
         "RoomName": null,
         "LabName": "A-CALL-1",
@@ -33085,12 +37039,12 @@
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
         "position": {
-          "top": 56,
+          "top": 77,
           "left": 4,
-          "bottom": 56,
+          "bottom": 77,
           "right": 17
         },
-        "row_idx": 55,
+        "row_idx": 76,
         "col": 4,
         "RoomName": null,
         "LabName": "A-CALL-2",
@@ -33110,12 +37064,12 @@
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
         "position": {
-          "top": 56,
+          "top": 77,
           "left": 22,
-          "bottom": 56,
+          "bottom": 77,
           "right": 30
         },
-        "row_idx": 55,
+        "row_idx": 76,
         "col": 22,
         "RoomName": null,
         "LabName": "A-CALL-2",
@@ -33135,12 +37089,12 @@
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
-          "top": 57,
+          "top": 78,
           "left": 4,
-          "bottom": 57,
+          "bottom": 78,
           "right": 12
         },
-        "row_idx": 56,
+        "row_idx": 77,
         "col": 4,
         "RoomName": null,
         "LabName": "A-CALL-3",
@@ -33160,12 +37114,12 @@
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
         "position": {
-          "top": 57,
+          "top": 78,
           "left": 22,
-          "bottom": 57,
+          "bottom": 78,
           "right": 30
         },
-        "row_idx": 56,
+        "row_idx": 77,
         "col": 22,
         "RoomName": null,
         "LabName": "A-CALL-3",
@@ -33274,15 +37228,15 @@
         ]
       },
       {
-        "row": 39,
+        "row": 60,
         "TimeIntervals": [
           {
             "text": "08:30-11:15",
             "AM_PM": "AM",
             "position": {
-              "top": 40,
+              "top": 61,
               "left": 4,
-              "bottom": 40,
+              "bottom": 61,
               "right": 12
             },
             "col": 4
@@ -33291,9 +37245,9 @@
             "text": "02:30-05:15",
             "AM_PM": "PM",
             "position": {
-              "top": 40,
+              "top": 61,
               "left": 22,
-              "bottom": 40,
+              "bottom": 61,
               "right": 30
             },
             "col": 22
