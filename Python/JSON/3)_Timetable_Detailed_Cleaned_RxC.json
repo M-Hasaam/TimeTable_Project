@@ -1709,32 +1709,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 24,
-          "text": "Retake Exam Sessional-II",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 9,
-            "left": 24,
-            "bottom": 9,
-            "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Retake Exam Sessional-II",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 9,
-            "left": 29,
-            "bottom": 9,
-            "right": 32
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 33,
           "text": "D-302",
           "bgColor": "#a5a5a5",
@@ -1980,14 +1954,14 @@
         },
         {
           "col": 24,
-          "text": "Func Eng (CS-D) 02:30-04:15Extended till 05:15",
+          "text": "Func Eng (CS-D) 02:30-04:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
             "top": 11,
             "left": 24,
             "bottom": 11,
-            "right": 31
+            "right": 29
           },
           "type": "ClassRoom"
         },
@@ -2172,7 +2146,7 @@
         },
         {
           "col": 4,
-          "text": "Islamic (CS-J) 08:30-10:15Class will Start at 09:00 am Today",
+          "text": "Islamic (CS-J) 08:30-10:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -2185,7 +2159,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-F) 11:30-01:15Extended till 02:20",
+          "text": "Func Eng (CS-F) 11:30-01:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -2289,19 +2263,6 @@
             "left": 14,
             "bottom": 14,
             "right": 19
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "Func Eng Lab (CY-C2) ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
-          "position": {
-            "top": 14,
-            "left": 24,
-            "bottom": 14,
-            "right": 32
           },
           "type": "ClassRoom"
         },
@@ -2415,19 +2376,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 24,
-          "text": "Func Eng Lab (CY-C1) ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
-          "position": {
-            "top": 15,
-            "left": 24,
-            "bottom": 15,
-            "right": 32
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 33,
           "text": "D-312",
           "bgColor": "#a5a5a5",
@@ -2537,19 +2485,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 26,
-          "text": "Islamic (SE-A) 03:00-04:45 ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
-          "position": {
-            "top": 16,
-            "left": 26,
-            "bottom": 16,
-            "right": 31
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 33,
           "text": "D-313",
           "bgColor": "#a5a5a5",
@@ -2616,32 +2551,6 @@
             "left": 9,
             "bottom": 17,
             "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 14,
-          "text": "AP (CS-A)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 17,
-            "left": 14,
-            "bottom": 17,
-            "right": 17
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "Ideology of Pak (CS-C)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 17,
-            "left": 19,
-            "bottom": 17,
-            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -2738,19 +2647,6 @@
             "left": 19,
             "bottom": 18,
             "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "FFC",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 24,
-            "bottom": 18,
-            "right": 27
           },
           "type": "ClassRoom"
         },
@@ -3054,19 +2950,6 @@
             "right": 22
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "IEEE",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 21,
-            "left": 24,
-            "bottom": 21,
-            "right": 27
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -3113,19 +2996,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 9,
-          "text": "Discrete (SE-A) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
-          "position": {
-            "top": 22,
-            "left": 9,
-            "bottom": 22,
-            "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 14,
           "text": "Intro to SE (SE-C)",
           "bgColor": "#85200c",
@@ -3153,7 +3023,7 @@
         },
         {
           "col": 24,
-          "text": "Psychology (SE-C) 02:30-04:15Cancelled",
+          "text": "Psychology (SE-C) 02:30-04:15",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -3244,19 +3114,6 @@
             "left": 19,
             "bottom": 23,
             "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "Reserved for IICT Lab (AI-B)",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
-          "position": {
-            "top": 23,
-            "left": 24,
-            "bottom": 23,
-            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -3389,7 +3246,7 @@
         },
         {
           "col": 9,
-          "text": "S/w Re-Engg (SE-C)Cancelled",
+          "text": "S/w Re-Engg (SE-C)",
           "bgColor": "#f4cccc",
           "fgColor": "#f4cccc",
           "position": {
@@ -3783,19 +3640,6 @@
             "right": 27
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Data St (CS-E) ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
-          "position": {
-            "top": 29,
-            "left": 29,
-            "bottom": 29,
-            "right": 32
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -3977,19 +3821,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 19,
-          "text": "Automata (CS-D)ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
-          "position": {
-            "top": 31,
-            "left": 19,
-            "bottom": 31,
-            "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 24,
           "text": "OOP (CS-A)",
           "bgColor": "#ffff00",
@@ -4061,7 +3892,7 @@
         },
         {
           "col": 9,
-          "text": "LA (CS-F)Cancelled",
+          "text": "LA (CS-F)",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -4082,19 +3913,6 @@
             "left": 14,
             "bottom": 32,
             "right": 17
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "AP (CS-B)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 32,
-            "left": 19,
-            "bottom": 32,
-            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -4196,7 +4014,7 @@
         },
         {
           "col": 19,
-          "text": "User Exp (CS-A, G-2)Cancelled",
+          "text": "User Exp (CS-A, G-2)",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
@@ -4575,19 +4393,6 @@
             "left": 9,
             "bottom": 37,
             "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 14,
-          "text": "LA (CY-A)ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
-          "position": {
-            "top": 37,
-            "left": 14,
-            "bottom": 37,
-            "right": 17
           },
           "type": "ClassRoom"
         },
@@ -5099,32 +4904,6 @@
             "left": 19,
             "bottom": 43,
             "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "LA (AI-C)ReSch",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
-          "position": {
-            "top": 43,
-            "left": 24,
-            "bottom": 43,
-            "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Prog for AI (AI-C)ReSch",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
-          "position": {
-            "top": 43,
-            "left": 29,
-            "bottom": 43,
-            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -5806,19 +5585,6 @@
           "type": "RoomName"
         },
         {
-          "col": 4,
-          "text": "Info Assur (CY-C)ReSch",
-          "bgColor": "#abcceb",
-          "fgColor": "#abcceb",
-          "position": {
-            "top": 51,
-            "left": 4,
-            "bottom": 51,
-            "right": 7
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 14,
           "text": "Web (CY-B)",
           "bgColor": "#599dda",
@@ -5926,32 +5692,6 @@
             "right": 22
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "Reserved LADS Nexus",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 52,
-            "left": 24,
-            "bottom": 52,
-            "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Reserved LADS Nexus",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 52,
-            "left": 29,
-            "bottom": 52,
-            "right": 32
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -6007,45 +5747,6 @@
             "left": 9,
             "bottom": 53,
             "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "LA (CS-F)  ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
-          "position": {
-            "top": 53,
-            "left": 19,
-            "bottom": 53,
-            "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "Reserved LADS Nexus",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 53,
-            "left": 24,
-            "bottom": 53,
-            "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Reserved LADS Nexus",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 53,
-            "left": 29,
-            "bottom": 53,
-            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -6131,19 +5832,6 @@
             "right": 22
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Reserved FCSS",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 54,
-            "left": 29,
-            "bottom": 54,
-            "right": 32
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -6199,32 +5887,6 @@
             "left": 9,
             "bottom": 55,
             "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 14,
-          "text": "Psychology (AI-B) ReSch",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
-          "position": {
-            "top": 55,
-            "left": 14,
-            "bottom": 55,
-            "right": 17
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "Psychology (AI-A) ReSch",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
-          "position": {
-            "top": 55,
-            "left": 19,
-            "bottom": 55,
-            "right": 22
           },
           "type": "ClassRoom"
         }
@@ -6793,19 +6455,6 @@
           "type": "ClassLab"
         },
         {
-          "col": 14,
-          "text": "PF Lab (CY-A) ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
-          "position": {
-            "top": 63,
-            "left": 14,
-            "bottom": 63,
-            "right": 22
-          },
-          "type": "ClassLab"
-        },
-        {
           "col": 24,
           "text": "IICT Lab (CY-B)",
           "bgColor": "#0000ff",
@@ -7012,19 +6661,6 @@
             "left": 4,
             "bottom": 66,
             "right": 12
-          },
-          "type": "ClassLab"
-        },
-        {
-          "col": 14,
-          "text": "Comp Net Lab (CS-B)ReSch",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
-          "position": {
-            "top": 66,
-            "left": 14,
-            "bottom": 66,
-            "right": 22
           },
           "type": "ClassLab"
         },
@@ -7410,19 +7046,6 @@
           "type": "LabName"
         },
         {
-          "col": 14,
-          "text": "Func Eng Lab (SE-A1) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
-          "position": {
-            "top": 72,
-            "left": 14,
-            "bottom": 72,
-            "right": 22
-          },
-          "type": "ClassLab"
-        },
-        {
           "col": 24,
           "text": "Sec S/w Design Lab (CY-D)",
           "bgColor": "#abcceb",
@@ -7564,7 +7187,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (AI-A2)Cancelled",
+          "text": "Func Eng Lab (AI-A2)",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
