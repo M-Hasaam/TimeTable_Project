@@ -3928,6 +3928,54 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "IEEE",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 24,
+          "bottom": 21,
+          "right": 27
+        },
+        "row_idx": 20,
+        "col": 24,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "IEEE",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "DLD (SE-C)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -6890,7 +6938,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "User Exp (CS-A, G-2)",
+        "text": "User Exp (CS-A, G-2)Cancelled",
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
         "position": {
@@ -6927,7 +6975,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },

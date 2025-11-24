@@ -3054,6 +3054,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "IEEE",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 24,
+            "bottom": 21,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -4170,7 +4183,7 @@
         },
         {
           "col": 19,
-          "text": "User Exp (CS-A, G-2)",
+          "text": "User Exp (CS-A, G-2)Cancelled",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
