@@ -5341,36 +5341,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for IICT Lab (AI-B)",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 23,
             "left": 24,
-            "bottom": 23,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 28,
-            "bottom": 23,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 29,
             "bottom": 23,
             "right": 32
           }
@@ -20039,36 +20015,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "IICT Lab (AI-B)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 23,
             "left": 24,
-            "bottom": 23,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 28,
-            "bottom": 23,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 29,
             "bottom": 23,
             "right": 32
           }
@@ -33723,7 +33675,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -33747,7 +33699,7 @@
         },
         {
           "col": 32,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36130,9 +36082,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Info Sec (SE-E)  ReSch",
+          "bgColor": "#f4cccc",
+          "fgColor": "#f4cccc",
           "position": {
             "top": 25,
             "left": 24,
@@ -57201,7 +57153,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57225,7 +57177,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {

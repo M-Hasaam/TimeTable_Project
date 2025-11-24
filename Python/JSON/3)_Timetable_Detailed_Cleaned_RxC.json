@@ -3246,6 +3246,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for IICT Lab (AI-B)",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -10083,6 +10096,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "IICT Lab (AI-B)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -16255,6 +16281,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 24,
+            "bottom": 14,
+            "right": 25
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 26,
           "text": "Islamic (CY-A) 03:00-04:45",
           "bgColor": "#0000ff",
@@ -16264,6 +16303,19 @@
             "left": 26,
             "bottom": 14,
             "right": 31
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 32,
+            "bottom": 14,
+            "right": 32
           },
           "type": "ClassRoom"
         },
@@ -17346,6 +17398,19 @@
             "left": 19,
             "bottom": 25,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Info Sec (SE-E)  ReSch",
+          "bgColor": "#f4cccc",
+          "fgColor": "#f4cccc",
+          "position": {
+            "top": 25,
+            "left": 24,
+            "bottom": 25,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -27201,6 +27266,32 @@
             "left": 19,
             "bottom": 52,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FSA",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 52,
+            "left": 24,
+            "bottom": 52,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FSA",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 52,
+            "left": 29,
+            "bottom": 52,
+            "right": 32
           },
           "type": "ClassRoom"
         }

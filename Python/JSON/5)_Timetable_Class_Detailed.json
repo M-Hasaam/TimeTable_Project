@@ -4448,6 +4448,62 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "Reserved for IICT Lab (AI-B)",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 23,
+          "left": 24,
+          "bottom": 23,
+          "right": 32
+        },
+        "row_idx": 22,
+        "col": 24,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "Reserved for IICT Lab",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "S/w Re-Engg (SE-B)",
         "bgColor": "#f4cccc",
         "fgColor": "#f4cccc",
@@ -19868,6 +19924,62 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "IICT Lab (AI-B)ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 23,
+          "left": 24,
+          "bottom": 23,
+          "right": 32
+        },
+        "row_idx": 22,
+        "col": 24,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "IICT Lab",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "DLD (SE-A)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -33728,6 +33840,54 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 24,
+          "bottom": 14,
+          "right": 25
+        },
+        "row_idx": 13,
+        "col": 24,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Islamic (CY-A) 03:00-04:45",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
@@ -33777,6 +33937,54 @@
           "degree": "BS",
           "course": "CY",
           "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 32,
+          "bottom": 14,
+          "right": 32
+        },
+        "row_idx": 13,
+        "col": 32,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -36419,6 +36627,58 @@
           "subsection": null,
           "time_slot": null,
           "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "SE",
+          "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Info Sec (SE-E)  ReSch",
+        "bgColor": "#f4cccc",
+        "fgColor": "#f4cccc",
+        "position": {
+          "top": 25,
+          "left": 24,
+          "bottom": 25,
+          "right": 27
+        },
+        "row_idx": 24,
+        "col": 24,
+        "RoomName": "C-408",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS SE (2022)",
+        "ParsedSubject": {
+          "subject": "Info Sec",
+          "course": [
+            "SE"
+          ],
+          "section": [
+            "E"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -60245,6 +60505,102 @@
           "degree": "BS",
           "course": "CY",
           "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "FSA",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 24,
+          "bottom": 52,
+          "right": 27
+        },
+        "row_idx": 51,
+        "col": 24,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FSA",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "FSA",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 29,
+          "bottom": 52,
+          "right": 32
+        },
+        "row_idx": 51,
+        "col": 29,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FSA",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }

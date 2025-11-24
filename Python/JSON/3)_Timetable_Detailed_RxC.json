@@ -5776,42 +5776,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for IICT Lab (AI-B)",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 23,
             "left": 24,
             "bottom": 23,
-            "right": 27
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 28,
-            "bottom": 23,
-            "right": 28
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 29,
-            "bottom": 23,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -21679,42 +21653,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "IICT Lab (AI-B)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 23,
             "left": 24,
             "bottom": 23,
-            "right": 27
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 28,
-            "bottom": 23,
-            "right": 28
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 29,
-            "bottom": 23,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -36486,7 +36434,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36495,7 +36443,7 @@
             "bottom": 14,
             "right": 25
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 26,
@@ -36512,7 +36460,7 @@
         },
         {
           "col": 32,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36521,7 +36469,7 @@
             "bottom": 14,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -39089,16 +39037,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Info Sec (SE-E)  ReSch",
+          "bgColor": "#f4cccc",
+          "fgColor": "#f4cccc",
           "position": {
             "top": 25,
             "left": 24,
             "bottom": 25,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -61884,7 +61832,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -61893,7 +61841,7 @@
             "bottom": 52,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -61910,7 +61858,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -61919,7 +61867,7 @@
             "bottom": 52,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
