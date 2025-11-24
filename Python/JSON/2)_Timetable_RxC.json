@@ -20015,12 +20015,36 @@
         },
         {
           "col": 24,
-          "text": "IICT Lab (AI-B)ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 23,
             "left": 24,
+            "bottom": 23,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 28,
+            "bottom": 23,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 29,
             "bottom": 23,
             "right": 32
           }
@@ -20140,7 +20164,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -20678,9 +20702,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-G)ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 26,
             "left": 29,
@@ -26770,9 +26794,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Info Sec (DS-C)ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
           "position": {
             "top": 54,
             "left": 14,
@@ -27260,7 +27284,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved by FSM",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -27284,7 +27308,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved by FSM",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -27481,7 +27505,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved by FSM",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -27505,7 +27529,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved by FSM",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -52512,36 +52536,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "IICT Lab (AI-B)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 31,
             "left": 24,
-            "bottom": 31,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 28,
-            "bottom": 31,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 29,
             "bottom": 31,
             "right": 32
           }
@@ -74058,29 +74058,29 @@
             "top": 70,
             "left": 4,
             "bottom": 70,
-            "right": 12
+            "right": 7
           }
         },
         {
-          "col": 13,
+          "col": 8,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 70,
-            "left": 13,
+            "left": 8,
             "bottom": 70,
-            "right": 13
+            "right": 8
           }
         },
         {
-          "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "col": 9,
+          "text": "OOP Lab (CY-A) 10:00-01:00 ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 70,
-            "left": 14,
+            "left": 9,
             "bottom": 70,
             "right": 17
           }

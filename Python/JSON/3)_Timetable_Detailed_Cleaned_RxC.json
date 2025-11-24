@@ -10096,19 +10096,6 @@
             "right": 22
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "IICT Lab (AI-B)ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
-          "position": {
-            "top": 23,
-            "left": 24,
-            "bottom": 23,
-            "right": 32
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -10151,6 +10138,19 @@
             "left": 4,
             "bottom": 24,
             "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 9,
+            "bottom": 24,
+            "right": 12
           },
           "type": "ClassRoom"
         },
@@ -10330,6 +10330,19 @@
             "left": 14,
             "bottom": 26,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "LA (CS-G)ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 26,
+            "left": 29,
+            "bottom": 26,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -13074,6 +13087,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 14,
+          "text": "Info Sec (DS-C)ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
+          "position": {
+            "top": 54,
+            "left": 14,
+            "bottom": 54,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 19,
           "text": "Algo (CY-B)",
           "bgColor": "#599dda",
@@ -13238,6 +13264,32 @@
             "right": 17
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved by FSM",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 56,
+            "left": 24,
+            "bottom": 56,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved by FSM",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 56,
+            "left": 29,
+            "bottom": 56,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -13306,6 +13358,32 @@
             "left": 19,
             "bottom": 57,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved by FSM",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 57,
+            "left": 24,
+            "bottom": 57,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved by FSM",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 57,
+            "left": 29,
+            "bottom": 57,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -25213,6 +25291,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "IICT Lab (AI-B)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 31,
+            "left": 24,
+            "bottom": 31,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -34662,6 +34753,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 9,
+          "text": "OOP Lab (CY-A) 10:00-01:00 ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
+          "position": {
+            "top": 70,
+            "left": 9,
+            "bottom": 70,
+            "right": 17
+          },
+          "type": "ClassLab"
         }
       ]
     },
