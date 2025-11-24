@@ -3350,7 +3350,7 @@
         },
         {
           "col": 9,
-          "text": "S/w Re-Engg (SE-C)",
+          "text": "S/w Re-Engg (SE-C)Cancelled",
           "bgColor": "#f4cccc",
           "fgColor": "#f4cccc",
           "position": {
@@ -4022,7 +4022,7 @@
         },
         {
           "col": 9,
-          "text": "LA (CS-F)",
+          "text": "LA (CS-F)Cancelled",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -7512,7 +7512,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (AI-A2)",
+          "text": "Func Eng Lab (AI-A2)Cancelled",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -28183,6 +28183,19 @@
             "right": 22
           },
           "type": "ClassLab"
+        },
+        {
+          "col": 24,
+          "text": "PF Lab (CS-J) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 73,
+            "left": 24,
+            "bottom": 73,
+            "right": 32
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -30099,6 +30112,19 @@
           "type": "RoomName"
         },
         {
+          "col": 14,
+          "text": "Comp Net (CS, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
+          "position": {
+            "top": 18,
+            "left": 14,
+            "bottom": 18,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 22,
           "text": "FYP/Thesis Evaluations",
           "bgColor": "#ffffff",
@@ -31523,6 +31549,19 @@
           "type": "ClassLab"
         },
         {
+          "col": 14,
+          "text": "Retake Lab Exams PF (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 45,
+            "left": 14,
+            "bottom": 45,
+            "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
           "col": 22,
           "text": "S/w Const Lab (SE, 22)",
           "bgColor": "#ffff00",
@@ -31589,6 +31628,19 @@
             "left": 4,
             "bottom": 46,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 14,
+          "text": "Retake Lab Exams PF (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 46,
+            "left": 14,
+            "bottom": 46,
+            "right": 17
           },
           "type": "ClassLab"
         },
@@ -31912,6 +31964,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 4,
+          "text": "PF Lab (CS-G) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 53,
+            "left": 4,
+            "bottom": 53,
+            "right": 12
+          },
+          "type": "ClassLab"
         }
       ]
     },

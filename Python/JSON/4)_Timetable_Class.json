@@ -2276,7 +2276,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "S/w Re-Engg (SE-C)",
+        "text": "S/w Re-Engg (SE-C)Cancelled",
         "bgColor": "#f4cccc",
         "fgColor": "#f4cccc",
         "position": {
@@ -3159,7 +3159,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "LA (CS-F)",
+        "text": "LA (CS-F)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -7263,7 +7263,7 @@
       {
         "sheet": "Monday",
         "type": "ClassLab",
-        "text": "Func Eng Lab (AI-A2)",
+        "text": "Func Eng Lab (AI-A2)Cancelled",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
         "position": {
@@ -30172,6 +30172,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "PF Lab (CS-J) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 73,
+          "left": 24,
+          "bottom": 73,
+          "right": 32
+        },
+        "row_idx": 72,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "A-Karakoram 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "DAV Lab (DS-C)",
         "bgColor": "#b17fd7",
         "fgColor": "#b17fd7",
@@ -31581,6 +31606,31 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Comp Net (CS, 22) ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -32601,6 +32651,26 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
+        "text": "Retake Lab Exams PF (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 14,
+          "bottom": 45,
+          "right": 17
+        },
+        "row_idx": 44,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
         "text": "S/w Const Lab (SE, 22)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -32667,6 +32737,26 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Retake Lab Exams PF (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 14,
+          "bottom": 46,
+          "right": 17
+        },
+        "row_idx": 45,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null
       },
       {
         "sheet": "Friday",
@@ -32862,6 +32952,31 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "PF Lab (CS-G) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Friday",

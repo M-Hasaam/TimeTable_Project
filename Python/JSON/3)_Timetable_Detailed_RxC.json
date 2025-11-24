@@ -6176,7 +6176,7 @@
         },
         {
           "col": 9,
-          "text": "S/w Re-Engg (SE-C)",
+          "text": "S/w Re-Engg (SE-C)Cancelled",
           "bgColor": "#f4cccc",
           "fgColor": "#f4cccc",
           "position": {
@@ -7823,7 +7823,7 @@
         },
         {
           "col": 9,
-          "text": "LA (CS-F)",
+          "text": "LA (CS-F)Cancelled",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -16331,7 +16331,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (AI-A2)",
+          "text": "Func Eng Lab (AI-A2)Cancelled",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -20542,6 +20542,32 @@
           "position": {
             "top": 18,
             "left": 24,
+            "bottom": 18,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 28,
+            "bottom": 18,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 29,
             "bottom": 18,
             "right": 32
           },
@@ -65464,16 +65490,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PF Lab (CS-J) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 73,
             "left": 24,
             "bottom": 73,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 33,
@@ -69710,16 +69736,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CS, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 18,
             "left": 14,
             "bottom": 18,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -75073,7 +75099,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Retake Lab Exams PF (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -75082,7 +75108,7 @@
             "bottom": 45,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 18,
@@ -75208,7 +75234,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Retake Lab Exams PF (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -75217,7 +75243,7 @@
             "bottom": 46,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 18,
@@ -76088,16 +76114,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PF Lab (CS-G) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 53,
             "left": 4,
             "bottom": 53,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 13,

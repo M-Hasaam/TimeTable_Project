@@ -4610,7 +4610,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "S/w Re-Engg (SE-C)",
+        "text": "S/w Re-Engg (SE-C)Cancelled",
         "bgColor": "#f4cccc",
         "fgColor": "#f4cccc",
         "position": {
@@ -4647,7 +4647,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -6426,7 +6426,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "LA (CS-F)",
+        "text": "LA (CS-F)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -6463,7 +6463,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -14858,7 +14858,7 @@
       {
         "sheet": "Monday",
         "type": "ClassLab",
-        "text": "Func Eng Lab (AI-A2)",
+        "text": "Func Eng Lab (AI-A2)Cancelled",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
         "position": {
@@ -14895,7 +14895,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -61371,6 +61371,58 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "PF Lab (CS-J) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 73,
+          "left": 24,
+          "bottom": 73,
+          "right": 32
+        },
+        "row_idx": 72,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "A-Karakoram 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "PF Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "J"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "DAV Lab (DS-C)",
         "bgColor": "#b17fd7",
         "fgColor": "#b17fd7",
@@ -64065,6 +64117,56 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Comp Net (CS, 22) ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses",
+        "ParsedSubject": {
+          "subject": "Comp Net",
+          "course": [
+            "CS, 22"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "Repeat Courses",
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": true
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -66071,6 +66173,51 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
+        "text": "Retake Lab Exams PF (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 45,
+          "left": 14,
+          "bottom": 45,
+          "right": 17
+        },
+        "row_idx": 44,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Retake Lab Exams PF",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
         "text": "S/w Const Lab (SE, 22)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -66215,6 +66362,51 @@
           "batch": null,
           "is_elective": false,
           "is_repeat": true
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Retake Lab Exams PF (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 46,
+          "left": 14,
+          "bottom": 46,
+          "right": 17
+        },
+        "row_idx": 45,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Retake Lab Exams PF",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
         }
       },
       {
@@ -66606,6 +66798,58 @@
           "degree": null,
           "course": null,
           "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "PF Lab (CS-G) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "PF Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "G"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }
