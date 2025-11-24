@@ -6105,6 +6105,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 54,
+            "left": 29,
+            "bottom": 54,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -10314,7 +10327,7 @@
         },
         {
           "col": 4,
-          "text": "Reserved",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -10327,7 +10340,7 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -10340,7 +10353,7 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -10353,7 +10366,7 @@
         },
         {
           "col": 19,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -10366,7 +10379,7 @@
         },
         {
           "col": 24,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -10374,6 +10387,19 @@
             "left": 24,
             "bottom": 27,
             "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 29,
+            "bottom": 27,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -10566,6 +10592,19 @@
             "left": 24,
             "bottom": 29,
             "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "LA (CS-A) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 29,
+            "left": 29,
+            "bottom": 29,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -14227,19 +14266,6 @@
             "right": 2
           },
           "type": "LabName"
-        },
-        {
-          "col": 24,
-          "text": "PF Lab (CS-G) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 71,
-            "left": 24,
-            "bottom": 71,
-            "right": 32
-          },
-          "type": "ClassLab"
         }
       ]
     },
@@ -17426,7 +17452,7 @@
         },
         {
           "col": 4,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -17439,7 +17465,7 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -17452,7 +17478,7 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -17465,7 +17491,7 @@
         },
         {
           "col": 19,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -17473,6 +17499,32 @@
             "left": 19,
             "bottom": 27,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 24,
+            "bottom": 27,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 29,
+            "bottom": 27,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -18651,6 +18703,19 @@
             "left": 19,
             "bottom": 39,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Algo (CS-C) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
+          "position": {
+            "top": 39,
+            "left": 24,
+            "bottom": 39,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -23502,6 +23567,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Intro to SE (SE-B)",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 16,
+            "left": 24,
+            "bottom": 16,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-313",
           "bgColor": "#a5a5a5",
@@ -24584,10 +24662,36 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 4,
+            "bottom": 27,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 9,
+            "bottom": 27,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 14,
@@ -24597,15 +24701,41 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 19,
+            "bottom": 27,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
-          "text": "Intro to SE (SE-B)",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 24,
             "bottom": 27,
             "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 29,
+            "bottom": 27,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -27387,9 +27517,9 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "Ideology of Pak (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 57,
             "left": 14,
@@ -29903,6 +30033,19 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Algo (AI-B) ReSch",
+          "bgColor": "#6aa84f",
+          "fgColor": "#6aa84f",
+          "position": {
+            "top": 10,
+            "left": 4,
+            "bottom": 10,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 9,
           "text": "Algo (AI-B)",
           "bgColor": "#6aa84f",
@@ -31102,6 +31245,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 9,
+          "text": "Prob & Stats (SE-C) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 24,
+            "left": 9,
+            "bottom": 24,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Prob & Stats (SE-C) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 24,
+            "left": 14,
+            "bottom": 24,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -31195,6 +31364,71 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 4,
+            "bottom": 27,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 9,
+            "bottom": 27,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 14,
+            "bottom": 27,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 22,
+            "bottom": 27,
+            "right": 25
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 27,
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 27,
+            "left": 27,
+            "bottom": 27,
+            "right": 30
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -34265,6 +34499,19 @@
             "left": 4,
             "bottom": 69,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Comp Net Lab (DS-C) ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
+          "position": {
+            "top": 69,
+            "left": 22,
+            "bottom": 69,
+            "right": 30
           },
           "type": "ClassLab"
         },

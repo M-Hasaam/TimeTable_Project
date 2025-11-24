@@ -12180,7 +12180,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -20827,7 +20827,7 @@
         },
         {
           "col": 4,
-          "text": "Reserved",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -20851,7 +20851,7 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -20875,7 +20875,7 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -20899,7 +20899,7 @@
         },
         {
           "col": 19,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -20923,7 +20923,7 @@
         },
         {
           "col": 24,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -20947,9 +20947,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 29,
@@ -21377,9 +21377,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-A) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 29,
             "left": 29,
@@ -29975,9 +29975,9 @@
         },
         {
           "col": 24,
-          "text": "PF Lab (CS-G) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 71,
             "left": 24,
@@ -34381,6 +34381,30 @@
             "top": 17,
             "left": 24,
             "bottom": 17,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 17,
+            "left": 28,
+            "bottom": 17,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 17,
+            "left": 29,
+            "bottom": 17,
             "right": 32
           }
         },
@@ -35228,6 +35252,30 @@
           "position": {
             "top": 21,
             "left": 24,
+            "bottom": 21,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 28,
+            "bottom": 21,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 29,
             "bottom": 21,
             "right": 32
           }
@@ -36089,6 +36137,30 @@
             "top": 25,
             "left": 24,
             "bottom": 25,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 28,
+            "bottom": 25,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 29,
+            "bottom": 25,
             "right": 32
           }
         },
@@ -36404,7 +36476,7 @@
         },
         {
           "col": 4,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -36428,7 +36500,7 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -36452,7 +36524,7 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -36476,7 +36548,7 @@
         },
         {
           "col": 19,
-          "text": "Tutorial (25)",
+          "text": "Reserved for Jawad Hassan",
           "bgColor": "#b7b7b7",
           "fgColor": "#b7b7b7",
           "position": {
@@ -36500,9 +36572,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 24,
@@ -36524,9 +36596,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 29,
@@ -39128,9 +39200,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Algo (CS-C) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 39,
             "left": 24,
@@ -49245,12 +49317,36 @@
         },
         {
           "col": 24,
+          "text": "Intro to SE (SE-B)",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 16,
+            "left": 24,
+            "bottom": 16,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 16,
-            "left": 24,
+            "left": 28,
+            "bottom": 16,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 16,
+            "left": 29,
             "bottom": 16,
             "right": 32
           }
@@ -51532,9 +51628,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 4,
@@ -51556,9 +51652,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 9,
@@ -51580,9 +51676,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 14,
@@ -51604,9 +51700,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 19,
@@ -51628,9 +51724,9 @@
         },
         {
           "col": 24,
-          "text": "Intro to SE (SE-B)",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 24,
@@ -51652,9 +51748,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 29,
@@ -58138,9 +58234,9 @@
         },
         {
           "col": 14,
-          "text": "Tutorial (25)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "Ideology of Pak (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 57,
             "left": 14,
@@ -62951,9 +63047,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Algo (AI-B) ReSch",
+          "bgColor": "#6aa84f",
+          "fgColor": "#6aa84f",
           "position": {
             "top": 10,
             "left": 4,
@@ -65601,9 +65697,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Prob & Stats (SE-C) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 24,
             "left": 9,
@@ -65625,9 +65721,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Prob & Stats (SE-C) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 24,
             "left": 14,
@@ -66168,9 +66264,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 4,
@@ -66192,9 +66288,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 9,
@@ -66216,9 +66312,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 14,
@@ -66240,9 +66336,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 22,
@@ -66264,9 +66360,9 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Jawad Hassan",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 27,
             "left": 27,
@@ -73926,9 +74022,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net Lab (DS-C) ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
           "position": {
             "top": 69,
             "left": 22,
