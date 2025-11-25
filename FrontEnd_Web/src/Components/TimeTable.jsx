@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
-
-
 function getDateWithTime(dayName, timeStr) {
   const [time, mer] = timeStr.split(" ");
   let [h, m] = time.split(":").map(Number);
@@ -11,7 +9,7 @@ function getDateWithTime(dayName, timeStr) {
   if (mer === "AM" && h === 12) h = 0;
 
   const date = new Date();
-  const todayIndex = date.getDay(); // 1=Mon, 5=Fri
+  const todayIndex = date.getDay(); // 0=Sun, 1=Mon, ..., 6=Sat
   const dayIndexMap = {
     Monday: 1,
     Tuesday: 2,
@@ -20,37 +18,9 @@ function getDateWithTime(dayName, timeStr) {
     Friday: 5,
   };
 
-  function findHighlightedClass(dayName, mainSlots) {
-    const now = new Date();
-
-    // Build full date/time objects for today only
-    const classTimes = mainSlots.map((cls) => {
-      const start = getDateWithTime(dayName, cls.start);
-      const end = getDateWithTime(dayName, cls.end);
-      return { cls, start, end };
-    });
-
-    // 1️⃣ First, check if any class is CURRENT
-    for (const c of classTimes) {
-      if (now >= c.start && now <= c.end) {
-        return c.cls; // CURRENT class wins
-      }
-    }
-
-    // 2️⃣ Next, find nearest FUTURE class
-    let future = classTimes.filter((c) => now < c.start);
-    if (future.length > 0) {
-      future.sort((a, b) => a.start - b.start);
-      return future[0].cls; // next class of the day
-    }
-
-    // 3️⃣ No classes today → pick the FIRST class of next day
-    return mainSlots.length > 0 ? mainSlots[0] : null;
-  }
-
   const classIndex = dayIndexMap[dayName];
   let diff = classIndex - todayIndex;
-  if (diff < 0) diff += 7; // next week handling
+  if (diff < 0) diff += 7;
 
   date.setDate(date.getDate() + diff);
   date.setHours(h, m, 0, 0);
@@ -177,7 +147,6 @@ function FormSection({
 
   return (
     <div className="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-600 p-8 mb-8 shadow-2xl">
-      {/* Centered Title */}
       <div className="flex justify-center mb-10">
         <h2 className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent text-center">
           Select Your Schedule
@@ -258,7 +227,6 @@ function TimetableSection({
         View Day:
       </label>
       <div className="flex flex-wrap gap-2 mx-6">
-        {/* Auto button */}
         <button
           onClick={() => handleDayChange("Auto")}
           className={`px-4 py-2 rounded-full font-semibold transition ${
@@ -270,9 +238,7 @@ function TimetableSection({
           Auto
         </button>
 
-        {/* Day buttons */}
         {days.map((d, idx) => {
-          // Short names for mobile
           const shortNames = ["Mon", "Tues", "Wed", "Thurs", "Fri", "All"];
           return (
             <button
@@ -284,9 +250,7 @@ function TimetableSection({
                   : "bg-slate-700 text-slate-300 hover:bg-blue-400 hover:text-white"
               }`}
             >
-              {/* Full name on md and above */}
               <span className="hidden md:inline">{d}</span>
-              {/* Short name on mobile */}
               <span className="inline md:hidden">{shortNames[idx]}</span>
             </button>
           );
@@ -315,9 +279,7 @@ const FASTTimetable = () => {
   const [day, setDay] = useState("");
   const [lastUpdated, setLastUpdated] = useState("");
   const [autoMode, setAutoMode] = useState(true);
-  const [highlightedClass, setHighlightedClass] = useState(null);
 
-  // Load timetable
   const loadTimetableData = async () => {
     setIsLoading(true);
     try {
@@ -333,18 +295,8 @@ const FASTTimetable = () => {
         const ampm = parts[2] || "";
         const [year, month, day] = datePart.split("-").map(Number);
         const months = [
-          "Jan",
-          "Feb",
-          "Mar",
-          "Apr",
-          "May",
-          "Jun",
-          "Jul",
-          "Aug",
-          "Sep",
-          "Oct",
-          "Nov",
-          "Dec",
+          "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
         ];
         const formattedDate = `${day}-${months[month - 1]}-${year}`;
         let formattedTime = "";
@@ -432,30 +384,17 @@ const FASTTimetable = () => {
     for (const [subName, subObj] of Object.entries(subsectionsRaw)) {
       const subDayArr = subObj[selectedDay] || [];
       if (!subDayArr || subDayArr.length === 0) continue;
-      const deduped = (() => {
-        const seen = new Set();
-        const res = [];
-        for (const slot of subDayArr) {
-          const key = `${slot.start}-${slot.end}||${slot.name}||${slot.location}||${slot.type}`;
-          if (!seen.has(key)) {
-            seen.add(key);
-            res.push(slot);
-          }
-        }
-        return res;
-      })();
+      const deduped = dedupeSlots(subDayArr);
       if (deduped.length > 0) subsectionsUnique[subName] = deduped;
     }
 
     return { main: mainUnique, subsections: subsectionsUnique };
   };
 
-  // Auto mode: find next day with a class
-  // Auto mode: find next day with a class (corrected)
   const getNextDayWithClass = () => {
     const daysOrder = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
     const now = new Date();
-    const todayIndex = now.getDay() - 1; // Monday=0
+    const todayIndex = now.getDay() - 1;
 
     const currentMinutes = now.getHours() * 60 + now.getMinutes();
 
@@ -465,31 +404,21 @@ const FASTTimetable = () => {
 
       if (!mainSlots || mainSlots.length === 0) continue;
 
-      // If checking TODAY → compare times
       if (offset === 0) {
         const upcoming = mainSlots.find((cls) => {
           const [time, mer] = cls.start.split(" ");
           let [h, m] = time.split(":").map(Number);
-
           let start = h * 60 + m;
           if (mer === "PM" && h !== 12) start += 12 * 60;
           if (mer === "AM" && h === 12) start = m;
-
           return start >= currentMinutes;
         });
 
-        if (upcoming) {
-          setHighlightedClass(upcoming);
-          return dayName;
-        }
+        if (upcoming) return dayName;
       }
-
-      // For FUTURE DAYS → always choose the FIRST class (correct)
-      setHighlightedClass(mainSlots[0]);
       return dayName;
     }
-
-    return "Monday"; // should never happen
+    return "Monday";
   };
 
   useEffect(() => {
@@ -525,23 +454,44 @@ const FASTTimetable = () => {
         return getMinutes(a.start) - getMinutes(b.start);
       });
 
-      // Determine CURRENT and UP NEXT
-      const now = new Date();
+      // Determine current day name (today)
+      const todayName = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][new Date().getDay()];
+
+      // Only show ON GOING / UP NEXT when viewing TODAY (not future days or whole week)
+      const isToday = d === todayName && day !== "Whole Week";
+
       let currentIndex = -1;
-      for (let i = 0; i < sortedMain.length; i++) {
-        const startTime = getDateWithTime(d, sortedMain[i].start);
-        const endTime = getDateWithTime(d, sortedMain[i].end);
-        if (now >= startTime && now <= endTime) {
-          currentIndex = i;
-          break;
-        }
-      }
       let nextIndex = -1;
-      for (let i = currentIndex + 1; i < sortedMain.length; i++) {
-        const startTime = getDateWithTime(d, sortedMain[i].start);
-        if (now < startTime) {
-          nextIndex = i;
-          break;
+
+      if (isToday) {
+        const now = new Date();
+        for (let i = 0; i < sortedMain.length; i++) {
+          const start = getDateWithTime(d, sortedMain[i].start);
+          const end = getDateWithTime(d, sortedMain[i].end);
+
+          if (now >= start && now <= end) {
+            currentIndex = i;
+            // find next after current
+            for (let j = i + 1; j < sortedMain.length; j++) {
+              const nextStart = getDateWithTime(d, sortedMain[j].start);
+              if (now < nextStart) {
+                nextIndex = j;
+                break;
+              }
+            }
+            break;
+          }
+        }
+
+        // if no current class, find first upcoming
+        if (currentIndex === -1) {
+          for (let i = 0; i < sortedMain.length; i++) {
+            const start = getDateWithTime(d, sortedMain[i].start);
+            if (now < start) {
+              nextIndex = i;
+              break;
+            }
+          }
         }
       }
 
@@ -551,14 +501,11 @@ const FASTTimetable = () => {
             {d}
           </h3>
 
-          {/* MAIN CLASSES */}
           {sortedMain.length > 0 && (
             <div className="space-y-4 mb-4">
               {sortedMain.map((cls, i) => {
-                const startTime = getDateWithTime(d, cls.start);
-                const endTime = getDateWithTime(d, cls.end);
-                const isCurrent = i === currentIndex;
-                const isNext = i === nextIndex;
+                const isCurrent = isToday && i === currentIndex;
+                const isNext = isToday && i === nextIndex;
 
                 return (
                   <div
@@ -575,7 +522,7 @@ const FASTTimetable = () => {
                           ON GOING
                         </span>
                       )}
-                      {!isCurrent && isNext && (
+                      {isNext && (
                         <span className="bg-yellow-300 text-black text-xs font-bold px-2 py-0.5 rounded-full whitespace-nowrap">
                           UP NEXT
                         </span>
@@ -615,7 +562,6 @@ const FASTTimetable = () => {
                 };
                 return getMinutes(a.start) - getMinutes(b.start);
               });
-              if (sortedSub.length === 0) return null;
 
               return (
                 <div key={`sub-${subName}`} className="mb-6">
@@ -660,13 +606,7 @@ const FASTTimetable = () => {
     };
 
     if (day === "Whole Week") {
-      const daysOrder = [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-      ];
+      const daysOrder = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
       const weekBlocks = daysOrder
         .map((d) => renderDayBlock(d))
         .filter(Boolean);
@@ -697,17 +637,15 @@ const FASTTimetable = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-gray-900 to-black text-white flex flex-col">
       <nav className="bg-gradient-to-r from-slate-800 to-slate-700 p-6 text-lg font-semibold relative">
-        {/* Centered Title */}
         <span className="block text-center w-full">FAST Timetable App</span>
 
-        {/* Top-Right Button */}
         <button
           onClick={() => navigate("/more")}
           className="absolute top-1/2 right-4 -translate-y-1/2 px-4 py-1.5 rounded-full 
-      bg-white/10 hover:bg-white/20 
-      backdrop-blur-md border border-white/20
-      text-blue-300 hover:text-blue-400 
-      font-semibold text-sm transition-all shadow-lg"
+            bg-white/10 hover:bg-white/20 
+            backdrop-blur-md border border-white/20
+            text-blue-300 hover:text-blue-400 
+            font-semibold text-sm transition-all shadow-lg"
         >
           More →
         </button>
