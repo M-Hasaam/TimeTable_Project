@@ -16444,15 +16444,15 @@
           "type": "RoomName"
         },
         {
-          "col": 6,
-          "text": "Islamic (AI-B) 09:00-10:45",
+          "col": 4,
+          "text": "Start from 08:30 Islamic (AI-B) 09:00-10:45 extended till 11:15",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
             "top": 18,
-            "left": 6,
+            "left": 4,
             "bottom": 18,
-            "right": 11
+            "right": 12
           },
           "type": "ClassRoom"
         },
@@ -16466,6 +16466,19 @@
             "left": 14,
             "bottom": 18,
             "right": 19
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 20,
+          "text": "Islamic (AI-A) 01:30-02:30ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 18,
+            "left": 20,
+            "bottom": 18,
+            "right": 25
           },
           "type": "ClassRoom"
         },
@@ -25596,6 +25609,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 37,
+            "left": 19,
+            "bottom": 37,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
           "text": "Comp Net (CY, 23)",
           "bgColor": "#ffff00",
@@ -28563,6 +28589,19 @@
             "right": 32
           },
           "type": "ClassLab"
+        },
+        {
+          "col": 34,
+          "text": "Reserved for Suventure",
+          "bgColor": "#d9d9d9",
+          "fgColor": "#d9d9d9",
+          "position": {
+            "top": 71,
+            "left": 34,
+            "bottom": 71,
+            "right": 42
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -29911,6 +29950,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 22,
+          "text": "Data St Lab (DS-B) ReSch",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
+          "position": {
+            "top": 9,
+            "left": 22,
+            "bottom": 9,
+            "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 31,
           "text": "D-302",
           "bgColor": "#a5a5a5",
@@ -31139,9 +31191,9 @@
         },
         {
           "col": 4,
-          "text": "Calculus (AI-C)ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 23,
             "left": 4,
@@ -31152,9 +31204,9 @@
         },
         {
           "col": 9,
-          "text": "Calculus (AI-C)ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 23,
             "left": 9,
@@ -31165,9 +31217,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (CS-B) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 23,
             "left": 14,
@@ -31346,6 +31398,45 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Calculus (AI-C)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 26,
+            "left": 4,
+            "bottom": 26,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Calculus (AI-C)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 26,
+            "left": 9,
+            "bottom": 26,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Ideology of Pak (CS-B) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 26,
+            "left": 14,
+            "bottom": 26,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -31900,9 +31991,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 40,
             "left": 4,
@@ -31913,9 +32004,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 40,
             "left": 9,
@@ -31926,9 +32017,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 40,
             "left": 14,
@@ -31939,9 +32030,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 40,
             "left": 22,
@@ -31952,14 +32043,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 40,
             "left": 27,
             "bottom": 40,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 40,
+            "left": 32,
+            "bottom": 40,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 40,
+            "left": 37,
+            "bottom": 40,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -31996,9 +32113,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 41,
             "left": 4,
@@ -32009,9 +32126,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 41,
             "left": 9,
@@ -32022,9 +32139,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 41,
             "left": 14,
@@ -32035,9 +32152,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 41,
             "left": 22,
@@ -32048,14 +32165,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 41,
             "left": 27,
             "bottom": 41,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 41,
+            "left": 32,
+            "bottom": 41,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 41,
+            "left": 37,
+            "bottom": 41,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -32092,9 +32235,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 42,
             "left": 4,
@@ -32105,9 +32248,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 42,
             "left": 9,
@@ -32118,9 +32261,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 42,
             "left": 14,
@@ -32131,9 +32274,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 42,
             "left": 22,
@@ -32144,14 +32287,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 42,
             "left": 27,
             "bottom": 42,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 42,
+            "left": 32,
+            "bottom": 42,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 42,
+            "left": 37,
+            "bottom": 42,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -32188,9 +32357,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 43,
             "left": 4,
@@ -32201,9 +32370,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 43,
             "left": 9,
@@ -32214,9 +32383,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 43,
             "left": 14,
@@ -32227,9 +32396,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 43,
             "left": 22,
@@ -32240,14 +32409,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 43,
             "left": 27,
             "bottom": 43,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 43,
+            "left": 32,
+            "bottom": 43,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 43,
+            "left": 37,
+            "bottom": 43,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -32284,9 +32479,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 44,
             "left": 4,
@@ -32297,9 +32492,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 44,
             "left": 9,
@@ -32310,9 +32505,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 44,
             "left": 14,
@@ -32323,9 +32518,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 44,
             "left": 22,
@@ -32336,14 +32531,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 44,
             "left": 27,
             "bottom": 44,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 44,
+            "left": 32,
+            "bottom": 44,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 44,
+            "left": 37,
+            "bottom": 44,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -32380,9 +32601,9 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 45,
             "left": 4,
@@ -32393,9 +32614,9 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 45,
             "left": 9,
@@ -32406,9 +32627,9 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 45,
             "left": 14,
@@ -32419,9 +32640,9 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 45,
             "left": 22,
@@ -32432,14 +32653,40 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 45,
             "left": 27,
             "bottom": 45,
             "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 45,
+            "left": 32,
+            "bottom": 45,
+            "right": 35
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 37,
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
+          "position": {
+            "top": 45,
+            "left": 37,
+            "bottom": 45,
+            "right": 40
           },
           "type": "ClassRoom"
         }
@@ -34797,14 +35044,27 @@
         },
         {
           "col": 22,
-          "text": "Data St Lab (DS-B) ReSch",
-          "bgColor": "#351c75",
-          "fgColor": "#351c75",
+          "text": "Reserved for Suventure",
+          "bgColor": "#d9d9d9",
+          "fgColor": "#d9d9d9",
           "position": {
             "top": 73,
             "left": 22,
             "bottom": 73,
             "right": 30
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#d9d9d9",
+          "fgColor": "#d9d9d9",
+          "position": {
+            "top": 73,
+            "left": 32,
+            "bottom": 73,
+            "right": 40
           },
           "type": "ClassLab"
         }
@@ -34849,6 +35109,32 @@
             "left": 4,
             "bottom": 74,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for Suventure",
+          "bgColor": "#d9d9d9",
+          "fgColor": "#d9d9d9",
+          "position": {
+            "top": 74,
+            "left": 22,
+            "bottom": 74,
+            "right": 30
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 32,
+          "text": "Reserved for Suventure",
+          "bgColor": "#d9d9d9",
+          "fgColor": "#d9d9d9",
+          "position": {
+            "top": 74,
+            "left": 32,
+            "bottom": 74,
+            "right": 40
           },
           "type": "ClassLab"
         }

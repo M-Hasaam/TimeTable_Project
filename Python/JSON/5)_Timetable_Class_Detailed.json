@@ -33786,17 +33786,17 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Islamic (AI-B) 09:00-10:45",
+        "text": "Start from 08:30 Islamic (AI-B) 09:00-10:45 extended till 11:15",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
         "position": {
           "top": 18,
-          "left": 6,
+          "left": 4,
           "bottom": 18,
-          "right": 11
+          "right": 12
         },
         "row_idx": 17,
-        "col": 6,
+        "col": 4,
         "RoomName": "C-401",
         "LabName": null,
         "SectionHeader": "Room",
@@ -33812,7 +33812,7 @@
         ],
         "CourseBatch": "BS AI (2025)",
         "ParsedSubject": {
-          "subject": "Islamic",
+          "subject": "Start from 08:30 Islamic",
           "course": [
             "AI"
           ],
@@ -33886,6 +33886,62 @@
           "is_cancelled": false,
           "RoomNo": null,
           "AM_PM": "AM"
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Islamic (AI-A) 01:30-02:30ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 18,
+          "left": 20,
+          "bottom": 18,
+          "right": 25
+        },
+        "row_idx": 17,
+        "col": 20,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "Islamic",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": "01:30-02:30",
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": "PM"
         },
         "ParsedCourseBatch": {
           "degree": "BS",
@@ -55690,6 +55746,58 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "PPIT (CS-B)ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 37,
+          "left": 19,
+          "bottom": 37,
+          "right": 22
+        },
+        "row_idx": 36,
+        "col": 19,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)",
+        "ParsedSubject": {
+          "subject": "PPIT",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Comp Net (CY, 23)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -63063,6 +63171,54 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "Reserved for Suventure",
+        "bgColor": "#d9d9d9",
+        "fgColor": "#d9d9d9",
+        "position": {
+          "top": 71,
+          "left": 34,
+          "bottom": 71,
+          "right": 42
+        },
+        "row_idx": 70,
+        "col": 34,
+        "RoomName": null,
+        "LabName": "C-Rawal 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "05:20 - 08:05 (inc. 10 min. break)",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "FYP",
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
@@ -64782,6 +64938,62 @@
           "degree": "BS",
           "course": "AI",
           "batch": "2023",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Data St Lab (DS-B) ReSch",
+        "bgColor": "#351c75",
+        "fgColor": "#351c75",
+        "position": {
+          "top": 9,
+          "left": 22,
+          "bottom": 9,
+          "right": 30
+        },
+        "row_idx": 8,
+        "col": 22,
+        "RoomName": "C-302",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS DS (2024)",
+        "ParsedSubject": {
+          "subject": "Data St Lab",
+          "course": [
+            "DS"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "DS",
+          "batch": "2024",
           "is_elective": false,
           "is_repeat": false
         }
@@ -67301,9 +67513,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Calculus (AI-C)ReSch",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 23,
           "left": 4,
@@ -67321,19 +67533,15 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS AI (2025)",
+        "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "Calculus",
-          "course": [
-            "AI"
-          ],
-          "section": [
-            "C"
-          ],
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": true,
+          "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -67343,9 +67551,9 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "AI",
-          "batch": "2025",
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -67353,9 +67561,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Calculus (AI-C)ReSch",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 23,
           "left": 9,
@@ -67373,19 +67581,15 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS AI (2025)",
+        "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "Calculus",
-          "course": [
-            "AI"
-          ],
-          "section": [
-            "C"
-          ],
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": true,
+          "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -67395,9 +67599,9 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "AI",
-          "batch": "2025",
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -67405,9 +67609,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-B) ReSch",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 23,
           "left": 14,
@@ -67425,19 +67629,15 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2025)",
+        "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "Ideology of Pak",
-          "course": [
-            "CS"
-          ],
-          "section": [
-            "B"
-          ],
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": true,
+          "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -67447,9 +67647,9 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CS",
-          "batch": "2025",
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -67761,6 +67961,162 @@
         "ParsedCourseBatch": {
           "degree": "BS",
           "course": "SE",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Calculus (AI-C)ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 26,
+          "left": 4,
+          "bottom": 26,
+          "right": 7
+        },
+        "row_idx": 25,
+        "col": 4,
+        "RoomName": "C-409",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "C"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Calculus (AI-C)ReSch",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 26,
+          "left": 9,
+          "bottom": 26,
+          "right": 12
+        },
+        "row_idx": 25,
+        "col": 9,
+        "RoomName": "C-409",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "C"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-B) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 26,
+          "left": 14,
+          "bottom": 26,
+          "right": 17
+        },
+        "row_idx": 25,
+        "col": 14,
+        "RoomName": "C-409",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Ideology of Pak",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
           "batch": "2025",
           "is_elective": false,
           "is_repeat": false
@@ -68219,9 +68575,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 40,
           "left": 4,
@@ -68241,7 +68597,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68267,9 +68623,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 40,
           "left": 9,
@@ -68289,7 +68645,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68315,9 +68671,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 40,
           "left": 14,
@@ -68337,7 +68693,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68363,9 +68719,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 40,
           "left": 22,
@@ -68385,7 +68741,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68411,9 +68767,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 40,
           "left": 27,
@@ -68433,7 +68789,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68459,9 +68815,105 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 40,
+          "left": 32,
+          "bottom": 40,
+          "right": 35
+        },
+        "row_idx": 39,
+        "col": 32,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 40,
+          "left": 37,
+          "bottom": 40,
+          "right": 40
+        },
+        "row_idx": 39,
+        "col": 37,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 41,
           "left": 4,
@@ -68481,7 +68933,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68507,9 +68959,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 41,
           "left": 9,
@@ -68529,7 +68981,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68555,9 +69007,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 41,
           "left": 14,
@@ -68577,7 +69029,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68603,9 +69055,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 41,
           "left": 22,
@@ -68625,7 +69077,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68651,9 +69103,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 41,
           "left": 27,
@@ -68673,7 +69125,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68699,9 +69151,105 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 41,
+          "left": 32,
+          "bottom": 41,
+          "right": 35
+        },
+        "row_idx": 40,
+        "col": 32,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 41,
+          "left": 37,
+          "bottom": 41,
+          "right": 40
+        },
+        "row_idx": 40,
+        "col": 37,
+        "RoomName": "D-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 42,
           "left": 4,
@@ -68721,7 +69269,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68747,9 +69295,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 42,
           "left": 9,
@@ -68769,7 +69317,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68795,9 +69343,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 42,
           "left": 14,
@@ -68817,7 +69365,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68843,9 +69391,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 42,
           "left": 22,
@@ -68865,7 +69413,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68891,9 +69439,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 42,
           "left": 27,
@@ -68913,7 +69461,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68939,9 +69487,105 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 42,
+          "left": 32,
+          "bottom": 42,
+          "right": 35
+        },
+        "row_idx": 41,
+        "col": 32,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 42,
+          "left": 37,
+          "bottom": 42,
+          "right": 40
+        },
+        "row_idx": 41,
+        "col": 37,
+        "RoomName": "D-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 43,
           "left": 4,
@@ -68961,7 +69605,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -68987,9 +69631,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 43,
           "left": 9,
@@ -69009,7 +69653,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69035,9 +69679,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 43,
           "left": 14,
@@ -69057,7 +69701,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69083,9 +69727,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 43,
           "left": 22,
@@ -69105,7 +69749,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69131,9 +69775,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 43,
           "left": 27,
@@ -69153,7 +69797,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69179,9 +69823,105 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 43,
+          "left": 32,
+          "bottom": 43,
+          "right": 35
+        },
+        "row_idx": 42,
+        "col": 32,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 43,
+          "left": 37,
+          "bottom": 43,
+          "right": 40
+        },
+        "row_idx": 42,
+        "col": 37,
+        "RoomName": "D-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 44,
           "left": 4,
@@ -69201,7 +69941,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69227,9 +69967,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 44,
           "left": 9,
@@ -69249,7 +69989,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69275,9 +70015,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 44,
           "left": 14,
@@ -69297,7 +70037,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69323,9 +70063,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 44,
           "left": 22,
@@ -69345,7 +70085,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69371,9 +70111,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 44,
           "left": 27,
@@ -69393,7 +70133,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69419,9 +70159,105 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 44,
+          "left": 32,
+          "bottom": 44,
+          "right": 35
+        },
+        "row_idx": 43,
+        "col": 32,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 44,
+          "left": 37,
+          "bottom": 44,
+          "right": 40
+        },
+        "row_idx": 43,
+        "col": 37,
+        "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 45,
           "left": 4,
@@ -69441,7 +70277,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69467,9 +70303,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 45,
           "left": 9,
@@ -69489,7 +70325,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69515,9 +70351,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 45,
           "left": 14,
@@ -69537,7 +70373,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69563,9 +70399,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 45,
           "left": 22,
@@ -69585,7 +70421,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -69611,9 +70447,9 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
         "position": {
           "top": 45,
           "left": 27,
@@ -69633,7 +70469,103 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 45,
+          "left": 32,
+          "bottom": 45,
+          "right": 35
+        },
+        "row_idx": 44,
+        "col": 32,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 45,
+          "left": 37,
+          "bottom": 45,
+          "right": 40
+        },
+        "row_idx": 44,
+        "col": 37,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "06:45-08:05",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
           "course": [],
           "section": [],
           "batch": null,
@@ -75070,9 +76002,9 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "Data St Lab (DS-B) ReSch",
-        "bgColor": "#351c75",
-        "fgColor": "#351c75",
+        "text": "Reserved for Suventure",
+        "bgColor": "#d9d9d9",
+        "fgColor": "#d9d9d9",
         "position": {
           "top": 73,
           "left": 22,
@@ -75090,20 +76022,16 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS DS (2024)",
+        "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "Data St Lab",
-          "course": [
-            "DS"
-          ],
-          "section": [
-            "B"
-          ],
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": true,
+          "is_reSchedule": false,
+          "isLab": false,
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
@@ -75112,9 +76040,52 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "DS",
-          "batch": "2024",
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Reserved for Suventure",
+        "bgColor": "#d9d9d9",
+        "fgColor": "#d9d9d9",
+        "position": {
+          "top": 73,
+          "left": 32,
+          "bottom": 73,
+          "right": 40
+        },
+        "row_idx": 72,
+        "col": 32,
+        "RoomName": null,
+        "LabName": "A-Karakoram 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -75167,6 +76138,97 @@
           "degree": "BS",
           "course": "CS",
           "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Reserved for Suventure",
+        "bgColor": "#d9d9d9",
+        "fgColor": "#d9d9d9",
+        "position": {
+          "top": 74,
+          "left": 22,
+          "bottom": 74,
+          "right": 30
+        },
+        "row_idx": 73,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Reserved for Suventure",
+        "bgColor": "#d9d9d9",
+        "fgColor": "#d9d9d9",
+        "position": {
+          "top": 74,
+          "left": 32,
+          "bottom": 74,
+          "right": 40
+        },
+        "row_idx": 73,
+        "col": 32,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Suventure",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
