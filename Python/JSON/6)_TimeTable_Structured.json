@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-25 03:14:20 UTC",
-    "local_time_pkt": "2025-11-25 08:14:20 AM PKT"
+    "last_updated_utc": "2025-11-25 04:25:42 UTC",
+    "local_time_pkt": "2025-11-25 09:25:42 AM PKT"
   },
   "BS": {
     "AI": {
@@ -9631,9 +9631,11 @@
                   "type": "Class",
                   "location": "D-312",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Net (CS-B)",
+                    "Text": "Comp Net (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-312",
                     "TimeIntervals": [
@@ -10117,9 +10119,11 @@
                   "type": "Class",
                   "location": "D-306",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Net (CS-C)",
+                    "Text": "Comp Net (CS-C)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-306",
                     "TimeIntervals": [
@@ -10857,9 +10861,11 @@
                   "type": "Class",
                   "location": "D-305",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Automata (CS-E)",
+                    "Text": "Automata (CS-E) Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-305",
                     "TimeIntervals": [
@@ -12363,9 +12369,11 @@
                   "type": "Class",
                   "location": "D-302",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Automata (CS-B)",
+                    "Text": "Automata (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-302",
                     "TimeIntervals": [
@@ -23061,6 +23069,42 @@
                   }
                 }
               ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "04:15",
+                  "AM_PM": "PM",
+                  "value": 975
+                }
+              },
+              "classes": [
+                {
+                  "name": "Islamic",
+                  "type": "Class",
+                  "location": "C-406",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Islamic (CY-A) 02:30-04:15 ReSch",
+                    "CourseBatch": "BS CY (2025)",
+                    "RoomName": "C-406",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-04:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ],
           "Wednesday": [
@@ -28514,6 +28558,42 @@
                       {
                         "text": "01:00-02:20",
                         "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "08:30",
+                  "AM_PM": "AM",
+                  "value": 510
+                },
+                "end": {
+                  "text": "09:50",
+                  "AM_PM": "AM",
+                  "value": 590
+                }
+              },
+              "classes": [
+                {
+                  "name": "PF",
+                  "type": "Class",
+                  "location": "D-311",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "PF (DS-A)ReSch",
+                    "CourseBatch": "BS DS (2025)",
+                    "RoomName": "D-311",
+                    "TimeIntervals": [
+                      {
+                        "text": "08:30-09:50",
+                        "AM_PM": "AM"
                       }
                     ]
                   }
@@ -34187,7 +34267,7 @@
                 {
                   "name": "Discrete",
                   "type": "Class",
-                  "location": "D-311",
+                  "location": "D-502",
                   "sub_Section": null,
                   "info": [
                     "ReSchedule"
@@ -34195,7 +34275,7 @@
                   "detailed": {
                     "Text": "Discrete (SE-B) ReSch",
                     "CourseBatch": "BS SE (2025)",
-                    "RoomName": "D-311",
+                    "RoomName": "D-502",
                     "TimeIntervals": [
                       {
                         "text": "08:30-09:50",

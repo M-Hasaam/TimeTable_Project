@@ -9100,6 +9100,35 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Islamic (CY-A) 02:30-04:15 ReSch",
+        "bgColor": "#0000ff",
+        "fgColor": "#0000ff",
+        "position": {
+          "top": 23,
+          "left": 24,
+          "bottom": 23,
+          "right": 29
+        },
+        "row_idx": 22,
+        "col": 24,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2025)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "DLD (SE-A)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -9729,7 +9758,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Automata (CS-B)",
+        "text": "Automata (CS-B)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -10158,7 +10187,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Automata (CS-E)",
+        "text": "Automata (CS-E) Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -10333,7 +10362,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-C)",
+        "text": "Comp Net (CS-C)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -10533,7 +10562,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-B)",
+        "text": "Comp Net (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -18557,9 +18586,9 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Discrete (SE-B) ReSch",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "text": "PF (DS-A)ReSch",
+        "bgColor": "#7f4cff",
+        "fgColor": "#7f4cff",
         "position": {
           "top": 34,
           "left": 4,
@@ -18577,7 +18606,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)"
+        "CourseBatch": "BS DS (2025)"
       },
       {
         "sheet": "Wednesday",
@@ -20886,6 +20915,31 @@
           }
         ],
         "CourseBatch": "BS DS (2022)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Discrete (SE-B) ReSch",
+        "bgColor": "#e62c06",
+        "fgColor": "#e62c06",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS SE (2025)"
       },
       {
         "sheet": "Wednesday",

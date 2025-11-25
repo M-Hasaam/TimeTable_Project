@@ -20039,36 +20039,24 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Islamic (CY-A) 02:30-04:15 ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 23,
             "left": 24,
             "bottom": 23,
-            "right": 27
+            "right": 29
           }
         },
         {
-          "col": 28,
+          "col": 30,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 23,
-            "left": 28,
-            "bottom": 23,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 23,
-            "left": 29,
+            "left": 30,
             "bottom": 23,
             "right": 32
           }
@@ -21305,7 +21293,7 @@
         },
         {
           "col": 14,
-          "text": "Automata (CS-B)",
+          "text": "Automata (CS-B)Cancelled",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -21932,7 +21920,7 @@
         },
         {
           "col": 9,
-          "text": "Automata (CS-E)",
+          "text": "Automata (CS-E) Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -22177,7 +22165,7 @@
         },
         {
           "col": 14,
-          "text": "Comp Net (CS-C)",
+          "text": "Comp Net (CS-C)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -22571,7 +22559,7 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CS-B)",
+          "text": "Comp Net (CS-B)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -37999,9 +37987,9 @@
         },
         {
           "col": 4,
-          "text": "Discrete (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "PF (DS-A)ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 34,
             "left": 4,
@@ -42162,9 +42150,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Discrete (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 53,
             "left": 4,
