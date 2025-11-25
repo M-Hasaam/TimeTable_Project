@@ -8881,6 +8881,19 @@
             "right": 33
           },
           "type": "RoomName"
+        },
+        {
+          "col": 34,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 34,
+            "bottom": 14,
+            "right": 37
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -9852,6 +9865,32 @@
             "left": 19,
             "bottom": 24,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Sessional-II Retake Exam",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 24,
+            "bottom": 24,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Sessional-II Retake Exam",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 29,
+            "bottom": 24,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -13391,7 +13430,7 @@
         },
         {
           "col": 24,
-          "text": "SMD (CS-A)",
+          "text": "SMD (CS-A) In Margallah-1 for Today onlyReserved",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -13399,6 +13438,19 @@
             "left": 24,
             "bottom": 60,
             "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 60,
+            "left": 29,
+            "bottom": 60,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -13859,7 +13911,7 @@
         },
         {
           "col": 24,
-          "text": "Sec S/w Design Lab (CY-B)Cancelled",
+          "text": "Sec S/w Design Lab (CY-B)Cancelled/Reserved",
           "bgColor": "#abcceb",
           "fgColor": "#abcceb",
           "position": {

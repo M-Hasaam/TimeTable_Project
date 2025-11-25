@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-25 08:27:30 UTC",
-    "local_time_pkt": "2025-11-25 01:27:30 PM PKT"
+    "last_updated_utc": "2025-11-25 09:23:02 UTC",
+    "local_time_pkt": "2025-11-25 02:23:02 PM PKT"
   },
   "BS": {
     "AI": {
@@ -9361,7 +9361,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "SMD (CS-A)",
+                    "Text": "SMD (CS-A) In Margallah-1 for Today onlyReserved",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "C-110",
                     "TimeIntervals": [
@@ -20791,7 +20791,7 @@
                     "Cancelled"
                   ],
                   "detailed": {
-                    "Text": "Sec S/w Design Lab (CY-B)Cancelled",
+                    "Text": "Sec S/w Design Lab (CY-B)Cancelled/Reserved",
                     "CourseBatch": "BS CY (2022)",
                     "RoomName": "C-Margala 1",
                     "TimeIntervals": [
@@ -46576,6 +46576,40 @@
               {
                 "time": {
                   "start": {
+                    "text": "05:20",
+                    "AM_PM": "PM",
+                    "value": 1040
+                  },
+                  "end": {
+                    "text": "06:40",
+                    "AM_PM": "PM",
+                    "value": 1120
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "D-311",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-311",
+                      "TimeIntervals": [
+                        {
+                          "text": "05:20-06:40",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
                     "text": "03:55",
                     "AM_PM": "PM",
                     "value": 955
@@ -46668,6 +46702,40 @@
                       "TimeIntervals": [
                         {
                           "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "03:55",
+                    "AM_PM": "PM",
+                    "value": 955
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "C-110",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "C-110",
+                      "TimeIntervals": [
+                        {
+                          "text": "03:55-05:15",
                           "AM_PM": "PM"
                         }
                       ]
@@ -52453,6 +52521,82 @@
                       "Text": "SES",
                       "CourseBatch": "",
                       "RoomName": "C-301",
+                      "TimeIntervals": [
+                        {
+                          "text": "03:55-05:15",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Sessional-II Retake Exam": {
+        "null": {
+          "null": {
+            "Tuesday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Sessional-II Retake Exam",
+                    "type": "Class",
+                    "location": "C-407",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Sessional-II Retake Exam",
+                      "CourseBatch": "",
+                      "RoomName": "C-407",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "03:55",
+                    "AM_PM": "PM",
+                    "value": 955
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Sessional-II Retake Exam",
+                    "type": "Class",
+                    "location": "C-407",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Sessional-II Retake Exam",
+                      "CourseBatch": "",
+                      "RoomName": "C-407",
                       "TimeIntervals": [
                         {
                           "text": "03:55-05:15",

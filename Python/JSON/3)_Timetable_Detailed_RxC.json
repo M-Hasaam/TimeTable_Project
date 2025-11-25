@@ -19710,7 +19710,7 @@
         },
         {
           "col": 34,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -19719,7 +19719,7 @@
             "bottom": 14,
             "right": 37
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 38,
@@ -21931,7 +21931,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Sessional-II Retake Exam",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -21940,7 +21940,7 @@
             "bottom": 24,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -21957,7 +21957,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Sessional-II Retake Exam",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -21966,7 +21966,7 @@
             "bottom": 24,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -30509,7 +30509,7 @@
         },
         {
           "col": 24,
-          "text": "SMD (CS-A)",
+          "text": "SMD (CS-A) In Margallah-1 for Today onlyReserved",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -30535,7 +30535,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -30544,7 +30544,7 @@
             "bottom": 60,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -31848,7 +31848,7 @@
         },
         {
           "col": 24,
-          "text": "Sec S/w Design Lab (CY-B)Cancelled",
+          "text": "Sec S/w Design Lab (CY-B)Cancelled/Reserved",
           "bgColor": "#abcceb",
           "fgColor": "#abcceb",
           "position": {

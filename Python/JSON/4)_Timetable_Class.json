@@ -8122,6 +8122,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 34,
+          "bottom": 14,
+          "right": 37
+        },
+        "row_idx": 13,
+        "col": 34,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "PF (AI-A)",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
@@ -9304,6 +9329,56 @@
           }
         ],
         "CourseBatch": "BS SE (2023)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Sessional-II Retake Exam",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 24,
+          "left": 24,
+          "bottom": 24,
+          "right": 27
+        },
+        "row_idx": 23,
+        "col": 24,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Sessional-II Retake Exam",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 24,
+          "left": 29,
+          "bottom": 24,
+          "right": 32
+        },
+        "row_idx": 23,
+        "col": 29,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -13966,7 +14041,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "SMD (CS-A)",
+        "text": "SMD (CS-A) In Margallah-1 for Today onlyReserved",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -13987,6 +14062,31 @@
           }
         ],
         "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 29,
+          "bottom": 60,
+          "right": 32
+        },
+        "row_idx": 59,
+        "col": 29,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -14366,7 +14466,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassLab",
-        "text": "Sec S/w Design Lab (CY-B)Cancelled",
+        "text": "Sec S/w Design Lab (CY-B)Cancelled/Reserved",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
         "position": {
