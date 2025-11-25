@@ -2485,6 +2485,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Islamic (SE-B) 03:00-04:45  ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 16,
+            "left": 24,
+            "bottom": 16,
+            "right": 29
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-313",
           "bgColor": "#a5a5a5",
@@ -13768,7 +13781,7 @@
         },
         {
           "col": 24,
-          "text": "Sec S/w Design Lab (CY-B)",
+          "text": "Sec S/w Design Lab (CY-B)Cancelled",
           "bgColor": "#abcceb",
           "fgColor": "#abcceb",
           "position": {
@@ -19719,6 +19732,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Info Sec (DS-D) ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
+          "position": {
+            "top": 52,
+            "left": 24,
+            "bottom": 52,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -21126,6 +21152,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 9,
+          "text": "COAL (CS-C) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 70,
+            "left": 9,
+            "bottom": 70,
+            "right": 12
+          },
+          "type": "ClassLab"
         },
         {
           "col": 14,
@@ -25856,6 +25895,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "IICT Lab (CY-A) ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
+          "position": {
+            "top": 40,
+            "left": 24,
+            "bottom": 40,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -26046,6 +26098,19 @@
             "left": 19,
             "bottom": 42,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Func Eng Lab (CS-A2)ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 42,
+            "left": 24,
+            "bottom": 42,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -27102,6 +27167,19 @@
             "left": 19,
             "bottom": 53,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Data St Lab (SE-A)ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 53,
+            "left": 24,
+            "bottom": 53,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -31060,6 +31138,32 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Calculus (AI-C)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 23,
+            "left": 4,
+            "bottom": 23,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Calculus (AI-C)ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 23,
+            "left": 9,
+            "bottom": 23,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "Ideology of Pak (CS-B) ReSch",
           "bgColor": "#ffb740",
@@ -31183,6 +31287,32 @@
             "left": 9,
             "bottom": 25,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Calculus (SE-D)ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 25,
+            "left": 14,
+            "bottom": 25,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Calculus (SE-D)ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 25,
+            "left": 22,
+            "bottom": 25,
+            "right": 25
           },
           "type": "ClassRoom"
         }
@@ -31343,6 +31473,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Func Eng Lab (CS-J2) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 28,
+            "left": 4,
+            "bottom": 28,
+            "right": 12
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,
@@ -34454,6 +34597,19 @@
             "right": 17
           },
           "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "OOP Lab (AI-A)ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
+          "position": {
+            "top": 70,
+            "left": 22,
+            "bottom": 70,
+            "right": 30
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -34636,6 +34792,19 @@
             "left": 4,
             "bottom": 73,
             "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Data St Lab (DS-B) ReSch",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
+          "position": {
+            "top": 73,
+            "left": 22,
+            "bottom": 73,
+            "right": 30
           },
           "type": "ClassLab"
         }

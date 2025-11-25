@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-25 04:25:42 UTC",
-    "local_time_pkt": "2025-11-25 09:25:42 AM PKT"
+    "last_updated_utc": "2025-11-25 05:20:13 UTC",
+    "local_time_pkt": "2025-11-25 10:20:13 AM PKT"
   },
   "BS": {
     "AI": {
@@ -5495,6 +5495,80 @@
                     "TimeIntervals": [
                       {
                         "text": "11:30-02:15",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "08:30",
+                  "AM_PM": "AM",
+                  "value": 510
+                },
+                "end": {
+                  "text": "09:50",
+                  "AM_PM": "AM",
+                  "value": 590
+                }
+              },
+              "classes": [
+                {
+                  "name": "Calculus",
+                  "type": "Class",
+                  "location": "C-406",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Calculus (AI-C)ReSch",
+                    "CourseBatch": "BS AI (2025)",
+                    "RoomName": "C-406",
+                    "TimeIntervals": [
+                      {
+                        "text": "08:30-09:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "10:00",
+                  "AM_PM": "AM",
+                  "value": 600
+                },
+                "end": {
+                  "text": "11:20",
+                  "AM_PM": "AM",
+                  "value": 680
+                }
+              },
+              "classes": [
+                {
+                  "name": "Calculus",
+                  "type": "Class",
+                  "location": "C-406",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Calculus (AI-C)ReSch",
+                    "CourseBatch": "BS AI (2025)",
+                    "RoomName": "C-406",
+                    "TimeIntervals": [
+                      {
+                        "text": "10:00-11:20",
                         "AM_PM": "AM"
                       }
                     ]
@@ -13045,6 +13119,42 @@
                   }
                 }
               ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "08:30",
+                  "AM_PM": "AM",
+                  "value": 510
+                },
+                "end": {
+                  "text": "11:15",
+                  "AM_PM": "AM",
+                  "value": 675
+                }
+              },
+              "classes": [
+                {
+                  "name": "COAL",
+                  "type": "Class",
+                  "location": "Rawal 3 (B-232)",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "COAL (CS-C) ReSch",
+                    "CourseBatch": "BS CS (2024)",
+                    "RoomName": "Rawal 3 (B-232)",
+                    "TimeIntervals": [
+                      {
+                        "text": "08:30-11:15",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ],
           "Thursday": [
@@ -15665,6 +15775,80 @@
                         "TimeIntervals": [
                           {
                             "text": "02:30-05:15",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ],
+              "Thursday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "02:30",
+                      "AM_PM": "PM",
+                      "value": 870
+                    },
+                    "end": {
+                      "text": "03:50",
+                      "AM_PM": "PM",
+                      "value": 950
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "D-403",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CS-A2)ReSch",
+                        "CourseBatch": "BS CS (2025)",
+                        "RoomName": "D-403",
+                        "TimeIntervals": [
+                          {
+                            "text": "02:30-03:50",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "time": {
+                    "start": {
+                      "text": "03:55",
+                      "AM_PM": "PM",
+                      "value": 955
+                    },
+                    "end": {
+                      "text": "05:15",
+                      "AM_PM": "PM",
+                      "value": 1035
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "D-403",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CS-A2)ReSch",
+                        "CourseBatch": "BS CS (2025)",
+                        "RoomName": "D-403",
+                        "TimeIntervals": [
+                          {
+                            "text": "03:55-05:15",
                             "AM_PM": "PM"
                           }
                         ]
@@ -19590,6 +19774,80 @@
                     }
                   ]
                 }
+              ],
+              "Friday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "08:30",
+                      "AM_PM": "AM",
+                      "value": 510
+                    },
+                    "end": {
+                      "text": "09:50",
+                      "AM_PM": "AM",
+                      "value": 590
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "D-301",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CS-J2) ReSch",
+                        "CourseBatch": "BS CS (2025)",
+                        "RoomName": "D-301",
+                        "TimeIntervals": [
+                          {
+                            "text": "08:30-09:50",
+                            "AM_PM": "AM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "time": {
+                    "start": {
+                      "text": "10:00",
+                      "AM_PM": "AM",
+                      "value": 600
+                    },
+                    "end": {
+                      "text": "11:20",
+                      "AM_PM": "AM",
+                      "value": 680
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "D-301",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CS-J2) ReSch",
+                        "CourseBatch": "BS CS (2025)",
+                        "RoomName": "D-301",
+                        "TimeIntervals": [
+                          {
+                            "text": "10:00-11:20",
+                            "AM_PM": "AM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
               ]
             }
           }
@@ -20457,9 +20715,11 @@
                   "type": "Lab",
                   "location": "C-Margala 1",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Sec S/w Design Lab (CY-B)",
+                    "Text": "Sec S/w Design Lab (CY-B)Cancelled",
                     "CourseBatch": "BS CY (2022)",
                     "RoomName": "C-Margala 1",
                     "TimeIntervals": [
@@ -23313,6 +23573,78 @@
                   }
                 }
               ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "IICT Lab",
+                  "type": "Lab",
+                  "location": "D-401",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "IICT Lab (CY-A) ReSch",
+                    "CourseBatch": "BS CY (2025)",
+                    "RoomName": "D-401",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "03:55",
+                  "AM_PM": "PM",
+                  "value": 955
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "IICT Lab",
+                  "type": "Lab",
+                  "location": "D-401",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "IICT Lab (CY-A) ReSch",
+                    "CourseBatch": "BS CY (2025)",
+                    "RoomName": "D-401",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:55-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ],
           "Friday": [
@@ -25727,6 +26059,42 @@
                     "TimeIntervals": [
                       {
                         "text": "01:00-02:20",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Info Sec",
+                  "type": "Class",
+                  "location": "D-501",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Info Sec (DS-D) ReSch",
+                    "CourseBatch": "BS DS (2022)",
+                    "RoomName": "D-501",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
                         "AM_PM": "PM"
                       }
                     ]
@@ -28276,6 +28644,44 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "Data St Lab",
+                  "type": "Lab",
+                  "location": "A-Karakoram 3",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Data St Lab (DS-B) ReSch",
+                    "CourseBatch": "BS DS (2024)",
+                    "RoomName": "A-Karakoram 3",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-05:15",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -32557,6 +32963,78 @@
                   }
                 }
               ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Data St Lab",
+                  "type": "Lab",
+                  "location": "D-502",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Data St Lab (SE-A)ReSch",
+                    "CourseBatch": "BS SE (2024)",
+                    "RoomName": "D-502",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "03:55",
+                  "AM_PM": "PM",
+                  "value": 955
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "Data St Lab",
+                  "type": "Lab",
+                  "location": "D-502",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Data St Lab (SE-A)ReSch",
+                    "CourseBatch": "BS SE (2024)",
+                    "RoomName": "D-502",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:55-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ]
         },
@@ -34111,6 +34589,44 @@
           }
         },
         "B": {
+          "Monday": [
+            {
+              "time": {
+                "start": {
+                  "text": "03:00",
+                  "AM_PM": "PM",
+                  "value": 900
+                },
+                "end": {
+                  "text": "04:45",
+                  "AM_PM": "PM",
+                  "value": 1005
+                }
+              },
+              "classes": [
+                {
+                  "name": "Islamic",
+                  "type": "Class",
+                  "location": "C-310",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Islamic (SE-B) 03:00-04:45  ReSch",
+                    "CourseBatch": "BS SE (2025)",
+                    "RoomName": "C-310",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:00-04:45",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
           "Tuesday": [
             {
               "time": {
@@ -35518,6 +36034,80 @@
                       {
                         "text": "11:30-02:15",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "Calculus",
+                  "type": "Class",
+                  "location": "C-408",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Calculus (SE-D)ReSch",
+                    "CourseBatch": "BS SE (2025)",
+                    "RoomName": "C-408",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Calculus",
+                  "type": "Class",
+                  "location": "C-408",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Calculus (SE-D)ReSch",
+                    "CourseBatch": "BS SE (2025)",
+                    "RoomName": "C-408",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -37568,6 +38158,44 @@
                       "TimeIntervals": [
                         {
                           "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ],
+            "Friday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "OOP Lab",
+                    "type": "Lab",
+                    "location": "Rawal 3 (B-232)",
+                    "sub_Section": null,
+                    "info": [
+                      "ReSchedule"
+                    ],
+                    "detailed": {
+                      "Text": "OOP Lab (AI-A)ReSch",
+                      "CourseBatch": "Repeat Courses",
+                      "RoomName": "Rawal 3 (B-232)",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-05:15",
                           "AM_PM": "PM"
                         }
                       ]
