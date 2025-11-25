@@ -283,8 +283,15 @@ const FASTTimetable = () => {
   const loadTimetableData = async () => {
     setIsLoading(true);
     try {
-      const response = await fetch("DB/TimeTable.json?v=" + Date.now());
-      const data = await response.json();
+
+      const response = await fetch(
+        `${import.meta.env.BASE_URL}DB/TimeTable.json?v=${Date.now()}`
+      )
+        .then((res) => res.json())
+        .then((data) => setTimetableData(data))
+        .catch((err) => console.error("Failed to load timetable:", err));
+
+        const data = await response.json();
       setTimetableData(data);
 
       const localTime = data?.Update?.local_time_pkt || "";
@@ -295,8 +302,18 @@ const FASTTimetable = () => {
         const ampm = parts[2] || "";
         const [year, month, day] = datePart.split("-").map(Number);
         const months = [
-          "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec",
         ];
         const formattedDate = `${day}-${months[month - 1]}-${year}`;
         let formattedTime = "";
@@ -455,7 +472,15 @@ const FASTTimetable = () => {
       });
 
       // Determine current day name (today)
-      const todayName = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][new Date().getDay()];
+      const todayName = [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ][new Date().getDay()];
 
       // Only show ON GOING / UP NEXT when viewing TODAY (not future days or whole week)
       const isToday = d === todayName && day !== "Whole Week";
@@ -606,7 +631,13 @@ const FASTTimetable = () => {
     };
 
     if (day === "Whole Week") {
-      const daysOrder = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+      const daysOrder = [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+      ];
       const weekBlocks = daysOrder
         .map((d) => renderDayBlock(d))
         .filter(Boolean);

@@ -19,12 +19,19 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
   const [day, setDay] = useState("Auto");
   const [autoMode, setAutoMode] = useState(true);
 
-  const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Whole Week"];
+  const days = [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Whole Week",
+  ];
 
   // Load timetable data if not provided
   useEffect(() => {
     if (!timetableData || Object.keys(timetableData).length === 0) {
-      fetch("/DB/TimeTable.json?v=" + Date.now())
+      fetch(`${import.meta.env.BASE_URL}DB/TimeTable.json?v=${Date.now()}`)
         .then((res) => res.json())
         .then((data) => setTimetableData(data))
         .catch((err) => console.error("Failed to load timetable:", err));
@@ -32,8 +39,10 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
   }, []);
 
   const getDayData = (program, department, batch, section, selectedDay) => {
-    const sectionData = timetableData?.[program]?.[department]?.[batch]?.[section] || {};
-    const nullSection = timetableData?.[program]?.[department]?.[batch]?.["null"] || {};
+    const sectionData =
+      timetableData?.[program]?.[department]?.[batch]?.[section] || {};
+    const nullSection =
+      timetableData?.[program]?.[department]?.[batch]?.["null"] || {};
 
     const dedupe = (slots = []) => {
       const seen = new Set();
@@ -48,7 +57,10 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
       return arr;
     };
 
-    const main = dedupe([...(sectionData[selectedDay] || []), ...(nullSection[selectedDay] || [])]);
+    const main = dedupe([
+      ...(sectionData[selectedDay] || []),
+      ...(nullSection[selectedDay] || []),
+    ]);
 
     const subsections = {};
     const subs = sectionData.Subsections || {};
@@ -61,7 +73,8 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
   };
 
   const autoDay = () => {
-    if (!timetableData || Object.keys(timetableData).length === 0) return "Monday";
+    if (!timetableData || Object.keys(timetableData).length === 0)
+      return "Monday";
 
     const order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
     const now = new Date();
@@ -81,7 +94,11 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
             Object.keys(secs).forEach((sec) => {
               if (sec === "Subsections") return;
               const { main } = getDayData(prog, dep, yr, sec, d);
-              if (main.some((cls) => cls.name?.toLowerCase().includes(query.toLowerCase()))) {
+              if (
+                main.some((cls) =>
+                  cls.name?.toLowerCase().includes(query.toLowerCase())
+                )
+              ) {
                 found = true;
               }
             });
@@ -144,7 +161,9 @@ export default function MoreSearchCourse({ timetableData: initialData = {} }) {
     };
 
     if (day === "Whole Week") {
-      ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"].forEach(processDay);
+      ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"].forEach(
+        processDay
+      );
     } else {
       processDay(day);
     }
