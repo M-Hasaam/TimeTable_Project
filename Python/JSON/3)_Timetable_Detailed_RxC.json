@@ -14076,7 +14076,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14085,7 +14085,7 @@
             "bottom": 58,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -14102,7 +14102,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "FSA",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14111,7 +14111,7 @@
             "bottom": 58,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -19206,7 +19206,7 @@
         },
         {
           "col": 19,
-          "text": "DB (CY, 22)",
+          "text": "DB (CY, 22)D-311",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -24269,7 +24269,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24278,7 +24278,7 @@
             "bottom": 34,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -37203,7 +37203,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37212,7 +37212,7 @@
             "bottom": 17,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,

@@ -5654,6 +5654,56 @@
       },
       {
         "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "FSA",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 58,
+          "left": 14,
+          "bottom": 58,
+          "right": 17
+        },
+        "row_idx": 57,
+        "col": 14,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "FSA",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 58,
+          "left": 19,
+          "bottom": 58,
+          "right": 22
+        },
+        "row_idx": 57,
+        "col": 19,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
         "type": "ClassLab",
         "text": "IICT Lab (CS-E)",
         "bgColor": "#ffb740",
@@ -7727,7 +7777,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "DB (CY, 22)",
+        "text": "DB (CY, 22)D-311",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -10562,6 +10612,31 @@
           }
         ],
         "CourseBatch": "BS CS (2022)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 34,
+          "left": 19,
+          "bottom": 34,
+          "right": 22
+        },
+        "row_idx": 33,
+        "col": 19,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -16741,6 +16816,31 @@
           }
         ],
         "CourseBatch": "BS SE (2024)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "FCS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 24,
+          "bottom": 17,
+          "right": 27
+        },
+        "row_idx": 16,
+        "col": 24,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
