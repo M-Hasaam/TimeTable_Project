@@ -13216,6 +13216,56 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 24,
+          "bottom": 55,
+          "right": 27
+        },
+        "row_idx": 54,
+        "col": 24,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 29,
+          "bottom": 55,
+          "right": 32
+        },
+        "row_idx": 54,
+        "col": 29,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Sec S/w Design (CY-C)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
@@ -13287,6 +13337,31 @@
           }
         ],
         "CourseBatch": "BS CY (2022)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 56,
+          "left": 19,
+          "bottom": 56,
+          "right": 22
+        },
+        "row_idx": 55,
+        "col": 19,
+        "RoomName": "D-505",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -21856,6 +21931,31 @@
           }
         ],
         "CourseBatch": "BS AI (2024)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Reserved for NASCON",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 60,
+          "left": 29,
+          "bottom": 60,
+          "right": 32
+        },
+        "row_idx": 59,
+        "col": 29,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",

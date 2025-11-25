@@ -12843,6 +12843,32 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 55,
+            "left": 24,
+            "bottom": 55,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 55,
+            "left": 29,
+            "bottom": 55,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -12911,6 +12937,19 @@
             "left": 14,
             "bottom": 56,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 56,
+            "left": 19,
+            "bottom": 56,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -20446,6 +20485,19 @@
             "left": 19,
             "bottom": 60,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for NASCON",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 60,
+            "left": 29,
+            "bottom": 60,
+            "right": 32
           },
           "type": "ClassRoom"
         }
