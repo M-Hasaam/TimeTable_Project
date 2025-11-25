@@ -48891,7 +48891,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Retakes",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -48900,7 +48900,7 @@
             "bottom": 71,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 23,

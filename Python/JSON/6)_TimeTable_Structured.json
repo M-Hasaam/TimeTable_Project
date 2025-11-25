@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-25 13:33:28 UTC",
-    "local_time_pkt": "2025-11-25 06:33:28 PM PKT"
+    "last_updated_utc": "2025-11-25 14:20:08 UTC",
+    "local_time_pkt": "2025-11-25 07:20:08 PM PKT"
   },
   "BS": {
     "AI": {
@@ -47543,6 +47543,48 @@
                         {
                           "text": "02:30-05:15",
                           "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserved for Retakes": {
+        "null": {
+          "null": {
+            "Wednesday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "11:30",
+                    "AM_PM": "AM",
+                    "value": 690
+                  },
+                  "end": {
+                    "text": "02:15",
+                    "AM_PM": "PM",
+                    "value": 855
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Retakes",
+                    "type": "Class",
+                    "location": "C-Rawal 4",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Retakes",
+                      "CourseBatch": "",
+                      "RoomName": "C-Rawal 4",
+                      "TimeIntervals": [
+                        {
+                          "text": "11:30-02:15",
+                          "AM_PM": "AM"
                         }
                       ]
                     }

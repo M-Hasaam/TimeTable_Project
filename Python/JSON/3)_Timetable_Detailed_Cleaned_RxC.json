@@ -21237,6 +21237,19 @@
           "type": "ClassLab"
         },
         {
+          "col": 14,
+          "text": "Reserved for Retakes",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 71,
+            "left": 14,
+            "bottom": 71,
+            "right": 22
+          },
+          "type": "ClassLab"
+        },
+        {
           "col": 24,
           "text": "Sec S/w Design Lab (CY-C)",
           "bgColor": "#abcceb",

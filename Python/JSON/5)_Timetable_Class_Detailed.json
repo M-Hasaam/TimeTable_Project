@@ -45940,6 +45940,54 @@
       {
         "sheet": "Wednesday",
         "type": "ClassLab",
+        "text": "Reserved for Retakes",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 71,
+          "left": 14,
+          "bottom": 71,
+          "right": 22
+        },
+        "row_idx": 70,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Rawal 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Retakes",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassLab",
         "text": "Sec S/w Design Lab (CY-C)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",

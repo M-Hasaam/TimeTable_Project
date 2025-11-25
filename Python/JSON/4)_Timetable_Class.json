@@ -22602,6 +22602,31 @@
       {
         "sheet": "Wednesday",
         "type": "ClassLab",
+        "text": "Reserved for Retakes",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 71,
+          "left": 14,
+          "bottom": 71,
+          "right": 22
+        },
+        "row_idx": 70,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Rawal 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassLab",
         "text": "Sec S/w Design Lab (CY-C)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
