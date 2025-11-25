@@ -8505,7 +8505,7 @@
         },
         {
           "col": 26,
-          "text": "Ideology of Pak (SE-C) 03:00-04:45",
+          "text": "Ideology of Pak (SE-C) 03:00-04:45Cancelled",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -15147,7 +15147,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Func Eng (CS-G) 11:30-01:15Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -16652,6 +16652,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "OS (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 21,
+            "left": 24,
+            "bottom": 21,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -16912,6 +16925,19 @@
             "left": 19,
             "bottom": 24,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Func Eng Lab (DS-A2)ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 24,
+            "left": 24,
+            "bottom": 24,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -19517,6 +19543,19 @@
             "left": 19,
             "bottom": 51,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "DW&BI Lab (DS-C)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
+          "position": {
+            "top": 51,
+            "left": 24,
+            "bottom": 51,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -25734,6 +25773,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "OS (CY-B) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 39,
+            "left": 4,
+            "bottom": 39,
+            "right": 7
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 9,

@@ -17567,7 +17567,7 @@
         },
         {
           "col": 26,
-          "text": "Ideology of Pak (SE-C) 03:00-04:45",
+          "text": "Ideology of Pak (SE-C) 03:00-04:45Cancelled",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -17777,11 +17777,47 @@
         {
           "col": 24,
           "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 12,
             "left": 24,
+            "bottom": 12,
+            "right": 24
+          }
+        },
+        {
+          "col": 25,
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 25,
+            "bottom": 12,
+            "right": 25
+          }
+        },
+        {
+          "col": 26,
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 26,
+            "bottom": 12,
+            "right": 26
+          }
+        },
+        {
+          "col": 27,
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 27,
             "bottom": 12,
             "right": 27
           }
@@ -17801,11 +17837,47 @@
         {
           "col": 29,
           "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 12,
             "left": 29,
+            "bottom": 12,
+            "right": 29
+          }
+        },
+        {
+          "col": 30,
+          "text": "",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 12,
+            "left": 30,
+            "bottom": 12,
+            "right": 30
+          }
+        },
+        {
+          "col": 31,
+          "text": "",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 12,
+            "left": 31,
+            "bottom": 12,
+            "right": 31
+          }
+        },
+        {
+          "col": 32,
+          "text": "",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 12,
+            "left": 32,
             "bottom": 12,
             "right": 32
           }
@@ -32517,7 +32589,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Func Eng (CS-G) 11:30-01:15Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -35210,9 +35282,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
           "position": {
             "top": 21,
             "left": 24,
@@ -35873,36 +35945,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng Lab (DS-A2)ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 24,
             "left": 24,
-            "bottom": 24,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 24,
-            "left": 28,
-            "bottom": 24,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 24,
-            "left": 29,
             "bottom": 24,
             "right": 32
           }
@@ -41780,36 +41828,12 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DW&BI Lab (DS-C)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 51,
             "left": 24,
-            "bottom": 51,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 51,
-            "left": 28,
-            "bottom": 51,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 51,
-            "left": 29,
             "bottom": 51,
             "right": 32
           }
@@ -54184,9 +54208,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (CY-B) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
           "position": {
             "top": 39,
             "left": 4,
