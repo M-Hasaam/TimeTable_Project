@@ -14141,7 +14141,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14150,7 +14150,7 @@
             "bottom": 58,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -14167,7 +14167,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14176,7 +14176,7 @@
             "bottom": 58,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -42661,7 +42661,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -42670,7 +42670,7 @@
             "bottom": 40,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -42687,7 +42687,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -42696,7 +42696,7 @@
             "bottom": 40,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -62000,45 +62000,6 @@
             "top": 53,
             "left": 9,
             "bottom": 53,
-            "right": 9
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 10,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 53,
-            "left": 10,
-            "bottom": 53,
-            "right": 10
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 11,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 53,
-            "left": 11,
-            "bottom": 53,
-            "right": 11
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 12,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 53,
-            "left": 12,
-            "bottom": 53,
             "right": 12
           },
           "type": "Empty"
@@ -71201,16 +71162,16 @@
         },
         {
           "col": 4,
-          "text": "Data St (CY-B) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 4,
             "bottom": 25,
             "right": 7
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 8,
@@ -71227,16 +71188,16 @@
         },
         {
           "col": 9,
-          "text": "Data St (CY-A) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 9,
             "bottom": 25,
             "right": 12
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 13,
@@ -72505,16 +72466,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Prob & Stats (SE-A) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 31,
             "left": 14,
             "bottom": 31,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,

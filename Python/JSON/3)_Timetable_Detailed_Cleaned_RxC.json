@@ -6151,6 +6151,32 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 58,
+            "left": 24,
+            "bottom": 58,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 58,
+            "left": 29,
+            "bottom": 58,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -18370,6 +18396,32 @@
             "left": 19,
             "bottom": 40,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 40,
+            "left": 24,
+            "bottom": 40,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 40,
+            "left": 29,
+            "bottom": 40,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -31330,32 +31382,6 @@
           "type": "RoomName"
         },
         {
-          "col": 4,
-          "text": "Data St (CY-B) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
-          "position": {
-            "top": 25,
-            "left": 4,
-            "bottom": 25,
-            "right": 7
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 9,
-          "text": "Data St (CY-A) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
-          "position": {
-            "top": 25,
-            "left": 9,
-            "bottom": 25,
-            "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 14,
           "text": "Calculus (SE-D)ReSch",
           "bgColor": "#e62c06",
@@ -31774,6 +31800,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 14,
+          "text": "Prob & Stats (SE-A) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
+          "position": {
+            "top": 31,
+            "left": 14,
+            "bottom": 31,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },

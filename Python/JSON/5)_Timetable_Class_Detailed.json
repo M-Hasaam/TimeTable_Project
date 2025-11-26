@@ -11669,6 +11669,102 @@
       },
       {
         "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 58,
+          "left": 24,
+          "bottom": 58,
+          "right": 27
+        },
+        "row_idx": 57,
+        "col": 24,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 58,
+          "left": 29,
+          "bottom": 58,
+          "right": 32
+        },
+        "row_idx": 57,
+        "col": 29,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
         "type": "ClassLab",
         "text": "IICT Lab (CS-E)",
         "bgColor": "#ffb740",
@@ -38643,6 +38739,102 @@
           "degree": "BS",
           "course": "CS",
           "batch": "2023",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 40,
+          "left": 24,
+          "bottom": 40,
+          "right": 27
+        },
+        "row_idx": 39,
+        "col": 24,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 40,
+          "left": 29,
+          "bottom": 40,
+          "right": 32
+        },
+        "row_idx": 39,
+        "col": 29,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -67767,110 +67959,6 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Data St (CY-B) ReSch",
-        "bgColor": "#073763",
-        "fgColor": "#073763",
-        "position": {
-          "top": 25,
-          "left": 4,
-          "bottom": 25,
-          "right": 7
-        },
-        "row_idx": 24,
-        "col": 4,
-        "RoomName": "C-408",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CY (2024)",
-        "ParsedSubject": {
-          "subject": "Data St",
-          "course": [
-            "CY"
-          ],
-          "section": [
-            "B"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CY",
-          "batch": "2024",
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Data St (CY-A) ReSch",
-        "bgColor": "#073763",
-        "fgColor": "#073763",
-        "position": {
-          "top": 25,
-          "left": 9,
-          "bottom": 25,
-          "right": 12
-        },
-        "row_idx": 24,
-        "col": 9,
-        "RoomName": "C-408",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CY (2024)",
-        "ParsedSubject": {
-          "subject": "Data St",
-          "course": [
-            "CY"
-          ],
-          "section": [
-            "A"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CY",
-          "batch": "2024",
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
         "text": "Calculus (SE-D)ReSch",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
@@ -68784,6 +68872,58 @@
           "batch": null,
           "is_elective": false,
           "is_repeat": true
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Prob & Stats (SE-A) ReSch",
+        "bgColor": "#85200c",
+        "fgColor": "#85200c",
+        "position": {
+          "top": 31,
+          "left": 14,
+          "bottom": 31,
+          "right": 17
+        },
+        "row_idx": 30,
+        "col": 14,
+        "RoomName": "D-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS SE (2024)",
+        "ParsedSubject": {
+          "subject": "Prob & Stats",
+          "course": [
+            "SE"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "SE",
+          "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
         }
       },
       {
