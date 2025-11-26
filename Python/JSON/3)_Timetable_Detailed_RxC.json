@@ -4194,25 +4194,38 @@
         },
         {
           "col": 24,
-          "text": "Islamic (SE-B) 03:00-04:45  ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
-          "position": {
-            "top": 16,
-            "left": 24,
-            "bottom": 16,
-            "right": 29
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 30,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 16,
-            "left": 30,
+            "left": 24,
+            "bottom": 16,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 16,
+            "left": 28,
+            "bottom": 16,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 16,
+            "left": 29,
             "bottom": 16,
             "right": 32
           },
@@ -18341,7 +18354,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng (CS-E) 02:30-04:15Extended till 05:15",
+          "text": "Func Eng (CS-E) 02:30-04:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -18515,7 +18528,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-A) 11:30-01:15Extended till 02:20",
+          "text": "Func Eng (CS-A) 11:30-01:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -19206,7 +19219,7 @@
         },
         {
           "col": 19,
-          "text": "DB (CY, 22)D-311",
+          "text": "DB (CY, 22)",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -19233,50 +19246,11 @@
         {
           "col": 24,
           "text": "",
-          "bgColor": "#f1c232",
-          "fgColor": "#f1c232",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 12,
             "left": 24,
-            "bottom": 12,
-            "right": 24
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 25,
-          "text": "",
-          "bgColor": "#f1c232",
-          "fgColor": "#f1c232",
-          "position": {
-            "top": 12,
-            "left": 25,
-            "bottom": 12,
-            "right": 25
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 26,
-          "text": "",
-          "bgColor": "#f1c232",
-          "fgColor": "#f1c232",
-          "position": {
-            "top": 12,
-            "left": 26,
-            "bottom": 12,
-            "right": 26
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 27,
-          "text": "",
-          "bgColor": "#f1c232",
-          "fgColor": "#f1c232",
-          "position": {
-            "top": 12,
-            "left": 27,
             "bottom": 12,
             "right": 27
           },
@@ -19298,50 +19272,11 @@
         {
           "col": 29,
           "text": "",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 12,
             "left": 29,
-            "bottom": 12,
-            "right": 29
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 30,
-          "text": "",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
-          "position": {
-            "top": 12,
-            "left": 30,
-            "bottom": 12,
-            "right": 30
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 31,
-          "text": "",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
-          "position": {
-            "top": 12,
-            "left": 31,
-            "bottom": 12,
-            "right": 31
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 32,
-          "text": "",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
-          "position": {
-            "top": 12,
-            "left": 32,
             "bottom": 12,
             "right": 32
           },
@@ -19768,6 +19703,32 @@
           "position": {
             "top": 14,
             "left": 24,
+            "bottom": 14,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 28,
+            "bottom": 14,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 29,
             "bottom": 14,
             "right": 32
           },
@@ -20221,6 +20182,32 @@
             "top": 16,
             "left": 24,
             "bottom": 16,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 16,
+            "left": 28,
+            "bottom": 16,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 16,
+            "left": 29,
+            "bottom": 16,
             "right": 32
           },
           "type": "Empty"
@@ -20672,6 +20659,32 @@
           "position": {
             "top": 18,
             "left": 24,
+            "bottom": 18,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 28,
+            "bottom": 18,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 29,
             "bottom": 18,
             "right": 32
           },
@@ -21790,18 +21803,31 @@
             "top": 23,
             "left": 24,
             "bottom": 23,
-            "right": 29
+            "right": 27
           },
           "type": "Empty"
         },
         {
-          "col": 30,
+          "col": 28,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 23,
-            "left": 30,
+            "left": 28,
+            "bottom": 23,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 29,
             "bottom": 23,
             "right": 32
           },
@@ -22035,7 +22061,7 @@
         },
         {
           "col": 29,
-          "text": "Sessional-II Retake Exam",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -22044,7 +22070,7 @@
             "bottom": 24,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -22513,16 +22539,16 @@
         },
         {
           "col": 29,
-          "text": "LA (CS-G)ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 26,
             "left": 29,
             "bottom": 26,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -23217,7 +23243,7 @@
         },
         {
           "col": 29,
-          "text": "LA (CS-A) ReSch",
+          "text": "LA (CS-G)ReSch",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -23430,7 +23456,7 @@
         },
         {
           "col": 24,
-          "text": "Civics (CS-F) 02:30-04:15Extended till 05:15",
+          "text": "Civics (CS-F) 02:30-04:15",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -23443,7 +23469,7 @@
         },
         {
           "col": 30,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -23452,7 +23478,7 @@
             "bottom": 30,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -23682,16 +23708,16 @@
         },
         {
           "col": 29,
-          "text": "LA (CS-D)ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 31,
             "left": 29,
             "bottom": 31,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -24160,16 +24186,16 @@
         },
         {
           "col": 29,
-          "text": "Algo (CS-D) ReSch",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 33,
             "left": 29,
             "bottom": 33,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -24347,7 +24373,7 @@
         },
         {
           "col": 19,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24356,7 +24382,7 @@
             "bottom": 34,
             "right": 22
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 23,
@@ -25464,16 +25490,16 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CS-D) ReSch",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 39,
             "left": 4,
             "bottom": 39,
             "right": 7
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 8,
@@ -29418,7 +29444,7 @@
         },
         {
           "col": 29,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -29427,7 +29453,7 @@
             "bottom": 55,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -29605,7 +29631,7 @@
         },
         {
           "col": 19,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -29614,7 +29640,7 @@
             "bottom": 56,
             "right": 22
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 23,
@@ -29657,7 +29683,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved by FSM",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -29666,7 +29692,7 @@
             "bottom": 56,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -29896,7 +29922,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved by FSM",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -29905,7 +29931,7 @@
             "bottom": 57,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -30613,7 +30639,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -30622,7 +30648,7 @@
             "bottom": 60,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -32446,32 +32472,6 @@
           "position": {
             "top": 71,
             "left": 4,
-            "bottom": 71,
-            "right": 7
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 8,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 71,
-            "left": 8,
-            "bottom": 71,
-            "right": 8
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 71,
-            "left": 9,
             "bottom": 71,
             "right": 12
           },
@@ -36525,7 +36525,7 @@
         },
         {
           "col": 12,
-          "text": "Islamic (CY-C) 11:00-12:45",
+          "text": "Islamic (CY-C) 11:00-12:45Cancelled",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
@@ -36577,7 +36577,7 @@
         },
         {
           "col": 24,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36586,11 +36586,11 @@
             "bottom": 14,
             "right": 25
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 26,
-          "text": "Islamic (CY-A) 03:00-04:45",
+          "text": "Islamic (CY-A) 03:00-04:45Cancelled",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
@@ -36603,7 +36603,7 @@
         },
         {
           "col": 32,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36612,7 +36612,7 @@
             "bottom": 14,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -45703,7 +45703,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -45712,7 +45712,7 @@
             "bottom": 53,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -45729,7 +45729,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -45738,7 +45738,7 @@
             "bottom": 53,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
