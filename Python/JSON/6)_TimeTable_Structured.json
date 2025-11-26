@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-26 08:27:04 UTC",
-    "local_time_pkt": "2025-11-26 01:27:04 PM PKT"
+    "last_updated_utc": "2025-11-26 09:22:13 UTC",
+    "local_time_pkt": "2025-11-26 02:22:13 PM PKT"
   },
   "BS": {
     "AI": {
@@ -5307,13 +5307,13 @@
               },
               "classes": [
                 {
-                  "name": "Islamic",
+                  "name": "Start from 08:30 Islamic",
                   "type": "Class",
                   "location": "C-308",
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Islamic (AI-C) 09:00-10:45",
+                    "Text": "Start from 08:30 Islamic (AI-C) 09:00-10:45 extended til l 11:20",
                     "CourseBatch": "BS AI (2025)",
                     "RoomName": "C-308",
                     "TimeIntervals": [
@@ -22049,7 +22049,7 @@
                 {
                   "name": "OS",
                   "type": "Class",
-                  "location": "D-316",
+                  "location": "D-502",
                   "sub_Section": null,
                   "info": [
                     "ReSchedule"
@@ -22057,7 +22057,7 @@
                   "detailed": {
                     "Text": "OS (CY-B) ReSch",
                     "CourseBatch": "BS CY (2023)",
-                    "RoomName": "D-316",
+                    "RoomName": "D-502",
                     "TimeIntervals": [
                       {
                         "text": "08:30-09:50",
@@ -39745,6 +39745,42 @@
                         {
                           "text": "02:30-03:50",
                           "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Comp Net",
+                    "type": "Class",
+                    "location": "D-316",
+                    "sub_Section": null,
+                    "info": [
+                      "ReSchedule"
+                    ],
+                    "detailed": {
+                      "Text": "Comp Net (CY, 23)ReSch",
+                      "CourseBatch": "Repeat Courses",
+                      "RoomName": "D-316",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
                         }
                       ]
                     }

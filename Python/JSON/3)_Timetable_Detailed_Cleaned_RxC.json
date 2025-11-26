@@ -23076,15 +23076,15 @@
           "type": "RoomName"
         },
         {
-          "col": 6,
-          "text": "Islamic (AI-C) 09:00-10:45",
+          "col": 4,
+          "text": "Start from 08:30 Islamic (AI-C) 09:00-10:45 extended til l 11:20",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
             "top": 14,
-            "left": 6,
+            "left": 4,
             "bottom": 14,
-            "right": 11
+            "right": 12
           },
           "type": "ClassRoom"
         },
@@ -25685,9 +25685,9 @@
         },
         {
           "col": 4,
-          "text": "OS (CY-B) ReSch",
-          "bgColor": "#599dda",
-          "fgColor": "#599dda",
+          "text": "Comp Net (CY, 23)ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 39,
             "left": 4,
@@ -27104,6 +27104,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "OS (CY-B) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 53,
+            "left": 4,
+            "bottom": 53,
+            "right": 7
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,
@@ -35161,6 +35174,19 @@
             "left": 4,
             "bottom": 74,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 14,
+          "text": "PF Lab (CS-F) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 74,
+            "left": 14,
+            "bottom": 74,
+            "right": 17
           },
           "type": "ClassLab"
         },

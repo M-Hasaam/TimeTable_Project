@@ -48774,17 +48774,17 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Islamic (AI-C) 09:00-10:45",
+        "text": "Start from 08:30 Islamic (AI-C) 09:00-10:45 extended til l 11:20",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
         "position": {
           "top": 14,
-          "left": 6,
+          "left": 4,
           "bottom": 14,
-          "right": 11
+          "right": 12
         },
         "row_idx": 13,
-        "col": 6,
+        "col": 4,
         "RoomName": "C-308",
         "LabName": null,
         "SectionHeader": "Room",
@@ -48800,7 +48800,7 @@
         ],
         "CourseBatch": "BS AI (2025)",
         "ParsedSubject": {
-          "subject": "Islamic",
+          "subject": "Start from 08:30 Islamic",
           "course": [
             "AI"
           ],
@@ -55752,9 +55752,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "OS (CY-B) ReSch",
-        "bgColor": "#599dda",
-        "fgColor": "#599dda",
+        "text": "Comp Net (CY, 23)ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
         "position": {
           "top": 39,
           "left": 4,
@@ -55772,15 +55772,13 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2023)",
+        "CourseBatch": "Repeat Courses",
         "ParsedSubject": {
-          "subject": "OS",
+          "subject": "Comp Net",
           "course": [
-            "CY"
+            "CY, 23"
           ],
-          "section": [
-            "B"
-          ],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
@@ -55794,11 +55792,11 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CY",
-          "batch": "2023",
+          "degree": "Repeat Courses",
+          "course": null,
+          "batch": null,
           "is_elective": false,
-          "is_repeat": false
+          "is_repeat": true
         }
       },
       {
@@ -59697,6 +59695,58 @@
           "degree": null,
           "course": null,
           "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "OS (CY-B) ReSch",
+        "bgColor": "#599dda",
+        "fgColor": "#599dda",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CY (2023)",
+        "ParsedSubject": {
+          "subject": "OS",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2023",
           "is_elective": false,
           "is_repeat": false
         }
@@ -76285,6 +76335,53 @@
           ],
           "section": [
             "G"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "PF Lab (CS-F) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 74,
+          "left": 14,
+          "bottom": 74,
+          "right": 17
+        },
+        "row_idx": 73,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "PF Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "F"
           ],
           "batch": null,
           "subsection": null,
