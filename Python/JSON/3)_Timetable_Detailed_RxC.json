@@ -22513,38 +22513,25 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Civics (CS-C) 02:30-04:15 ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 26,
             "left": 24,
             "bottom": 26,
-            "right": 27
+            "right": 29
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
-          "col": 28,
+          "col": 30,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 26,
-            "left": 28,
-            "bottom": 26,
-            "right": 28
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 26,
-            "left": 29,
+            "left": 30,
             "bottom": 26,
             "right": 32
           },
@@ -52919,16 +52906,16 @@
         },
         {
           "col": 34,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Cy Sec (Def) ReSch",
+          "bgColor": "#c5e0b3",
+          "fgColor": "#c5e0b3",
           "position": {
             "top": 14,
             "left": 34,
             "bottom": 14,
             "right": 37
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 38,
@@ -52945,16 +52932,16 @@
         },
         {
           "col": 39,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Cy Sec (Def) ReSch",
+          "bgColor": "#c5e0b3",
+          "fgColor": "#c5e0b3",
           "position": {
             "top": 14,
             "left": 39,
             "bottom": 14,
             "right": 42
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         }
       ]
     },
@@ -57013,7 +57000,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "FAIS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57022,7 +57009,7 @@
             "bottom": 32,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -57065,16 +57052,16 @@
         },
         {
           "col": 29,
-          "text": "Numerical (CS, 22)ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 32,
             "left": 29,
             "bottom": 32,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -61902,16 +61889,16 @@
         },
         {
           "col": 4,
-          "text": "OS (CY-B) ReSch",
-          "bgColor": "#599dda",
-          "fgColor": "#599dda",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 53,
             "left": 4,
             "bottom": 53,
             "right": 7
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 8,
@@ -62328,16 +62315,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CY, 23) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 55,
             "left": 4,
             "bottom": 55,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -62432,7 +62419,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62441,7 +62428,7 @@
             "bottom": 55,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -62458,7 +62445,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62467,7 +62454,7 @@
             "bottom": 55,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -62858,9 +62845,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Hackathone",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 57,
             "left": 14,
@@ -62884,7 +62871,7 @@
         },
         {
           "col": 19,
-          "text": "FAIS",
+          "text": "Hackathone",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62910,7 +62897,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Hackathone",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62919,7 +62906,7 @@
             "bottom": 57,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -63549,16 +63536,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Ideology of Pak (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
           "position": {
             "top": 60,
             "left": 14,
             "bottom": 60,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,

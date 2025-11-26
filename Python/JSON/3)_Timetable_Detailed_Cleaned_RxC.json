@@ -9929,6 +9929,19 @@
             "right": 17
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Civics (CS-C) 02:30-04:15 ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 26,
+            "left": 24,
+            "bottom": 26,
+            "right": 29
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -22749,6 +22762,32 @@
             "right": 33
           },
           "type": "RoomName"
+        },
+        {
+          "col": 34,
+          "text": "Cy Sec (Def) ReSch",
+          "bgColor": "#c5e0b3",
+          "fgColor": "#c5e0b3",
+          "position": {
+            "top": 14,
+            "left": 34,
+            "bottom": 14,
+            "right": 37
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 39,
+          "text": "Cy Sec (Def) ReSch",
+          "bgColor": "#c5e0b3",
+          "fgColor": "#c5e0b3",
+          "position": {
+            "top": 14,
+            "left": 39,
+            "bottom": 14,
+            "right": 42
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -24596,6 +24635,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "FAIS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 19,
+            "bottom": 32,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
           "text": "HPC (CS-B)",
           "bgColor": "#c39401",
@@ -24605,19 +24657,6 @@
             "left": 24,
             "bottom": 32,
             "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Numerical (CS, 22)ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
-          "position": {
-            "top": 32,
-            "left": 29,
-            "bottom": 32,
-            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -26729,19 +26768,6 @@
           "type": "RoomName"
         },
         {
-          "col": 4,
-          "text": "OS (CY-B) ReSch",
-          "bgColor": "#599dda",
-          "fgColor": "#599dda",
-          "position": {
-            "top": 53,
-            "left": 4,
-            "bottom": 53,
-            "right": 7
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 14,
           "text": "PDC (CY-A/D)",
           "bgColor": "#abcceb",
@@ -26908,6 +26934,19 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Comp Net (CY, 23) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
+          "position": {
+            "top": 55,
+            "left": 4,
+            "bottom": 55,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 9,
           "text": "Algo (CY-A)",
           "bgColor": "#599dda",
@@ -26943,6 +26982,32 @@
             "left": 19,
             "bottom": 55,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 55,
+            "left": 24,
+            "bottom": 55,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 55,
+            "left": 29,
+            "bottom": 55,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -27062,9 +27127,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Hackathone",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 57,
             "left": 14,
@@ -27075,7 +27140,7 @@
         },
         {
           "col": 19,
-          "text": "FAIS",
+          "text": "Hackathone",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -27083,6 +27148,19 @@
             "left": 19,
             "bottom": 57,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Hackathone",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 57,
+            "left": 24,
+            "bottom": 57,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -27332,6 +27410,19 @@
             "left": 4,
             "bottom": 60,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Ideology of Pak (SE-B) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 60,
+            "left": 14,
+            "bottom": 60,
+            "right": 17
           },
           "type": "ClassRoom"
         },

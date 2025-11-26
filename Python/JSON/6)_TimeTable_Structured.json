@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-26 11:17:52 UTC",
-    "local_time_pkt": "2025-11-26 04:17:52 PM PKT"
+    "last_updated_utc": "2025-11-26 12:41:57 UTC",
+    "local_time_pkt": "2025-11-26 05:41:57 PM PKT"
   },
   "BS": {
     "AI": {
@@ -12559,6 +12559,42 @@
             {
               "time": {
                 "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "04:15",
+                  "AM_PM": "PM",
+                  "value": 975
+                }
+              },
+              "classes": [
+                {
+                  "name": "Civics",
+                  "type": "Class",
+                  "location": "C-409",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Civics (CS-C) 02:30-04:15 ReSch",
+                    "CourseBatch": "BS CS (2024)",
+                    "RoomName": "C-409",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-04:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
                   "text": "08:30",
                   "AM_PM": "AM",
                   "value": 510
@@ -21703,42 +21739,6 @@
                     "TimeIntervals": [
                       {
                         "text": "11:30-12:50",
-                        "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "08:30",
-                  "AM_PM": "AM",
-                  "value": 510
-                },
-                "end": {
-                  "text": "09:50",
-                  "AM_PM": "AM",
-                  "value": 590
-                }
-              },
-              "classes": [
-                {
-                  "name": "OS",
-                  "type": "Class",
-                  "location": "D-502",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "OS (CY-B) ReSch",
-                    "CourseBatch": "BS CY (2023)",
-                    "RoomName": "D-502",
-                    "TimeIntervals": [
-                      {
-                        "text": "08:30-09:50",
                         "AM_PM": "AM"
                       }
                     ]
@@ -34093,7 +34093,7 @@
                 {
                   "name": "Ideology of Pak",
                   "type": "Class",
-                  "location": "D-506",
+                  "location": "C-110",
                   "sub_Section": null,
                   "info": [
                     "ReSchedule"
@@ -34101,7 +34101,7 @@
                   "detailed": {
                     "Text": "Ideology of Pak (SE-B) ReSch",
                     "CourseBatch": "BS SE (2025)",
-                    "RoomName": "D-506",
+                    "RoomName": "C-110",
                     "TimeIntervals": [
                       {
                         "text": "11:30-12:50",
@@ -36606,6 +36606,80 @@
                 }
               ]
             }
+          ],
+          "Thursday": [
+            {
+              "time": {
+                "start": {
+                  "text": "05:20",
+                  "AM_PM": "PM",
+                  "value": 1040
+                },
+                "end": {
+                  "text": "06:40",
+                  "AM_PM": "PM",
+                  "value": 1120
+                }
+              },
+              "classes": [
+                {
+                  "name": "Cy Sec",
+                  "type": "Class",
+                  "location": "D-311",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Cy Sec (Def) ReSch",
+                    "CourseBatch": "MS (CY)",
+                    "RoomName": "D-311",
+                    "TimeIntervals": [
+                      {
+                        "text": "05:20-06:40",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "06:45",
+                  "AM_PM": "PM",
+                  "value": 1125
+                },
+                "end": {
+                  "text": "08:05",
+                  "AM_PM": "PM",
+                  "value": 1205
+                }
+              },
+              "classes": [
+                {
+                  "name": "Cy Sec",
+                  "type": "Class",
+                  "location": "D-311",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Cy Sec (Def) ReSch",
+                    "CourseBatch": "MS (CY)",
+                    "RoomName": "D-311",
+                    "TimeIntervals": [
+                      {
+                        "text": "06:45-08:05",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
           ]
         }
       }
@@ -38016,42 +38090,6 @@
               {
                 "time": {
                   "start": {
-                    "text": "03:55",
-                    "AM_PM": "PM",
-                    "value": 955
-                  },
-                  "end": {
-                    "text": "05:15",
-                    "AM_PM": "PM",
-                    "value": 1035
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Numerical",
-                    "type": "Class",
-                    "location": "D-305",
-                    "sub_Section": null,
-                    "info": [
-                      "ReSchedule"
-                    ],
-                    "detailed": {
-                      "Text": "Numerical (CS, 22)ReSch",
-                      "CourseBatch": "Repeat Courses",
-                      "RoomName": "D-305",
-                      "TimeIntervals": [
-                        {
-                          "text": "03:55-05:15",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
                     "text": "02:30",
                     "AM_PM": "PM",
                     "value": 870
@@ -38951,6 +38989,42 @@
                       "Text": "Comp Net (CY, 23)ReSch",
                       "CourseBatch": "Repeat Courses",
                       "RoomName": "D-316",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Comp Net",
+                    "type": "Class",
+                    "location": "D-504",
+                    "sub_Section": null,
+                    "info": [
+                      "ReSchedule"
+                    ],
+                    "detailed": {
+                      "Text": "Comp Net (CY, 23) ReSch",
+                      "CourseBatch": "Repeat Courses",
+                      "RoomName": "D-504",
                       "TimeIntervals": [
                         {
                           "text": "08:30-09:50",
@@ -41552,13 +41626,13 @@
                   {
                     "name": "FAIS",
                     "type": "Class",
-                    "location": "D-506",
+                    "location": "D-305",
                     "sub_Section": null,
                     "info": [],
                     "detailed": {
                       "Text": "FAIS",
                       "CourseBatch": "",
-                      "RoomName": "D-506",
+                      "RoomName": "D-305",
                       "TimeIntervals": [
                         {
                           "text": "01:00-02:20",
@@ -41725,6 +41799,74 @@
               }
             ],
             "Thursday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "FCSS",
+                    "type": "Class",
+                    "location": "D-504",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "FCSS",
+                      "CourseBatch": "",
+                      "RoomName": "D-504",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "03:55",
+                    "AM_PM": "PM",
+                    "value": 955
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "FCSS",
+                    "type": "Class",
+                    "location": "D-504",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "FCSS",
+                      "CourseBatch": "",
+                      "RoomName": "D-504",
+                      "TimeIntervals": [
+                        {
+                          "text": "03:55-05:15",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
               {
                 "time": {
                   "start": {
@@ -45590,6 +45732,116 @@
                       "TimeIntervals": [
                         {
                           "text": "03:55-05:15",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Hackathone": {
+        "null": {
+          "null": {
+            "Thursday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "11:30",
+                    "AM_PM": "AM",
+                    "value": 690
+                  },
+                  "end": {
+                    "text": "12:50",
+                    "AM_PM": "PM",
+                    "value": 770
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Hackathone",
+                    "type": "Class",
+                    "location": "D-506",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Hackathone",
+                      "CourseBatch": "",
+                      "RoomName": "D-506",
+                      "TimeIntervals": [
+                        {
+                          "text": "11:30-12:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "01:00",
+                    "AM_PM": "PM",
+                    "value": 780
+                  },
+                  "end": {
+                    "text": "02:20",
+                    "AM_PM": "PM",
+                    "value": 860
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Hackathone",
+                    "type": "Class",
+                    "location": "D-506",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Hackathone",
+                      "CourseBatch": "",
+                      "RoomName": "D-506",
+                      "TimeIntervals": [
+                        {
+                          "text": "01:00-02:20",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Hackathone",
+                    "type": "Class",
+                    "location": "D-506",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Hackathone",
+                      "CourseBatch": "",
+                      "RoomName": "D-506",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
                           "AM_PM": "PM"
                         }
                       ]
