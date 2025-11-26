@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-26 21:17:09 UTC",
-    "local_time_pkt": "2025-11-27 02:17:09 AM PKT"
+    "last_updated_utc": "2025-11-26 22:18:37 UTC",
+    "local_time_pkt": "2025-11-27 03:18:37 AM PKT"
   },
   "BS": {
     "AI": {
@@ -9811,9 +9811,11 @@
                   "type": "Class",
                   "location": "D-311",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Net (CS-B)",
+                    "Text": "Comp Net (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-311",
                     "TimeIntervals": [
@@ -10229,9 +10231,11 @@
                   "type": "Class",
                   "location": "D-305",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Net (CS-C)",
+                    "Text": "Comp Net (CS-C)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-305",
                     "TimeIntervals": [

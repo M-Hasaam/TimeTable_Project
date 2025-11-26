@@ -52392,7 +52392,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-C)",
+        "text": "Comp Net (CS-C)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -52429,7 +52429,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -52854,7 +52854,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-B)",
+        "text": "Comp Net (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -52891,7 +52891,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
