@@ -27080,6 +27080,32 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 56,
+            "left": 24,
+            "bottom": 56,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 56,
+            "left": 29,
+            "bottom": 56,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },

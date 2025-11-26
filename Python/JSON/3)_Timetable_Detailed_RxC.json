@@ -62658,7 +62658,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62667,7 +62667,7 @@
             "bottom": 56,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -62684,7 +62684,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -62693,7 +62693,7 @@
             "bottom": 56,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
