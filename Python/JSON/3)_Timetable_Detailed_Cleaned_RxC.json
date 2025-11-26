@@ -17118,6 +17118,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 19,
+            "bottom": 28,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
           "text": "Civics (CS-C) 02:30-04:15",
           "bgColor": "#6d5200",
@@ -18152,6 +18165,32 @@
             "left": 19,
             "bottom": 38,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 38,
+            "left": 24,
+            "bottom": 38,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 38,
+            "left": 29,
+            "bottom": 38,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -22937,6 +22976,19 @@
             "left": 14,
             "bottom": 13,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Func Eng Lab (CS-H1)ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 13,
+            "left": 19,
+            "bottom": 13,
+            "right": 22
           },
           "type": "ClassRoom"
         },
