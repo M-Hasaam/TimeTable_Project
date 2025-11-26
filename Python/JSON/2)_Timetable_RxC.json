@@ -7318,9 +7318,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Discrete (CS-F) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 32,
             "left": 19,
@@ -32589,7 +32589,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15Cancelled",
+          "text": "Func Eng (CS-G) 11:30-01:15Cancelled Rerseved",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -56048,9 +56048,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-C) ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 47,
             "left": 29,
@@ -56812,9 +56812,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "User Exp (CS-A, G-2) ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 51,
             "left": 4,
@@ -62999,9 +62999,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-A) ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 10,
             "left": 22,
@@ -63023,9 +63023,9 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-B) ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 10,
             "left": 27,
@@ -63160,9 +63160,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CY-B) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 11,
             "left": 22,
@@ -63184,9 +63184,9 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Cy Sec (CY-A) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 11,
             "left": 27,
