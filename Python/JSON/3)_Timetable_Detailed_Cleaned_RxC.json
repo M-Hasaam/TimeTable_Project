@@ -28181,6 +28181,19 @@
           "type": "ClassLab"
         },
         {
+          "col": 28,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 67,
+            "left": 28,
+            "bottom": 67,
+            "right": 32
+          },
+          "type": "ClassLab"
+        },
+        {
           "col": 39,
           "text": "NLP (DS-A)",
           "bgColor": "#bfbfbf",
@@ -30147,6 +30160,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 22,
+          "text": "App ML (CY-A & B) ReSch",
+          "bgColor": "#abcceb",
+          "fgColor": "#abcceb",
+          "position": {
+            "top": 12,
+            "left": 22,
+            "bottom": 12,
+            "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 31,
           "text": "D-305",
           "bgColor": "#a5a5a5",
@@ -31545,6 +31571,32 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Data St (CS-C) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 29,
+            "left": 4,
+            "bottom": 29,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Web Prog (CS-A, G-2) ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 29,
+            "left": 9,
+            "bottom": 29,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "OOP (CS-A)",
           "bgColor": "#ffff00",
@@ -31587,6 +31639,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Comp Vision (AI-A & D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
+          "position": {
+            "top": 30,
+            "left": 4,
+            "bottom": 30,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Comp Vision (AI-A & D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
+          "position": {
+            "top": 30,
+            "left": 9,
+            "bottom": 30,
+            "right": 12
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,

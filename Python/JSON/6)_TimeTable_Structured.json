@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-26 06:30:37 UTC",
-    "local_time_pkt": "2025-11-26 11:30:37 AM PKT"
+    "last_updated_utc": "2025-11-26 07:19:07 UTC",
+    "local_time_pkt": "2025-11-26 12:19:07 PM PKT"
   },
   "BS": {
     "AI": {
@@ -522,6 +522,82 @@
                       {
                         "text": "06:45-08:05",
                         "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "A & D": {
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "08:30",
+                  "AM_PM": "AM",
+                  "value": 510
+                },
+                "end": {
+                  "text": "09:50",
+                  "AM_PM": "AM",
+                  "value": 590
+                }
+              },
+              "classes": [
+                {
+                  "name": "Comp Vision",
+                  "type": "Class",
+                  "location": "D-303",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Comp Vision (AI-A & D) ReSch",
+                    "CourseBatch": "BS AI (2022)",
+                    "RoomName": "D-303",
+                    "TimeIntervals": [
+                      {
+                        "text": "08:30-09:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "10:00",
+                  "AM_PM": "AM",
+                  "value": 600
+                },
+                "end": {
+                  "text": "11:20",
+                  "AM_PM": "AM",
+                  "value": 680
+                }
+              },
+              "classes": [
+                {
+                  "name": "Comp Vision",
+                  "type": "Class",
+                  "location": "D-303",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Comp Vision (AI-A & D) ReSch",
+                    "CourseBatch": "BS AI (2022)",
+                    "RoomName": "D-303",
+                    "TimeIntervals": [
+                      {
+                        "text": "10:00-11:20",
+                        "AM_PM": "AM"
                       }
                     ]
                   }
@@ -6475,6 +6551,44 @@
                     "TimeIntervals": [
                       {
                         "text": "08:30-09:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "10:00",
+                  "AM_PM": "AM",
+                  "value": 600
+                },
+                "end": {
+                  "text": "11:20",
+                  "AM_PM": "AM",
+                  "value": 680
+                }
+              },
+              "classes": [
+                {
+                  "name": "Web Prog",
+                  "type": "Class",
+                  "location": "D-302",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Web Prog (CS-A, G-2) ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "D-302",
+                    "TimeIntervals": [
+                      {
+                        "text": "10:00-11:20",
                         "AM_PM": "AM"
                       }
                     ]
@@ -13029,6 +13143,44 @@
                     "TimeIntervals": [
                       {
                         "text": "11:30-02:15",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "08:30",
+                  "AM_PM": "AM",
+                  "value": 510
+                },
+                "end": {
+                  "text": "09:50",
+                  "AM_PM": "AM",
+                  "value": 590
+                }
+              },
+              "classes": [
+                {
+                  "name": "Data St",
+                  "type": "Class",
+                  "location": "D-302",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Data St (CS-C) ReSch",
+                    "CourseBatch": "BS CS (2024)",
+                    "RoomName": "D-302",
+                    "TimeIntervals": [
+                      {
+                        "text": "08:30-09:50",
                         "AM_PM": "AM"
                       }
                     ]
@@ -20107,6 +20259,82 @@
                     "TimeIntervals": [
                       {
                         "text": "02:30-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "A & B": {
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "App ML",
+                  "type": "Class",
+                  "location": "C-305",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "App ML (CY-A & B) ReSch",
+                    "CourseBatch": "BS CY (2022)",
+                    "RoomName": "C-305",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "03:55",
+                  "AM_PM": "PM",
+                  "value": 955
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "App ML",
+                  "type": "Class",
+                  "location": "C-305",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "App ML (CY-A & B) ReSch",
+                    "CourseBatch": "BS CY (2022)",
+                    "RoomName": "C-305",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:55-05:15",
                         "AM_PM": "PM"
                       }
                     ]
@@ -46156,6 +46384,40 @@
                       "TimeIntervals": [
                         {
                           "text": "01:00-02:20",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "C-Margala 3",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "C-Margala 3",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-05:15",
                           "AM_PM": "PM"
                         }
                       ]

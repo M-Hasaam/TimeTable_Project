@@ -64654,7 +64654,7 @@
         },
         {
           "col": 28,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -64663,7 +64663,7 @@
             "bottom": 67,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 33,
@@ -68497,42 +68497,16 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "App ML (CY-A & B) ReSch",
+          "bgColor": "#abcceb",
+          "fgColor": "#abcceb",
           "position": {
             "top": 12,
             "left": 22,
             "bottom": 12,
-            "right": 25
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 26,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 12,
-            "left": 26,
-            "bottom": 12,
-            "right": 26
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 12,
-            "left": 27,
-            "bottom": 12,
             "right": 30
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 31,
@@ -71962,16 +71936,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St (CS-C) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 29,
             "left": 4,
             "bottom": 29,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -71988,16 +71962,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Web Prog (CS-A, G-2) ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 29,
             "left": 9,
             "bottom": 29,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -72175,16 +72149,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-A & D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 30,
             "left": 4,
             "bottom": 30,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -72201,16 +72175,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-A & D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 30,
             "left": 9,
             "bottom": 30,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,

@@ -30534,6 +30534,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 67,
+          "left": 28,
+          "bottom": 67,
+          "right": 32
+        },
+        "row_idx": 66,
+        "col": 28,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "NLP (DS-A)",
         "bgColor": "#bfbfbf",
         "fgColor": "#bfbfbf",
@@ -32189,6 +32214,35 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "App ML (CY-A & B) ReSch",
+        "bgColor": "#abcceb",
+        "fgColor": "#abcceb",
+        "position": {
+          "top": 12,
+          "left": 22,
+          "bottom": 12,
+          "right": 30
+        },
+        "row_idx": 11,
+        "col": 22,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2022)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Reserved for FSM",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
@@ -33676,6 +33730,56 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Data St (CS-C) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 29,
+          "left": 4,
+          "bottom": 29,
+          "right": 7
+        },
+        "row_idx": 28,
+        "col": 4,
+        "RoomName": "D-302",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Web Prog (CS-A, G-2) ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 29,
+          "left": 9,
+          "bottom": 29,
+          "right": 12
+        },
+        "row_idx": 28,
+        "col": 9,
+        "RoomName": "D-302",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "OOP (CS-A)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -33697,6 +33801,56 @@
           }
         ],
         "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-A & D) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 30,
+          "left": 4,
+          "bottom": 30,
+          "right": 7
+        },
+        "row_idx": 29,
+        "col": 4,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-A & D) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 30,
+          "left": 9,
+          "bottom": 30,
+          "right": 12
+        },
+        "row_idx": 29,
+        "col": 9,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
       },
       {
         "sheet": "Friday",
