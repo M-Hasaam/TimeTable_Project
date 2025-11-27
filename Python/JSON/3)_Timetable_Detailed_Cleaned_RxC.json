@@ -15517,6 +15517,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Ideology of Pak (CY-C) 02:30-04:15 ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
+          "position": {
+            "top": 12,
+            "left": 24,
+            "bottom": 12,
+            "right": 29
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-305",
           "bgColor": "#a5a5a5",
@@ -22386,7 +22399,7 @@
         },
         {
           "col": 19,
-          "text": "AP (CS-G)",
+          "text": "AP (CS-G)Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -24252,7 +24265,7 @@
         },
         {
           "col": 24,
-          "text": "Civics (CS-G) 02:30-04:15 Extended till 05:15",
+          "text": "Civics (CS-G) 02:30-04:15 Extended 05:00",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -28270,19 +28283,6 @@
             "left": 4,
             "bottom": 70,
             "right": 12
-          },
-          "type": "ClassLab"
-        },
-        {
-          "col": 14,
-          "text": "Reserved",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 70,
-            "left": 14,
-            "bottom": 70,
-            "right": 17
           },
           "type": "ClassLab"
         },

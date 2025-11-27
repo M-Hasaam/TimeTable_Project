@@ -15351,6 +15351,35 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Ideology of Pak (CY-C) 02:30-04:15 ReSch",
+        "bgColor": "#0000ff",
+        "fgColor": "#0000ff",
+        "position": {
+          "top": 12,
+          "left": 24,
+          "bottom": 12,
+          "right": 29
+        },
+        "row_idx": 11,
+        "col": 24,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2025)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Adv Gen AI (AI-A)",
         "bgColor": "#ff9900",
         "fgColor": "#ff9900",
@@ -22971,7 +23000,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "AP (CS-G)",
+        "text": "AP (CS-G)Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -25373,7 +25402,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Civics (CS-G) 02:30-04:15 Extended till 05:15",
+        "text": "Civics (CS-G) 02:30-04:15 Extended 05:00",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -30526,31 +30555,6 @@
           }
         ],
         "CourseBatch": "BS CS (2024)"
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassLab",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 70,
-          "left": 14,
-          "bottom": 70,
-          "right": 17
-        },
-        "row_idx": 69,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "Rawal 3 (B-232)",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "11:30-02:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Thursday",
