@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-27 08:27:41 UTC",
-    "local_time_pkt": "2025-11-27 01:27:41 PM PKT"
+    "last_updated_utc": "2025-11-27 09:21:54 UTC",
+    "local_time_pkt": "2025-11-27 02:21:54 PM PKT"
   },
   "BS": {
     "AI": {
@@ -1041,9 +1041,11 @@
                   "type": "Class",
                   "location": "D-405",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Vision (AI-B)",
+                    "Text": "Comp Vision (AI-B)Cancelled",
                     "CourseBatch": "BS AI (2022)",
                     "RoomName": "D-405",
                     "TimeIntervals": [
@@ -1221,9 +1223,11 @@
                   "type": "Class",
                   "location": "D-404",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Comp Vision (AI-C)",
+                    "Text": "Comp Vision (AI-C)Cancelled",
                     "CourseBatch": "BS AI (2022)",
                     "RoomName": "D-404",
                     "TimeIntervals": [
@@ -9465,9 +9469,11 @@
                   "type": "Class",
                   "location": "D-316",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Automata (CS-B)",
+                    "Text": "Automata (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-316",
                     "TimeIntervals": [
@@ -9777,9 +9783,11 @@
                   "type": "Class",
                   "location": "D-305",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "HPC (CS-B)",
+                    "Text": "HPC (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-305",
                     "TimeIntervals": [
@@ -12509,9 +12517,11 @@
                   "type": "Class",
                   "location": "D-303",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "COAL (CS-C)",
+                    "Text": "COAL (CS-C)Cancelled",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-303",
                     "TimeIntervals": [
@@ -38261,42 +38271,6 @@
                       "Text": "Numerical (CS, 22)",
                       "CourseBatch": "Repeat Courses",
                       "RoomName": "C-310",
-                      "TimeIntervals": [
-                        {
-                          "text": "11:30-12:50",
-                          "AM_PM": "AM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "11:30",
-                    "AM_PM": "AM",
-                    "value": 690
-                  },
-                  "end": {
-                    "text": "12:50",
-                    "AM_PM": "PM",
-                    "value": 770
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Comp Net",
-                    "type": "Class",
-                    "location": "D-303",
-                    "sub_Section": null,
-                    "info": [
-                      "ReSchedule"
-                    ],
-                    "detailed": {
-                      "Text": "Comp Net (CS, 22) ReSch",
-                      "CourseBatch": "Repeat Courses",
-                      "RoomName": "D-303",
                       "TimeIntervals": [
                         {
                           "text": "11:30-12:50",

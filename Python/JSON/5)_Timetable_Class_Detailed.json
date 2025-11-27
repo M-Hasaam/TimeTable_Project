@@ -5382,7 +5382,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "COAL (CS-C)",
+        "text": "COAL (CS-C)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -5419,7 +5419,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -7616,7 +7616,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Automata (CS-B)",
+        "text": "Automata (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -7653,7 +7653,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -52600,7 +52600,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "HPC (CS-B)",
+        "text": "HPC (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -52637,7 +52637,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -55718,7 +55718,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Vision (AI-C)",
+        "text": "Comp Vision (AI-C)Cancelled",
         "bgColor": "#b6d7a8",
         "fgColor": "#b6d7a8",
         "position": {
@@ -55755,7 +55755,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -56081,7 +56081,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Vision (AI-B)",
+        "text": "Comp Vision (AI-B)Cancelled",
         "bgColor": "#b6d7a8",
         "fgColor": "#b6d7a8",
         "position": {
@@ -56118,7 +56118,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -67879,56 +67879,6 @@
           "batch": "2022",
           "is_elective": false,
           "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Comp Net (CS, 22) ReSch",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 30,
-          "left": 14,
-          "bottom": 30,
-          "right": 17
-        },
-        "row_idx": 29,
-        "col": 14,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses",
-        "ParsedSubject": {
-          "subject": "Comp Net",
-          "course": [
-            "CS, 22"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "Repeat Courses",
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": true
         }
       },
       {

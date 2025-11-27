@@ -2647,7 +2647,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "COAL (CS-C)",
+        "text": "COAL (CS-C)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -3722,7 +3722,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Automata (CS-B)",
+        "text": "Automata (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -25964,7 +25964,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "HPC (CS-B)",
+        "text": "HPC (CS-B)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -27472,7 +27472,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Vision (AI-C)",
+        "text": "Comp Vision (AI-C)Cancelled",
         "bgColor": "#b6d7a8",
         "fgColor": "#b6d7a8",
         "position": {
@@ -27647,7 +27647,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Comp Vision (AI-B)",
+        "text": "Comp Vision (AI-B)Cancelled",
         "bgColor": "#b6d7a8",
         "fgColor": "#b6d7a8",
         "position": {
@@ -33576,31 +33576,6 @@
           }
         ],
         "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "Comp Net (CS, 22) ReSch",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 30,
-          "left": 14,
-          "bottom": 30,
-          "right": 17
-        },
-        "row_idx": 29,
-        "col": 14,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses"
       },
       {
         "sheet": "Friday",

@@ -6852,7 +6852,7 @@
         },
         {
           "col": 14,
-          "text": "COAL (CS-C)",
+          "text": "COAL (CS-C)Cancelled",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -8793,7 +8793,7 @@
         },
         {
           "col": 4,
-          "text": "Automata (CS-B)",
+          "text": "Automata (CS-B)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -52697,7 +52697,7 @@
         },
         {
           "col": 24,
-          "text": "HPC (CS-B)",
+          "text": "HPC (CS-B)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -55056,7 +55056,7 @@
         },
         {
           "col": 19,
-          "text": "Comp Vision (AI-C)",
+          "text": "Comp Vision (AI-C)Cancelled",
           "bgColor": "#b6d7a8",
           "fgColor": "#b6d7a8",
           "position": {
@@ -55301,7 +55301,7 @@
         },
         {
           "col": 24,
-          "text": "Comp Vision (AI-B)",
+          "text": "Comp Vision (AI-B)Cancelled",
           "bgColor": "#b6d7a8",
           "fgColor": "#b6d7a8",
           "position": {
@@ -66687,9 +66687,9 @@
         },
         {
           "col": 14,
-          "text": "Comp Net (CS, 22) ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 30,
             "left": 14,
