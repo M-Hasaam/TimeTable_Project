@@ -16042,7 +16042,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Islamic (CS-C) 11:30-01:15",
+        "text": "Start at 11:00 Islamic (CS-C) 11:30-01:15 till 01:45",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -16068,7 +16068,7 @@
         ],
         "CourseBatch": "BS CS (2025)",
         "ParsedSubject": {
-          "subject": "Islamic",
+          "subject": "Start at 11:00 Islamic",
           "course": [
             "CS"
           ],
@@ -46229,6 +46229,58 @@
           "degree": null,
           "course": null,
           "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Calculus (CY-B)ReSch",
+        "bgColor": "#0000ff",
+        "fgColor": "#0000ff",
+        "position": {
+          "top": 10,
+          "left": 24,
+          "bottom": 10,
+          "right": 27
+        },
+        "row_idx": 9,
+        "col": 24,
+        "RoomName": "C-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }

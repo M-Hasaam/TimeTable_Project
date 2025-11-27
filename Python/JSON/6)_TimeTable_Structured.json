@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-27 05:20:04 UTC",
-    "local_time_pkt": "2025-11-27 10:20:04 AM PKT"
+    "last_updated_utc": "2025-11-27 06:31:09 UTC",
+    "local_time_pkt": "2025-11-27 11:31:09 AM PKT"
   },
   "BS": {
     "AI": {
@@ -16125,13 +16125,13 @@
               },
               "classes": [
                 {
-                  "name": "Islamic",
+                  "name": "Start at 11:00 Islamic",
                   "type": "Class",
                   "location": "C-307",
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Islamic (CS-C) 11:30-01:15",
+                    "Text": "Start at 11:00 Islamic (CS-C) 11:30-01:15 till 01:45",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-307",
                     "TimeIntervals": [
@@ -23652,6 +23652,42 @@
             }
           ],
           "Thursday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Calculus",
+                  "type": "Class",
+                  "location": "C-303",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Calculus (CY-B)ReSch",
+                    "CourseBatch": "BS CY (2025)",
+                    "RoomName": "C-303",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "time": {
                 "start": {

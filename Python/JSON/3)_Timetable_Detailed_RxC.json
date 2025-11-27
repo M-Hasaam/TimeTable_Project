@@ -19432,7 +19432,7 @@
         },
         {
           "col": 14,
-          "text": "Islamic (CS-C) 11:30-01:15",
+          "text": "Start at 11:00 Islamic (CS-C) 11:30-01:15 till 01:45",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -51976,16 +51976,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Calculus (CY-B)ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 10,
             "left": 24,
             "bottom": 10,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
