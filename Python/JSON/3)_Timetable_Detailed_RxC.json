@@ -54849,7 +54849,7 @@
         },
         {
           "col": 4,
-          "text": "DLD (SE-A)",
+          "text": "DLD (SE-A)Cancelled",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -62154,7 +62154,7 @@
         },
         {
           "col": 14,
-          "text": "Cy Sec (CY-A)",
+          "text": "Cy Sec (CY-A)Reserved",
           "bgColor": "#073763",
           "fgColor": "#073763",
           "position": {
@@ -64994,12 +64994,25 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 70,
             "left": 14,
+            "bottom": 70,
+            "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 18,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 70,
+            "left": 18,
             "bottom": 70,
             "right": 22
           },

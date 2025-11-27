@@ -49770,7 +49770,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "DLD (SE-A)",
+        "text": "DLD (SE-A)Cancelled",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -49807,7 +49807,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -58718,7 +58718,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Cy Sec (CY-A)",
+        "text": "Cy Sec (CY-A)Reserved",
         "bgColor": "#073763",
         "fgColor": "#073763",
         "position": {
@@ -61891,6 +61891,54 @@
           "degree": "BS",
           "course": "CS",
           "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 70,
+          "left": 14,
+          "bottom": 70,
+          "right": 17
+        },
+        "row_idx": 69,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "Rawal 3 (B-232)",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }

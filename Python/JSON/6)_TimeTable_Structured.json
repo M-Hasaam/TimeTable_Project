@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-27 04:23:49 UTC",
-    "local_time_pkt": "2025-11-27 09:23:49 AM PKT"
+    "last_updated_utc": "2025-11-27 05:20:04 UTC",
+    "local_time_pkt": "2025-11-27 10:20:04 AM PKT"
   },
   "BS": {
     "AI": {
@@ -22225,7 +22225,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Cy Sec (CY-A)",
+                    "Text": "Cy Sec (CY-A)Reserved",
                     "CourseBatch": "BS CY (2024)",
                     "RoomName": "D-503",
                     "TimeIntervals": [
@@ -32165,9 +32165,11 @@
                   "type": "Class",
                   "location": "C-406",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "DLD (SE-A)",
+                    "Text": "DLD (SE-A)Cancelled",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-406",
                     "TimeIntervals": [
@@ -46101,6 +46103,40 @@
                         {
                           "text": "02:30-05:15",
                           "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "11:30",
+                    "AM_PM": "AM",
+                    "value": 690
+                  },
+                  "end": {
+                    "text": "02:15",
+                    "AM_PM": "PM",
+                    "value": 855
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "Rawal 3 (B-232)",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "Rawal 3 (B-232)",
+                      "TimeIntervals": [
+                        {
+                          "text": "11:30-02:15",
+                          "AM_PM": "AM"
                         }
                       ]
                     }
