@@ -67064,6 +67064,62 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Comp Vision Lab (AI-C)ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 25,
+          "left": 4,
+          "bottom": 25,
+          "right": 12
+        },
+        "row_idx": 24,
+        "col": 4,
+        "RoomName": "C-408",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          },
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)",
+        "ParsedSubject": {
+          "subject": "Comp Vision Lab",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "C"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Calculus (SE-D)ReSch",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
@@ -67977,6 +68033,162 @@
           "degree": "BS",
           "course": "SE",
           "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Calculus (CS-C) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 32,
+          "left": 4,
+          "bottom": 32,
+          "right": 7
+        },
+        "row_idx": 31,
+        "col": 4,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "C"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Calculus (CS-D) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 32,
+          "left": 9,
+          "bottom": 32,
+          "right": 12
+        },
+        "row_idx": 31,
+        "col": 9,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "D"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Calculus (CS-H) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 32,
+          "left": 14,
+          "bottom": 32,
+          "right": 17
+        },
+        "row_idx": 31,
+        "col": 14,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Calculus",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "H"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }

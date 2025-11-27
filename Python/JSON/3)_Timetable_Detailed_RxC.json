@@ -71058,42 +71058,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision Lab (AI-C)ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 25,
             "left": 4,
             "bottom": 25,
-            "right": 7
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 8,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 25,
-            "left": 8,
-            "bottom": 25,
-            "right": 8
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 25,
-            "left": 9,
-            "bottom": 25,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -72523,16 +72497,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Calculus (CS-C) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 32,
             "left": 4,
             "bottom": 32,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -72549,16 +72523,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Calculus (CS-D) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 32,
             "left": 9,
             "bottom": 32,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -72575,16 +72549,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Calculus (CS-H) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 32,
             "left": 14,
             "bottom": 32,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,

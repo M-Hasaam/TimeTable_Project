@@ -31161,6 +31161,19 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Comp Vision Lab (AI-C)ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
+          "position": {
+            "top": 25,
+            "left": 4,
+            "bottom": 25,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "Calculus (SE-D)ReSch",
           "bgColor": "#e62c06",
@@ -31610,6 +31623,45 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Calculus (CS-C) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 32,
+            "left": 4,
+            "bottom": 32,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Calculus (CS-D) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 32,
+            "left": 9,
+            "bottom": 32,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Calculus (CS-H) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 32,
+            "left": 14,
+            "bottom": 32,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },
