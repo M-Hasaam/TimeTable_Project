@@ -26768,6 +26768,32 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 4,
+            "bottom": 53,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "FCSS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 9,
+            "bottom": 53,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "PDC (CY-A/D)",
           "bgColor": "#abcceb",
@@ -26932,19 +26958,6 @@
             "right": 2
           },
           "type": "RoomName"
-        },
-        {
-          "col": 4,
-          "text": "Comp Net (CY, 23) ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
-          "position": {
-            "top": 55,
-            "left": 4,
-            "bottom": 55,
-            "right": 7
-          },
-          "type": "ClassRoom"
         },
         {
           "col": 9,
@@ -27441,9 +27454,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Reserved for Sir Owais",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 60,
             "left": 14,

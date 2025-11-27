@@ -28743,6 +28743,56 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 9,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 9,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "PDC (CY-A/D)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
@@ -28947,31 +28997,6 @@
           }
         ],
         "CourseBatch": "BS AI (2023)"
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "Comp Net (CY, 23) ReSch",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 55,
-          "left": 4,
-          "bottom": 55,
-          "right": 7
-        },
-        "row_idx": 54,
-        "col": 4,
-        "RoomName": "D-504",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses"
       },
       {
         "sheet": "Thursday",
@@ -29630,9 +29655,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (SE-B) ReSch",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "text": "Reserved for Sir Owais",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 60,
           "left": 14,
@@ -29650,7 +29675,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Thursday",

@@ -58359,6 +58359,102 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 4,
+          "bottom": 53,
+          "right": 7
+        },
+        "row_idx": 52,
+        "col": 4,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "FCSS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 9,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 9,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FCSS",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "PDC (CY-A/D)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
@@ -58777,56 +58873,6 @@
           "batch": "2023",
           "is_elective": false,
           "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "Comp Net (CY, 23) ReSch",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 55,
-          "left": 4,
-          "bottom": 55,
-          "right": 7
-        },
-        "row_idx": 54,
-        "col": 4,
-        "RoomName": "D-504",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses",
-        "ParsedSubject": {
-          "subject": "Comp Net",
-          "course": [
-            "CY, 23"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "Repeat Courses",
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": true
         }
       },
       {
@@ -60112,9 +60158,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (SE-B) ReSch",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "text": "Reserved for Sir Owais",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 60,
           "left": 14,
@@ -60132,19 +60178,15 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)",
+        "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "Ideology of Pak",
-          "course": [
-            "SE"
-          ],
-          "section": [
-            "B"
-          ],
+          "subject": "Reserved for Sir Owais",
+          "course": [],
+          "section": [],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": true,
+          "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -60154,9 +60196,9 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "SE",
-          "batch": "2025",
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }

@@ -57206,7 +57206,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57230,7 +57230,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57600,9 +57600,9 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CY, 23) ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 55,
             "left": 4,
@@ -58729,9 +58729,9 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (SE-B) ReSch",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "Reserved for Sir Owais",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 60,
             "left": 14,
