@@ -22006,6 +22006,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 8,
+            "left": 24,
+            "bottom": 8,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 29,
           "text": "Adv Algo (CS) ReSch",
           "bgColor": "#66ffff",
@@ -22272,19 +22285,6 @@
             "left": 20,
             "bottom": 10,
             "right": 23
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "Calculus (CY-B)ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
-          "position": {
-            "top": 10,
-            "left": 24,
-            "bottom": 10,
-            "right": 27
           },
           "type": "ClassRoom"
         },
@@ -30126,6 +30126,32 @@
           "type": "ClassRoom"
         },
         {
+          "col": 22,
+          "text": "Calculus (SE-C)ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 13,
+            "left": 22,
+            "bottom": 13,
+            "right": 25
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 27,
+          "text": "Calculus (SE-C)ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 13,
+            "left": 27,
+            "bottom": 13,
+            "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 31,
           "text": "D-306",
           "bgColor": "#a5a5a5",
@@ -31814,6 +31840,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 39,
+            "left": 4,
+            "bottom": 39,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 39,
+            "left": 9,
+            "bottom": 39,
+            "right": 12
+          },
+          "type": "ClassRoom"
         }
       ]
     },
