@@ -29934,19 +29934,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 22,
-          "text": "LA (CY-B) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
-          "position": {
-            "top": 11,
-            "left": 22,
-            "bottom": 11,
-            "right": 25
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 27,
           "text": "Cy Sec (CY-A) ReSch",
           "bgColor": "#073763",

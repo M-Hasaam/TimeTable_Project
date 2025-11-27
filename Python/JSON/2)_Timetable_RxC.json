@@ -63112,9 +63112,9 @@
         },
         {
           "col": 22,
-          "text": "LA (CY-B) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 11,
             "left": 22,
