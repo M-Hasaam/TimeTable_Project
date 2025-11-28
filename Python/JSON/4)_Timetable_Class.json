@@ -1227,6 +1227,31 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "NLP (DS-A) ReSch",
+        "bgColor": "#bfbfbf",
+        "fgColor": "#bfbfbf",
+        "position": {
+          "top": 16,
+          "left": 34,
+          "bottom": 16,
+          "right": 37
+        },
+        "row_idx": 15,
+        "col": 34,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "05:20-06:40",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "MS (DS)"
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "Tutorial (25)",
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
@@ -5201,6 +5226,31 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "Info Assur (CY-B) ReSch",
+        "bgColor": "#abcceb",
+        "fgColor": "#abcceb",
+        "position": {
+          "top": 52,
+          "left": 29,
+          "bottom": 52,
+          "right": 32
+        },
+        "row_idx": 51,
+        "col": 29,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2022)"
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "FYP Session",
         "bgColor": "#a5a5a5",
         "fgColor": "#a5a5a5",
@@ -8085,31 +8135,6 @@
           }
         ],
         "CourseBatch": "BS CY (2025)"
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 14,
-          "left": 34,
-          "bottom": 14,
-          "right": 37
-        },
-        "row_idx": 13,
-        "col": 34,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "05:20-06:40",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -15268,6 +15293,35 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Islamic (DS-A) 03:00-04:45 ReSch",
+        "bgColor": "#7f4cff",
+        "fgColor": "#7f4cff",
+        "position": {
+          "top": 11,
+          "left": 24,
+          "bottom": 11,
+          "right": 29
+        },
+        "row_idx": 10,
+        "col": 24,
+        "RoomName": "C-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS DS (2025)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Data Sci Tools & Tech (DS)",
         "bgColor": "#bfbfbf",
         "fgColor": "#bfbfbf",
@@ -17899,6 +17953,56 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "DIP (CS-B, G-2) ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 34,
+          "left": 9,
+          "bottom": 34,
+          "right": 12
+        },
+        "row_idx": 33,
+        "col": 9,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "DIP (CS-A, G-2) ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 34,
+          "left": 14,
+          "bottom": 34,
+          "right": 17
+        },
+        "row_idx": 33,
+        "col": 14,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "PPIT (CS-C)",
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
@@ -20132,31 +20236,6 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "FCSS",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 53,
-          "left": 29,
-          "bottom": 53,
-          "right": 32
-        },
-        "row_idx": 52,
-        "col": 29,
-        "RoomName": "D-502",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
         "text": "LA (CY-A)",
         "bgColor": "#073763",
         "fgColor": "#073763",
@@ -20253,31 +20332,6 @@
           }
         ],
         "CourseBatch": "BS CY (2023)"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
-        "text": "Reserved by LADS Nexus",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 54,
-          "left": 29,
-          "bottom": 54,
-          "right": 32
-        },
-        "row_idx": 53,
-        "col": 29,
-        "RoomName": "D-503",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -20511,27 +20565,27 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Reserved for FSM",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Info Assur (CY-A) ReSch",
+        "bgColor": "#abcceb",
+        "fgColor": "#abcceb",
         "position": {
           "top": 56,
-          "left": 29,
+          "left": 24,
           "bottom": 56,
-          "right": 32
+          "right": 27
         },
         "row_idx": 55,
-        "col": 29,
+        "col": 24,
         "RoomName": "D-505",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
           {
-            "text": "03:55-05:15",
+            "text": "02:30-03:50",
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": null
+        "CourseBatch": "BS CY (2022)"
       },
       {
         "sheet": "Wednesday",
@@ -20632,31 +20686,6 @@
           }
         ],
         "CourseBatch": "BS CY (2022)"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
-        "text": "Reserved for FSM",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 57,
-          "left": 29,
-          "bottom": 57,
-          "right": 32
-        },
-        "row_idx": 56,
-        "col": 29,
-        "RoomName": "D-506",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -20840,31 +20869,6 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "FSM",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 59,
-          "left": 29,
-          "bottom": 59,
-          "right": 32
-        },
-        "row_idx": 58,
-        "col": 29,
-        "RoomName": "B-230",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
         "text": "SMD (CS-A, G-3)",
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
@@ -20911,31 +20915,6 @@
           }
         ],
         "CourseBatch": "BS CS (2022)"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
-        "text": "Reserved for NASCON",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 60,
-          "left": 29,
-          "bottom": 60,
-          "right": 32
-        },
-        "row_idx": 59,
-        "col": 29,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -26735,6 +26714,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "LA (AI-C) ReSch",
+        "bgColor": "#274e13",
+        "fgColor": "#274e13",
+        "position": {
+          "top": 39,
+          "left": 29,
+          "bottom": 39,
+          "right": 32
+        },
+        "row_idx": 38,
+        "col": 29,
+        "RoomName": "D-316",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2024)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Discrete (AI-C)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -28335,56 +28339,6 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "FCSS",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 53,
-          "left": 4,
-          "bottom": 53,
-          "right": 7
-        },
-        "row_idx": 52,
-        "col": 4,
-        "RoomName": "D-502",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "FCSS",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 53,
-          "left": 9,
-          "bottom": 53,
-          "right": 12
-        },
-        "row_idx": 52,
-        "col": 9,
-        "RoomName": "D-502",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
         "text": "PDC (CY-A/D)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
@@ -29789,6 +29743,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
+        "text": "Data St Lab (SE-A) ReSch",
+        "bgColor": "#85200c",
+        "fgColor": "#85200c",
+        "position": {
+          "top": 70,
+          "left": 24,
+          "bottom": 70,
+          "right": 32
+        },
+        "row_idx": 69,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "Rawal 3 (B-232)",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS SE (2024)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
         "text": "COAL Lab (AI-A)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -30010,6 +29989,31 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassLab",
+        "text": "PF Lab (CS-F) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 73,
+          "left": 24,
+          "bottom": 73,
+          "right": 32
+        },
+        "row_idx": 72,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "A-Karakoram 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Thursday",
@@ -32910,6 +32914,131 @@
           }
         ],
         "CourseBatch": "BS CS (2025)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 38,
+          "left": 4,
+          "bottom": 38,
+          "right": 7
+        },
+        "row_idx": 37,
+        "col": 4,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 38,
+          "left": 9,
+          "bottom": 38,
+          "right": 12
+        },
+        "row_idx": 37,
+        "col": 9,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 38,
+          "left": 14,
+          "bottom": 38,
+          "right": 17
+        },
+        "row_idx": 37,
+        "col": 14,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 38,
+          "left": 22,
+          "bottom": 38,
+          "right": 25
+        },
+        "row_idx": 37,
+        "col": 22,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Suventure",
+        "bgColor": "#cccccc",
+        "fgColor": "#cccccc",
+        "position": {
+          "top": 38,
+          "left": 27,
+          "bottom": 38,
+          "right": 30
+        },
+        "row_idx": 37,
+        "col": 27,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Friday",

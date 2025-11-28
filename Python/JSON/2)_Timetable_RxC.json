@@ -3926,9 +3926,9 @@
         },
         {
           "col": 34,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "NLP (DS-A) ReSch",
+          "bgColor": "#bfbfbf",
+          "fgColor": "#bfbfbf",
           "position": {
             "top": 16,
             "left": 34,
@@ -11774,9 +11774,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Info Assur (CY-B) ReSch",
+          "bgColor": "#abcceb",
+          "fgColor": "#abcceb",
           "position": {
             "top": 52,
             "left": 29,
@@ -18254,7 +18254,7 @@
         },
         {
           "col": 34,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -33216,9 +33216,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Islamic (DS-A) 03:00-04:45 ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 11,
             "left": 24,
@@ -38011,9 +38011,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DIP (CS-B, G-2) ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 34,
             "left": 9,
@@ -38035,9 +38035,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DIP (CS-A, G-2) ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 34,
             "left": 14,
@@ -42246,7 +42246,7 @@
         },
         {
           "col": 29,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -42467,7 +42467,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved by LADS Nexus",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -42873,9 +42873,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Info Assur (CY-A) ReSch",
+          "bgColor": "#abcceb",
+          "fgColor": "#abcceb",
           "position": {
             "top": 56,
             "left": 24,
@@ -42897,7 +42897,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved for FSM",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43118,7 +43118,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved for FSM",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43536,7 +43536,7 @@
         },
         {
           "col": 29,
-          "text": "FSM",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43757,7 +43757,7 @@
         },
         {
           "col": 29,
-          "text": "Reserved for NASCON",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -54292,9 +54292,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (AI-C) ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
           "position": {
             "top": 39,
             "left": 29,
@@ -57266,7 +57266,7 @@
         },
         {
           "col": 4,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57290,7 +57290,7 @@
         },
         {
           "col": 9,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -60207,9 +60207,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Data St Lab (SE-A) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 70,
             "left": 24,
@@ -60582,9 +60582,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PF Lab (CS-F) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 73,
             "left": 24,
@@ -68299,9 +68299,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 38,
             "left": 4,
@@ -68323,9 +68323,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 38,
             "left": 9,
@@ -68347,9 +68347,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 38,
             "left": 14,
@@ -68371,9 +68371,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 38,
             "left": 22,
@@ -68395,9 +68395,9 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Suventure",
+          "bgColor": "#cccccc",
+          "fgColor": "#cccccc",
           "position": {
             "top": 38,
             "left": 27,
