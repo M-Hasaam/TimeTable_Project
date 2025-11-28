@@ -25588,9 +25588,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Psychology (AI-C) 11:30-12:30 ReSch",
+          "bgColor": "#274e13",
+          "fgColor": "#274e13",
           "position": {
             "top": 48,
             "left": 14,
@@ -47633,7 +47633,7 @@
         },
         {
           "col": 24,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -47657,9 +47657,9 @@
         },
         {
           "col": 29,
-          "text": "Adv Algo (CS) ReSch",
-          "bgColor": "#66ffff",
-          "fgColor": "#66ffff",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 8,
             "left": 29,
@@ -47806,7 +47806,7 @@
         },
         {
           "col": 14,
-          "text": "Islamic (CS-A) 11:30-01:15Extended till 02:15",
+          "text": "Islamic (CS-A) 11:30-01:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -47818,7 +47818,7 @@
         },
         {
           "col": 20,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -48224,7 +48224,7 @@
         },
         {
           "col": 19,
-          "text": "AP (CS-G)Cancelled",
+          "text": "AP (CS-G)",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -48642,9 +48642,9 @@
         },
         {
           "col": 19,
-          "text": "Func Eng Lab (CS-H1)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 13,
             "left": 19,
@@ -48887,9 +48887,9 @@
         },
         {
           "col": 34,
-          "text": "Cy Sec (Def) ReSch",
-          "bgColor": "#c5e0b3",
-          "fgColor": "#c5e0b3",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 14,
             "left": 34,
@@ -48911,9 +48911,9 @@
         },
         {
           "col": 39,
-          "text": "Cy Sec (Def) ReSch",
-          "bgColor": "#c5e0b3",
-          "fgColor": "#c5e0b3",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 14,
             "left": 39,
@@ -50684,7 +50684,7 @@
         },
         {
           "col": 4,
-          "text": "DLD (SE-A)Cancelled",
+          "text": "DLD (SE-A)",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -52303,9 +52303,9 @@
         },
         {
           "col": 29,
-          "text": "Data St (CS-D) ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 30,
             "left": 29,
@@ -52500,12 +52500,36 @@
         },
         {
           "col": 24,
-          "text": "IICT Lab (AI-B)ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 31,
             "left": 24,
+            "bottom": 31,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 28,
+            "bottom": 31,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 29,
             "bottom": 31,
             "right": 32
           }
@@ -52649,7 +52673,7 @@
         },
         {
           "col": 14,
-          "text": "Comp Net (CS-C)Cancelled Reserved",
+          "text": "Comp Net (CS-C)",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -52673,7 +52697,7 @@
         },
         {
           "col": 19,
-          "text": "FAIS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -52697,7 +52721,7 @@
         },
         {
           "col": 24,
-          "text": "HPC (CS-B)Cancelled",
+          "text": "HPC (CS-B)",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -53043,7 +53067,7 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CS-B)Cancelled",
+          "text": "Comp Net (CS-B)",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -53778,9 +53802,9 @@
         },
         {
           "col": 19,
-          "text": "PPIT (CS-B)ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 37,
             "left": 19,
@@ -54148,9 +54172,9 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CY, 23)ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 39,
             "left": 4,
@@ -54465,12 +54489,36 @@
         },
         {
           "col": 24,
-          "text": "IICT Lab (CY-A) ReSch",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 40,
             "left": 24,
+            "bottom": 40,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 40,
+            "left": 28,
+            "bottom": 40,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 40,
+            "left": 29,
             "bottom": 40,
             "right": 32
           }
@@ -54883,12 +54931,36 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (CS-A2)ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 42,
             "left": 24,
+            "bottom": 42,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 42,
+            "left": 28,
+            "bottom": 42,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 42,
+            "left": 29,
             "bottom": 42,
             "right": 32
           }
@@ -55056,7 +55128,7 @@
         },
         {
           "col": 19,
-          "text": "Comp Vision (AI-C)Cancelled",
+          "text": "Comp Vision (AI-C)",
           "bgColor": "#b6d7a8",
           "fgColor": "#b6d7a8",
           "position": {
@@ -55104,9 +55176,9 @@
         },
         {
           "col": 29,
-          "text": "OOP (AI/DS-A) ReSch",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 43,
             "left": 29,
@@ -55301,7 +55373,7 @@
         },
         {
           "col": 24,
-          "text": "Comp Vision (AI-B)Cancelled",
+          "text": "Comp Vision (AI-B)",
           "bgColor": "#b6d7a8",
           "fgColor": "#b6d7a8",
           "position": {
@@ -55988,9 +56060,9 @@
         },
         {
           "col": 29,
-          "text": "DAV (DS-C) ReSch",
-          "bgColor": "#b17fd7",
-          "fgColor": "#b17fd7",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 47,
             "left": 29,
@@ -56137,9 +56209,9 @@
         },
         {
           "col": 14,
-          "text": "Discrete (DS-B) ReSch",
-          "bgColor": "#351c75",
-          "fgColor": "#351c75",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 48,
             "left": 14,
@@ -56752,9 +56824,9 @@
         },
         {
           "col": 4,
-          "text": "User Exp (CS-A, G-2) ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 51,
             "left": 4,
@@ -57069,7 +57141,7 @@
         },
         {
           "col": 24,
-          "text": "FSA",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57093,7 +57165,7 @@
         },
         {
           "col": 29,
-          "text": "FSA",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57290,12 +57362,36 @@
         },
         {
           "col": 24,
-          "text": "Data St Lab (SE-A)ReSch",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 53,
             "left": 24,
+            "bottom": 53,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 28,
+            "bottom": 53,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 29,
             "bottom": 53,
             "right": 32
           }
@@ -57439,7 +57535,7 @@
         },
         {
           "col": 14,
-          "text": "Cy Sec (CY-A)Reserved",
+          "text": "Cy Sec (CY-A)",
           "bgColor": "#073763",
           "fgColor": "#073763",
           "position": {
@@ -57487,12 +57583,36 @@
         },
         {
           "col": 24,
-          "text": "ML Lab (AI-A)ReSch",
-          "bgColor": "#6aa84f",
-          "fgColor": "#6aa84f",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 54,
             "left": 24,
+            "bottom": 54,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 54,
+            "left": 28,
+            "bottom": 54,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 54,
+            "left": 29,
             "bottom": 54,
             "right": 32
           }
@@ -57684,7 +57804,7 @@
         },
         {
           "col": 24,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57708,7 +57828,7 @@
         },
         {
           "col": 29,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57857,9 +57977,9 @@
         },
         {
           "col": 14,
-          "text": "COAL (CS-F) ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 56,
             "left": 14,
@@ -57905,7 +58025,7 @@
         },
         {
           "col": 24,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -57929,7 +58049,7 @@
         },
         {
           "col": 29,
-          "text": "FCSS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -58078,7 +58198,7 @@
         },
         {
           "col": 14,
-          "text": "Hackathone",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -58102,7 +58222,7 @@
         },
         {
           "col": 19,
-          "text": "Hackathone",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -58126,7 +58246,7 @@
         },
         {
           "col": 24,
-          "text": "Hackathone",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -58717,7 +58837,7 @@
         },
         {
           "col": 14,
-          "text": "Reserved for Sir Owais",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -59700,7 +59820,7 @@
         },
         {
           "col": 28,
-          "text": "Reserved",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -60070,18 +60190,6 @@
             "top": 70,
             "left": 14,
             "bottom": 70,
-            "right": 17
-          }
-        },
-        {
-          "col": 18,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 70,
-            "left": 18,
-            "bottom": 70,
             "right": 22
           }
         },
@@ -60099,9 +60207,9 @@
         },
         {
           "col": 24,
-          "text": "PF Lab (AI-A) ReSch",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 70,
             "left": 24,
@@ -60474,9 +60582,9 @@
         },
         {
           "col": 24,
-          "text": "PF Lab (CS-J) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 73,
             "left": 24,
@@ -68436,24 +68544,12 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Nascon 2026, meeting",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 39,
             "left": 14,
-            "bottom": 39,
-            "right": 17
-          }
-        },
-        {
-          "col": 18,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 39,
-            "left": 18,
             "bottom": 39,
             "right": 18
           }
