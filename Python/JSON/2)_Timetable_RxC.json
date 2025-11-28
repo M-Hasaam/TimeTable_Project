@@ -13624,7 +13624,7 @@
         },
         {
           "col": 24,
-          "text": "IICT Lab (AI-B)",
+          "text": "IICT Lab (AI-B)Cancelled",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -35258,9 +35258,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (SE-A, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 21,
             "left": 24,
@@ -35282,9 +35282,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (SE-B, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 21,
             "left": 29,
@@ -38059,9 +38059,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CS-A) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 34,
             "left": 19,
@@ -52500,9 +52500,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "COAL (CS-C) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 31,
             "left": 24,
@@ -56209,9 +56209,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Automata (CS-B) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 48,
             "left": 14,
@@ -60582,9 +60582,9 @@
         },
         {
           "col": 24,
-          "text": "PF Lab (CS-F) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 73,
             "left": 24,
@@ -68126,7 +68126,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -68150,7 +68150,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -68174,7 +68174,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {

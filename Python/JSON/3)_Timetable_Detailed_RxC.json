@@ -14737,7 +14737,7 @@
         },
         {
           "col": 24,
-          "text": "IICT Lab (AI-B)",
+          "text": "IICT Lab (AI-B)Cancelled",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -38146,16 +38146,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (SE-A, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 21,
             "left": 24,
             "bottom": 21,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -38172,16 +38172,16 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS (SE-B, 22) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 21,
             "left": 29,
             "bottom": 21,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -41175,16 +41175,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CS-A) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 34,
             "left": 19,
             "bottom": 34,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -56800,16 +56800,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "COAL (CS-C) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 31,
             "left": 24,
             "bottom": 31,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -60811,16 +60811,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Automata (CS-B) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 48,
             "left": 14,
             "bottom": 48,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -65542,16 +65542,16 @@
         },
         {
           "col": 24,
-          "text": "PF Lab (CS-F) ReSch",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 73,
             "left": 24,
             "bottom": 73,
             "right": 32
           },
-          "type": "ClassLab"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -73705,7 +73705,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -73714,7 +73714,7 @@
             "bottom": 37,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -73731,7 +73731,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -73740,7 +73740,7 @@
             "bottom": 37,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -73757,7 +73757,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved FCSS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -73766,7 +73766,7 @@
             "bottom": 37,
             "right": 25
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 26,
