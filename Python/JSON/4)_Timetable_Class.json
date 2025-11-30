@@ -977,6 +977,35 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-G) 02:00-03:45 ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 14,
+          "left": 20,
+          "bottom": 14,
+          "right": 27
+        },
+        "row_idx": 13,
+        "col": 20,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "Cy Sec (Def)",
         "bgColor": "#c5e0b3",
         "fgColor": "#c5e0b3",
@@ -3618,6 +3647,31 @@
           }
         ],
         "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (CY-A) ReSch",
+        "bgColor": "#0000ff",
+        "fgColor": "#0000ff",
+        "position": {
+          "top": 37,
+          "left": 14,
+          "bottom": 37,
+          "right": 17
+        },
+        "row_idx": 36,
+        "col": 14,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CY (2025)"
       },
       {
         "sheet": "Monday",

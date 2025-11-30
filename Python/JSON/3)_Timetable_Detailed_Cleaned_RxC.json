@@ -2267,6 +2267,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 20,
+          "text": "Ideology of Pak (CS-G) 02:00-03:45 ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 14,
+            "left": 20,
+            "bottom": 14,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-311",
           "bgColor": "#a5a5a5",
@@ -4419,6 +4432,19 @@
             "left": 9,
             "bottom": 37,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Ideology of Pak (CY-A) ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
+          "position": {
+            "top": 37,
+            "left": 14,
+            "bottom": 37,
+            "right": 17
           },
           "type": "ClassRoom"
         },

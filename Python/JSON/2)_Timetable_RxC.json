@@ -3424,24 +3424,12 @@
         },
         {
           "col": 20,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Ideology of Pak (CS-G) 02:00-03:45 ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 14,
             "left": 20,
-            "bottom": 14,
-            "right": 23
-          }
-        },
-        {
-          "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 14,
-            "left": 24,
             "bottom": 14,
             "right": 27
           }
@@ -8399,9 +8387,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Ideology of Pak (CY-A) ReSch",
+          "bgColor": "#0000ff",
+          "fgColor": "#0000ff",
           "position": {
             "top": 37,
             "left": 14,

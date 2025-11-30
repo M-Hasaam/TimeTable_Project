@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-11-30 06:28:56 UTC",
-    "local_time_pkt": "2025-11-30 11:28:56 AM PKT"
+    "last_updated_utc": "2025-11-30 07:17:21 UTC",
+    "local_time_pkt": "2025-11-30 12:17:21 PM PKT"
   },
   "BS": {
     "AI": {
@@ -17859,6 +17859,42 @@
             {
               "time": {
                 "start": {
+                  "text": "02:00",
+                  "AM_PM": "PM",
+                  "value": 840
+                },
+                "end": {
+                  "text": "03:45",
+                  "AM_PM": "PM",
+                  "value": 945
+                }
+              },
+              "classes": [
+                {
+                  "name": "Ideology of Pak",
+                  "type": "Class",
+                  "location": "C-308",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Ideology of Pak (CS-G) 02:00-03:45 ReSch",
+                    "CourseBatch": "BS CS (2025)",
+                    "RoomName": "C-308",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:00-03:45",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
                   "text": "08:30",
                   "AM_PM": "AM",
                   "value": 510
@@ -22839,6 +22875,44 @@
       },
       "2025": {
         "A": {
+          "Monday": [
+            {
+              "time": {
+                "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "Ideology of Pak",
+                  "type": "Class",
+                  "location": "D-314",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Ideology of Pak (CY-A) ReSch",
+                    "CourseBatch": "BS CY (2025)",
+                    "RoomName": "D-314",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
           "Tuesday": [
             {
               "time": {
