@@ -5316,7 +5316,7 @@
         },
         "row_idx": 52,
         "col": 4,
-        "RoomName": "D-502",
+        "RoomName": "،",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -5341,7 +5341,7 @@
         },
         "row_idx": 52,
         "col": 9,
-        "RoomName": "D-502",
+        "RoomName": "،",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -5351,6 +5351,31 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Comp Net (CS-B)ReSch",
+        "bgColor": "#c39401",
+        "fgColor": "#c39401",
+        "position": {
+          "top": 53,
+          "left": 14,
+          "bottom": 53,
+          "right": 17
+        },
+        "row_idx": 52,
+        "col": 14,
+        "RoomName": "،",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2023)"
       },
       {
         "sheet": "Monday",

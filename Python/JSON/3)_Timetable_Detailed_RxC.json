@@ -12803,7 +12803,7 @@
         },
         {
           "col": 2,
-          "text": "D-502",
+          "text": "،",
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
@@ -12881,16 +12881,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net (CS-B)ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 53,
             "left": 14,
             "bottom": 53,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
