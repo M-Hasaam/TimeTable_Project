@@ -2730,6 +2730,54 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 4,
+          "bottom": 18,
+          "right": 7
+        },
+        "row_idx": 17,
+        "col": 4,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "PF (DS-A)",
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
@@ -10909,7 +10957,7 @@
         },
         "row_idx": 52,
         "col": 4,
-        "RoomName": "،",
+        "RoomName": "D-502",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10957,7 +11005,7 @@
         },
         "row_idx": 52,
         "col": 9,
-        "RoomName": "،",
+        "RoomName": "D-502",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -11005,7 +11053,7 @@
         },
         "row_idx": 52,
         "col": 14,
-        "RoomName": "،",
+        "RoomName": "D-502",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -11039,6 +11087,58 @@
           "degree": "BS",
           "course": "CS",
           "batch": "2023",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Cy Sec (CY-B) ReSch",
+        "bgColor": "#073763",
+        "fgColor": "#073763",
+        "position": {
+          "top": 53,
+          "left": 19,
+          "bottom": 53,
+          "right": 22
+        },
+        "row_idx": 52,
+        "col": 19,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2024)",
+        "ParsedSubject": {
+          "subject": "Cy Sec",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2024",
           "is_elective": false,
           "is_repeat": false
         }

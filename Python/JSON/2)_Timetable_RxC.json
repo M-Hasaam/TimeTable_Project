@@ -4212,7 +4212,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11839,7 +11839,7 @@
         },
         {
           "col": 2,
-          "text": "،",
+          "text": "D-502",
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
@@ -11935,9 +11935,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Cy Sec (CY-B) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 53,
             "left": 19,

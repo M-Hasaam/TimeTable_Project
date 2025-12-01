@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-01 01:51:40 UTC",
-    "local_time_pkt": "2025-12-01 06:51:40 AM PKT"
+    "last_updated_utc": "2025-12-01 03:50:46 UTC",
+    "local_time_pkt": "2025-12-01 08:50:46 AM PKT"
   },
   "BS": {
     "AI": {
@@ -9533,7 +9533,7 @@
                 {
                   "name": "Comp Net",
                   "type": "Class",
-                  "location": "،",
+                  "location": "D-502",
                   "sub_Section": null,
                   "info": [
                     "ReSchedule"
@@ -9541,7 +9541,7 @@
                   "detailed": {
                     "Text": "Comp Net (CS-B)ReSch",
                     "CourseBatch": "BS CS (2023)",
-                    "RoomName": "،",
+                    "RoomName": "D-502",
                     "TimeIntervals": [
                       {
                         "text": "11:30-12:50",
@@ -22554,6 +22554,42 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "01:00",
+                  "AM_PM": "PM",
+                  "value": 780
+                },
+                "end": {
+                  "text": "02:20",
+                  "AM_PM": "PM",
+                  "value": 860
+                }
+              },
+              "classes": [
+                {
+                  "name": "Cy Sec",
+                  "type": "Class",
+                  "location": "D-502",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Cy Sec (CY-B) ReSch",
+                    "CourseBatch": "BS CY (2024)",
+                    "RoomName": "D-502",
+                    "TimeIntervals": [
+                      {
+                        "text": "01:00-02:20",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -43932,13 +43968,13 @@
                   {
                     "name": "FYP Session",
                     "type": "Class",
-                    "location": "،",
+                    "location": "D-502",
                     "sub_Section": null,
                     "info": [],
                     "detailed": {
                       "Text": "FYP Session",
                       "CourseBatch": "",
-                      "RoomName": "،",
+                      "RoomName": "D-502",
                       "TimeIntervals": [
                         {
                           "text": "08:30-09:50",
@@ -43966,13 +44002,13 @@
                   {
                     "name": "FYP Session",
                     "type": "Class",
-                    "location": "،",
+                    "location": "D-502",
                     "sub_Section": null,
                     "info": [],
                     "detailed": {
                       "Text": "FYP Session",
                       "CourseBatch": "",
-                      "RoomName": "،",
+                      "RoomName": "D-502",
                       "TimeIntervals": [
                         {
                           "text": "10:00-11:20",
@@ -45576,6 +45612,42 @@
       "Reserved": {
         "null": {
           "null": {
+            "Monday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "C-401",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "C-401",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ],
             "Wednesday": [
               {
                 "time": {
