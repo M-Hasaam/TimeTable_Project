@@ -8435,7 +8435,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for dr. Tajwar",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -18218,7 +18218,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved by Mr. Junaid Ali",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -20774,9 +20774,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 26,
             "left": 19,
@@ -25797,7 +25797,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved by Mr. Junaid Ali",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -52733,9 +52733,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 32,
             "left": 19,

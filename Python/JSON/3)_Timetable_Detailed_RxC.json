@@ -9122,7 +9122,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for dr. Tajwar",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -9131,7 +9131,7 @@
             "bottom": 37,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -19710,7 +19710,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved by Mr. Junaid Ali",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -19719,7 +19719,7 @@
             "bottom": 14,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -22474,16 +22474,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 26,
             "left": 19,
             "bottom": 26,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -27906,7 +27906,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved by Mr. Junaid Ali",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -27915,7 +27915,7 @@
             "bottom": 49,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -57052,16 +57052,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 32,
             "left": 19,
             "bottom": 32,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,

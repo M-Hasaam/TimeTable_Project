@@ -3826,6 +3826,31 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "Reserved for dr. Tajwar",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 37,
+          "left": 24,
+          "bottom": 37,
+          "right": 27
+        },
+        "row_idx": 36,
+        "col": 24,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "Algo (CS-A)",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
@@ -8443,6 +8468,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Reserved by Mr. Junaid Ali",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 29,
+          "bottom": 14,
+          "right": 32
+        },
+        "row_idx": 13,
+        "col": 29,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "PF (AI-A)",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
@@ -9688,6 +9738,31 @@
           }
         ],
         "CourseBatch": "BS SE (2023)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PPIT (CS-B)ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 26,
+          "left": 19,
+          "bottom": 26,
+          "right": 22
+        },
+        "row_idx": 25,
+        "col": 19,
+        "RoomName": "C-409",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
       },
       {
         "sheet": "Tuesday",
@@ -12725,6 +12800,31 @@
           }
         ],
         "CourseBatch": "BS DS (2024)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Junaid Ali",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 49,
+          "left": 14,
+          "bottom": 49,
+          "right": 17
+        },
+        "row_idx": 48,
+        "col": 14,
+        "RoomName": "D-414",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -25985,6 +26085,31 @@
           }
         ],
         "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "PPIT (CS-B)ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 32,
+          "left": 19,
+          "bottom": 32,
+          "right": 22
+        },
+        "row_idx": 31,
+        "col": 19,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
       },
       {
         "sheet": "Thursday",

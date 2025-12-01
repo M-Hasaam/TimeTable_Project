@@ -4525,6 +4525,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for dr. Tajwar",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 37,
+            "left": 24,
+            "bottom": 37,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -9039,6 +9052,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 29,
+          "text": "Reserved by Mr. Junaid Ali",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 14,
+            "left": 29,
+            "bottom": 14,
+            "right": 32
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-311",
           "bgColor": "#a5a5a5",
@@ -10122,6 +10148,19 @@
             "left": 14,
             "bottom": 26,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 26,
+            "left": 19,
+            "bottom": 26,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -12408,6 +12447,19 @@
             "left": 9,
             "bottom": 49,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved by Mr. Junaid Ali",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 14,
+            "bottom": 49,
+            "right": 17
           },
           "type": "ClassRoom"
         },
@@ -24683,6 +24735,19 @@
             "left": 14,
             "bottom": 32,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PPIT (CS-B)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 32,
+            "left": 19,
+            "bottom": 32,
+            "right": 22
           },
           "type": "ClassRoom"
         },
