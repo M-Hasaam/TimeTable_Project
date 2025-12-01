@@ -14391,7 +14391,7 @@
         },
         {
           "col": 24,
-          "text": "Data St Lab (CS-B)",
+          "text": "Data St Lab (CS-B)Cancelled",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -16739,6 +16739,19 @@
             "left": 4,
             "bottom": 18,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Ideology of Pak (CS-C)ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 18,
+            "left": 19,
+            "bottom": 18,
+            "right": 22
           },
           "type": "ClassRoom"
         },

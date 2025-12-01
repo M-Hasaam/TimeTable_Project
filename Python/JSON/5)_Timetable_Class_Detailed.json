@@ -30692,7 +30692,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassLab",
-        "text": "Data St Lab (CS-B)",
+        "text": "Data St Lab (CS-B)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -30729,7 +30729,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -34904,6 +34904,58 @@
         "ParsedCourseBatch": {
           "degree": "BS",
           "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-C)ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 18,
+          "left": 19,
+          "bottom": 18,
+          "right": 22
+        },
+        "row_idx": 17,
+        "col": 19,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Ideology of Pak",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "C"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
           "batch": "2025",
           "is_elective": false,
           "is_repeat": false

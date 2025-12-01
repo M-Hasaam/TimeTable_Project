@@ -15087,7 +15087,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassLab",
-        "text": "Data St Lab (CS-B)",
+        "text": "Data St Lab (CS-B)Cancelled",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -17249,6 +17249,31 @@
           }
         ],
         "CourseBatch": "BS AI (2025)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-C)ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 18,
+          "left": 19,
+          "bottom": 18,
+          "right": 22
+        },
+        "row_idx": 17,
+        "col": 19,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Wednesday",

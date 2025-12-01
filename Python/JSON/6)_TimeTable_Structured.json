@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-01 11:18:03 UTC",
-    "local_time_pkt": "2025-12-01 04:18:03 PM PKT"
+    "last_updated_utc": "2025-12-01 12:41:44 UTC",
+    "local_time_pkt": "2025-12-01 05:41:44 PM PKT"
   },
   "BS": {
     "AI": {
@@ -12305,9 +12305,11 @@
                   "type": "Lab",
                   "location": "C-Rawal 4",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "Data St Lab (CS-B)",
+                    "Text": "Data St Lab (CS-B)Cancelled",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "C-Rawal 4",
                     "TimeIntervals": [
@@ -16278,6 +16280,42 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "01:00",
+                  "AM_PM": "PM",
+                  "value": 780
+                },
+                "end": {
+                  "text": "02:20",
+                  "AM_PM": "PM",
+                  "value": 860
+                }
+              },
+              "classes": [
+                {
+                  "name": "Ideology of Pak",
+                  "type": "Class",
+                  "location": "C-401",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Ideology of Pak (CS-C)ReSch",
+                    "CourseBatch": "BS CS (2025)",
+                    "RoomName": "C-401",
+                    "TimeIntervals": [
+                      {
+                        "text": "01:00-02:20",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
