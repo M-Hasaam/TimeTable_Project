@@ -1964,7 +1964,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Psychology (SE-C) 02:30-04:15",
+        "text": "Psychology (SE-C) 02:30-04:15 Extended till 05:15",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -5530,6 +5530,56 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
+        "text": "FAIS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 24,
+          "bottom": 53,
+          "right": 27
+        },
+        "row_idx": 52,
+        "col": 24,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "FAIS",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 53,
+          "left": 29,
+          "bottom": 53,
+          "right": 32
+        },
+        "row_idx": 52,
+        "col": 29,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
         "text": "Sec S/w Design (CY-A)",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
@@ -5673,6 +5723,31 @@
           {
             "text": "10:00-11:20",
             "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 55,
+          "left": 19,
+          "bottom": 55,
+          "right": 22
+        },
+        "row_idx": 54,
+        "col": 19,
+        "RoomName": "D-504",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
           }
         ],
         "CourseBatch": null
@@ -7636,7 +7711,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-F) 02:30-04:15",
+        "text": "Ideology of Pak (CS-F) 02:30-04:15Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -8722,6 +8797,35 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-D) 02:30-04:15 ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 16,
+          "left": 24,
+          "bottom": 16,
+          "right": 29
+        },
+        "row_idx": 15,
+        "col": 24,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          },
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Tutorial (25)",
         "bgColor": "#b7b7b7",
         "fgColor": "#b7b7b7",
@@ -8872,6 +8976,31 @@
           }
         ],
         "CourseBatch": "BS DS (2025)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (CS-F) ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Tuesday",
@@ -9663,6 +9792,31 @@
           }
         ],
         "CourseBatch": "BS SE (2023)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "NLP (CS-A, B, G-2)  ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 25,
+          "left": 24,
+          "bottom": 25,
+          "right": 27
+        },
+        "row_idx": 24,
+        "col": 24,
+        "RoomName": "C-408",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
       },
       {
         "sheet": "Tuesday",
@@ -23275,7 +23429,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-G) 02:30-04:15",
+        "text": "Ideology of Pak (CS-G) 02:30-04:15Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -23404,7 +23558,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CS-D) 11:30-01:15",
+        "text": "Ideology of Pak (CS-D) 11:30-01:15Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -31257,7 +31411,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CY-A) 09:00-10:45",
+        "text": "Ideology of Pak (CY-A) 09:00-10:45Cancelled",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
         "position": {

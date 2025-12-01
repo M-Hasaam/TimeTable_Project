@@ -3101,7 +3101,7 @@
         },
         {
           "col": 24,
-          "text": "Psychology (SE-C) 02:30-04:15",
+          "text": "Psychology (SE-C) 02:30-04:15 Extended till 05:15",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -5905,6 +5905,32 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "FAIS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 24,
+            "bottom": 53,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "FAIS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 29,
+            "bottom": 53,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -6043,6 +6069,19 @@
             "left": 9,
             "bottom": 55,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 55,
+            "left": 19,
+            "bottom": 55,
+            "right": 22
           },
           "type": "ClassRoom"
         }
@@ -8417,7 +8456,7 @@
         },
         {
           "col": 24,
-          "text": "Ideology of Pak (CS-F) 02:30-04:15",
+          "text": "Ideology of Pak (CS-F) 02:30-04:15Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -9270,6 +9309,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Ideology of Pak (CS-D) 02:30-04:15 ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 16,
+            "left": 24,
+            "bottom": 16,
+            "right": 29
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-313",
           "bgColor": "#a5a5a5",
@@ -9432,6 +9484,19 @@
             "left": 6,
             "bottom": 18,
             "right": 11
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Ideology of Pak (CS-F) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 18,
+            "left": 14,
+            "bottom": 18,
+            "right": 17
           },
           "type": "ClassRoom"
         },
@@ -10078,6 +10143,19 @@
             "left": 19,
             "bottom": 25,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "NLP (CS-A, B, G-2)  ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 25,
+            "left": 24,
+            "bottom": 25,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -22454,7 +22532,7 @@
         },
         {
           "col": 24,
-          "text": "Ideology of Pak (CS-G) 02:30-04:15",
+          "text": "Ideology of Pak (CS-G) 02:30-04:15Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -22563,7 +22641,7 @@
         },
         {
           "col": 14,
-          "text": "Ideology of Pak (CS-D) 11:30-01:15",
+          "text": "Ideology of Pak (CS-D) 11:30-01:15Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -29636,7 +29714,7 @@
         },
         {
           "col": 6,
-          "text": "Ideology of Pak (CY-A) 09:00-10:45",
+          "text": "Ideology of Pak (CY-A) 09:00-10:45Cancelled",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
