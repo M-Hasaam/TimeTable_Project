@@ -4898,7 +4898,7 @@
         },
         {
           "col": 24,
-          "text": "Intro to SE (SE-A)",
+          "text": "Intro to SE (SE-A)Cancelled",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -4924,7 +4924,7 @@
         },
         {
           "col": 29,
-          "text": "Intro to SE (SE-B)",
+          "text": "Intro to SE (SE-B)Cancelled",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -12933,7 +12933,7 @@
         },
         {
           "col": 24,
-          "text": "FAIS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -12942,7 +12942,7 @@
             "bottom": 53,
             "right": 27
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 28,
@@ -12959,7 +12959,7 @@
         },
         {
           "col": 29,
-          "text": "FAIS",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -12968,7 +12968,7 @@
             "bottom": 53,
             "right": 32
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -20523,42 +20523,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 4,
-            "bottom": 18,
-            "right": 5
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 6,
-          "text": "Islamic (DS-B) 09:00-10:45",
+          "text": "Start from 08:30 Islamic (DS-B) 09:00-10:45 Extended till 11:20",
           "bgColor": "#7f4cff",
           "fgColor": "#7f4cff",
           "position": {
             "top": 18,
-            "left": 6,
-            "bottom": 18,
-            "right": 11
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 12,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 12,
+            "left": 4,
             "bottom": 18,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -20627,42 +20601,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Islamic (AI-A) 02:30-04:15ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
           "position": {
             "top": 18,
             "left": 24,
             "bottom": 18,
-            "right": 27
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 28,
-            "bottom": 18,
-            "right": 28
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 29,
-            "bottom": 18,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -26511,16 +26459,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-A)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 43,
             "left": 24,
             "bottom": 43,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -26537,16 +26485,16 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-B)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 43,
             "left": 29,
             "bottom": 43,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -28823,16 +28771,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CY-B) ReSch",
+          "bgColor": "#073763",
+          "fgColor": "#073763",
           "position": {
             "top": 53,
             "left": 9,
             "bottom": 53,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -28901,7 +28849,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "FAIS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -28910,7 +28858,7 @@
             "bottom": 53,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -28927,7 +28875,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "FAIS",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -28936,7 +28884,7 @@
             "bottom": 53,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -31996,16 +31944,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net Lab (CS-F) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 68,
             "left": 14,
             "bottom": 68,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 23,
@@ -32806,16 +32754,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net Lab (CS-G) ReSch",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 74,
             "left": 4,
             "bottom": 74,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 13,
@@ -37338,7 +37286,7 @@
         },
         {
           "col": 4,
-          "text": "Islamic (AI-B) 09:00-10:45",
+          "text": "Start from 08:30 Islamic (AI-B) 09:00-10:45 Extended till 11:20",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -39780,16 +39728,55 @@
         },
         {
           "col": 19,
-          "text": "LA (CY-B) ReSch",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 28,
             "left": 19,
             "bottom": 28,
+            "right": 19
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 20,
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 28,
+            "left": 20,
+            "bottom": 28,
+            "right": 20
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 21,
+          "text": "",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 28,
+            "left": 21,
+            "bottom": 28,
+            "right": 21
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 22,
+          "text": "",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 28,
+            "left": 22,
+            "bottom": 28,
             "right": 22
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 23,
@@ -43978,16 +43965,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "DAV (DS-C)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 46,
             "left": 4,
             "bottom": 46,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -68092,16 +68079,16 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Intro to SE (SE-A)  ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 9,
             "left": 22,
             "bottom": 9,
             "right": 25
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 26,
@@ -68118,16 +68105,16 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Intro to SE (SE-B) ReSch",
+          "bgColor": "#85200c",
+          "fgColor": "#85200c",
           "position": {
             "top": 9,
             "left": 27,
             "bottom": 9,
             "right": 30
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 31,
@@ -74322,16 +74309,16 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Net Lab (DS-B) ReSch",
+          "bgColor": "#b4a7d6",
+          "fgColor": "#b4a7d6",
           "position": {
             "top": 43,
             "left": 22,
             "bottom": 43,
             "right": 30
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 31,
