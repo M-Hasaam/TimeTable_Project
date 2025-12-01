@@ -9481,14 +9481,27 @@
         },
         {
           "col": 24,
-          "text": "Ideology of Pak (SE-B) 02:30-04:15",
+          "text": "Ideology of Pak (SE-B) 02:30-04:15Extended till 05:15",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
             "top": 19,
             "left": 24,
             "bottom": 19,
-            "right": 29
+            "right": 30
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 31,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 19,
+            "left": 31,
+            "bottom": 19,
+            "right": 32
           },
           "type": "ClassRoom"
         },
@@ -9834,6 +9847,19 @@
             "left": 14,
             "bottom": 23,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Ideology of Pak (SE-D) ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 23,
+            "left": 19,
+            "bottom": 23,
+            "right": 22
           },
           "type": "ClassRoom"
         }
@@ -16314,19 +16340,6 @@
           "type": "ClassRoom"
         },
         {
-          "col": 14,
-          "text": "Func Eng (AI-A) 11:30-01:15",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
-          "position": {
-            "top": 18,
-            "left": 14,
-            "bottom": 18,
-            "right": 19
-          },
-          "type": "ClassRoom"
-        },
-        {
           "col": 26,
           "text": "Ideology of Pak (AI-A) 03:00-04:45",
           "bgColor": "#00f600",
@@ -16803,6 +16816,19 @@
             "left": 14,
             "bottom": 23,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "LA (CS-F) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 23,
+            "left": 19,
+            "bottom": 23,
+            "right": 22
           },
           "type": "ClassRoom"
         }
@@ -20149,6 +20175,19 @@
             "right": 12
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Func Eng (AI-A) 11:30-01:15",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 60,
+            "left": 14,
+            "bottom": 60,
+            "right": 20
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -22973,19 +23012,6 @@
             "left": 9,
             "bottom": 15,
             "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 14,
-          "text": "Func Eng (DS-A) 11:30-01:15",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
-          "position": {
-            "top": 15,
-            "left": 14,
-            "bottom": 15,
-            "right": 19
           },
           "type": "ClassRoom"
         },
@@ -27141,6 +27167,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 14,
+          "text": "Func Eng (DS-A) 11:30-01:15",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 60,
+            "left": 14,
+            "bottom": 60,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 19,
           "text": "SMD (CS-B)",
           "bgColor": "#c39401",
@@ -31161,6 +31200,19 @@
             "left": 4,
             "bottom": 41,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Data St Lab (DS-B) ReSch",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
+          "position": {
+            "top": 41,
+            "left": 22,
+            "bottom": 41,
+            "right": 30
           },
           "type": "ClassLab"
         }

@@ -17964,14 +17964,14 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (SE-B) 02:30-04:15",
+        "text": "Ideology of Pak (SE-B) 02:30-04:15Extended till 05:15",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
           "top": 19,
           "left": 24,
           "bottom": 19,
-          "right": 29
+          "right": 30
         },
         "row_idx": 18,
         "col": 24,
@@ -18013,6 +18013,54 @@
           "degree": "BS",
           "course": "SE",
           "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 31,
+          "bottom": 19,
+          "right": 32
+        },
+        "row_idx": 18,
+        "col": 31,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
           "is_elective": false,
           "is_repeat": false
         }
@@ -18857,6 +18905,58 @@
           "degree": "BS",
           "course": "SE",
           "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Ideology of Pak (SE-D) ReSch",
+        "bgColor": "#e62c06",
+        "fgColor": "#e62c06",
+        "position": {
+          "top": 23,
+          "left": 19,
+          "bottom": 23,
+          "right": 22
+        },
+        "row_idx": 22,
+        "col": 19,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS SE (2025)",
+        "ParsedSubject": {
+          "subject": "Ideology of Pak",
+          "course": [
+            "SE"
+          ],
+          "section": [
+            "D"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "SE",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }
@@ -33252,62 +33352,6 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Func Eng (AI-A) 11:30-01:15",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
-        "position": {
-          "top": 18,
-          "left": 14,
-          "bottom": 18,
-          "right": 19
-        },
-        "row_idx": 17,
-        "col": 14,
-        "RoomName": "C-401",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS AI (2025)",
-        "ParsedSubject": {
-          "subject": "Func Eng",
-          "course": [
-            "AI"
-          ],
-          "section": [
-            "A"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": "11:30-01:15",
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": "AM"
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "AI",
-          "batch": "2025",
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
         "text": "Ideology of Pak (AI-A) 03:00-04:45",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
@@ -34496,6 +34540,58 @@
         "ParsedCourseBatch": {
           "degree": "BS",
           "course": "SE",
+          "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "LA (CS-F) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 23,
+          "left": 19,
+          "bottom": 23,
+          "right": 22
+        },
+        "row_idx": 22,
+        "col": 19,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)",
+        "ParsedSubject": {
+          "subject": "LA",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "F"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
           "batch": "2024",
           "is_elective": false,
           "is_repeat": false
@@ -43233,6 +43329,62 @@
       },
       {
         "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Func Eng (AI-A) 11:30-01:15",
+        "bgColor": "#00f600",
+        "fgColor": "#00f600",
+        "position": {
+          "top": 60,
+          "left": 14,
+          "bottom": 60,
+          "right": 20
+        },
+        "row_idx": 59,
+        "col": 14,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          },
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS AI (2025)",
+        "ParsedSubject": {
+          "subject": "Func Eng",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": "11:30-01:15",
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": "AM"
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "AI",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
         "type": "ClassLab",
         "text": "PF Lab (CS-E)",
         "bgColor": "#ffb740",
@@ -48236,62 +48388,6 @@
         "ParsedCourseBatch": {
           "degree": "BS",
           "course": "AI",
-          "batch": "2025",
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "Func Eng (DS-A) 11:30-01:15",
-        "bgColor": "#7f4cff",
-        "fgColor": "#7f4cff",
-        "position": {
-          "top": 15,
-          "left": 14,
-          "bottom": 15,
-          "right": 19
-        },
-        "row_idx": 14,
-        "col": 14,
-        "RoomName": "C-309",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          },
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS DS (2025)",
-        "ParsedSubject": {
-          "subject": "Func Eng",
-          "course": [
-            "DS"
-          ],
-          "section": [
-            "A"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": "11:30-01:15",
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": "AM"
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "DS",
           "batch": "2025",
           "is_elective": false,
           "is_repeat": false
@@ -59011,6 +59107,58 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "Func Eng (DS-A) 11:30-01:15",
+        "bgColor": "#7f4cff",
+        "fgColor": "#7f4cff",
+        "position": {
+          "top": 60,
+          "left": 14,
+          "bottom": 60,
+          "right": 17
+        },
+        "row_idx": 59,
+        "col": 14,
+        "RoomName": "C-110",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS DS (2025)",
+        "ParsedSubject": {
+          "subject": "Func Eng",
+          "course": [
+            "DS"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": "11:30-01:15",
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": "AM"
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "DS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "SMD (CS-B)",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
@@ -65255,6 +65403,58 @@
           "batch": null,
           "is_elective": false,
           "is_repeat": true
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Data St Lab (DS-B) ReSch",
+        "bgColor": "#351c75",
+        "fgColor": "#351c75",
+        "position": {
+          "top": 41,
+          "left": 22,
+          "bottom": 41,
+          "right": 30
+        },
+        "row_idx": 40,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "C-Rawal 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS DS (2024)",
+        "ParsedSubject": {
+          "subject": "Data St Lab",
+          "course": [
+            "DS"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "DS",
+          "batch": "2024",
+          "is_elective": false,
+          "is_repeat": false
         }
       },
       {
