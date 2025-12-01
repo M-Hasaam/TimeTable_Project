@@ -65613,9 +65613,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OOP (CS-B) ReSch",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 24,
             "left": 14,

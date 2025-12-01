@@ -33205,6 +33205,31 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "OOP (CS-B) ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 24,
+          "left": 14,
+          "bottom": 24,
+          "right": 17
+        },
+        "row_idx": 23,
+        "col": 14,
+        "RoomName": "D-306",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Reserved for CY FEST",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
