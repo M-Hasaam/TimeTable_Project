@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-02 06:31:53 UTC",
-    "local_time_pkt": "2025-12-02 11:31:53 AM PKT"
+    "last_updated_utc": "2025-12-02 07:21:20 UTC",
+    "local_time_pkt": "2025-12-02 12:21:20 PM PKT"
   },
   "BS": {
     "AI": {
@@ -5718,6 +5718,42 @@
                       {
                         "text": "10:00-11:20",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "01:00",
+                  "AM_PM": "PM",
+                  "value": 780
+                },
+                "end": {
+                  "text": "02:20",
+                  "AM_PM": "PM",
+                  "value": 860
+                }
+              },
+              "classes": [
+                {
+                  "name": "Fund of SPM",
+                  "type": "Class",
+                  "location": "D-314",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Fund of SPM (CS-A, G-1)ReSch",
+                    "CourseBatch": "BS CS (2022)",
+                    "RoomName": "D-314",
+                    "TimeIntervals": [
+                      {
+                        "text": "01:00-02:20",
+                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -21460,6 +21496,44 @@
                 }
               ]
             }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "OS Lab",
+                  "type": "Lab",
+                  "location": "A-Karakoram 3",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "OS Lab (CY-A) ReSch",
+                    "CourseBatch": "BS CY (2023)",
+                    "RoomName": "A-Karakoram 3",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
           ]
         },
         "B": {
@@ -27525,6 +27599,42 @@
             {
               "time": {
                 "start": {
+                  "text": "01:00",
+                  "AM_PM": "PM",
+                  "value": 780
+                },
+                "end": {
+                  "text": "02:00",
+                  "AM_PM": "PM",
+                  "value": 840
+                }
+              },
+              "classes": [
+                {
+                  "name": "LA",
+                  "type": "Class",
+                  "location": "D-301",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "LA (DS-A) ReSch 01:00-02:00",
+                    "CourseBatch": "BS DS (2024)",
+                    "RoomName": "D-301",
+                    "TimeIntervals": [
+                      {
+                        "text": "01:00-02:00",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
                   "text": "09:30",
                   "AM_PM": "AM",
                   "value": 570
@@ -28621,13 +28731,13 @@
               },
               "classes": [
                 {
-                  "name": "Islamic",
+                  "name": "Start from 01:30 Islamic",
                   "type": "Class",
                   "location": "C-309",
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Islamic (DS-A) 02:00-03:45",
+                    "Text": "Start from 01:30 Islamic (DS-A) 02:00-03:45 extended till 04:30",
                     "CourseBatch": "BS DS (2025)",
                     "RoomName": "C-309",
                     "TimeIntervals": [
@@ -29093,6 +29203,42 @@
                     "TimeIntervals": [
                       {
                         "text": "10:00-11:20",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "Islamic",
+                  "type": "Class",
+                  "location": "C-311",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Islamic (DS-B) ReSch",
+                    "CourseBatch": "BS DS (2025)",
+                    "RoomName": "C-311",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
                         "AM_PM": "AM"
                       }
                     ]
@@ -37730,9 +37876,11 @@
                     "type": "Lab",
                     "location": "C-GPU Lab",
                     "sub_Section": null,
-                    "info": [],
+                    "info": [
+                      "Cancelled"
+                    ],
                     "detailed": {
-                      "Text": "ML Lab (AI, 22)",
+                      "Text": "ML Lab (AI, 22)Cancelled",
                       "CourseBatch": "Repeat Courses",
                       "RoomName": "C-GPU Lab",
                       "TimeIntervals": [
@@ -47780,6 +47928,116 @@
                       "TimeIntervals": [
                         {
                           "text": "03:55-05:15",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserved for Dr Hina Ayaz": {
+        "null": {
+          "null": {
+            "Friday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "10:00",
+                    "AM_PM": "AM",
+                    "value": 600
+                  },
+                  "end": {
+                    "text": "11:20",
+                    "AM_PM": "AM",
+                    "value": 680
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr Hina Ayaz",
+                    "type": "Class",
+                    "location": "D-313",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr Hina Ayaz",
+                      "CourseBatch": "",
+                      "RoomName": "D-313",
+                      "TimeIntervals": [
+                        {
+                          "text": "10:00-11:20",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "11:30",
+                    "AM_PM": "AM",
+                    "value": 690
+                  },
+                  "end": {
+                    "text": "12:50",
+                    "AM_PM": "PM",
+                    "value": 770
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr Hina Ayaz",
+                    "type": "Class",
+                    "location": "D-313",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr Hina Ayaz",
+                      "CourseBatch": "",
+                      "RoomName": "D-313",
+                      "TimeIntervals": [
+                        {
+                          "text": "11:30-12:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr Hina Ayaz",
+                    "type": "Class",
+                    "location": "D-313",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr Hina Ayaz",
+                      "CourseBatch": "",
+                      "RoomName": "D-313",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
                           "AM_PM": "PM"
                         }
                       ]

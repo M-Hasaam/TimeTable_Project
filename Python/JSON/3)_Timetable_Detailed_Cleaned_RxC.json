@@ -14409,7 +14409,7 @@
         },
         {
           "col": 24,
-          "text": "ML Lab (AI, 22)",
+          "text": "ML Lab (AI, 22)Cancelled",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -16608,6 +16608,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 14,
+          "text": "Islamic (DS-B) ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
+          "position": {
+            "top": 17,
+            "left": 14,
+            "bottom": 17,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 19,
           "text": "Prob & Stats (SE-C)",
           "bgColor": "#85200c",
@@ -17621,6 +17634,19 @@
             "left": 14,
             "bottom": 28,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "LA (DS-A) ReSch 01:00-02:00",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
+          "position": {
+            "top": 28,
+            "left": 19,
+            "bottom": 28,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -23432,13 +23458,13 @@
           "type": "ClassRoom"
         },
         {
-          "col": 22,
-          "text": "Islamic (DS-A) 02:00-03:45",
+          "col": 19,
+          "text": "Start from 01:30 Islamic (DS-A) 02:00-03:45 extended till 04:30",
           "bgColor": "#7f4cff",
           "fgColor": "#7f4cff",
           "position": {
             "top": 15,
-            "left": 22,
+            "left": 19,
             "bottom": 15,
             "right": 27
           },
@@ -25579,6 +25605,19 @@
             "left": 14,
             "bottom": 37,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Fund of SPM (CS-A, G-1)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
+          "position": {
+            "top": 37,
+            "left": 19,
+            "bottom": 37,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -31221,6 +31260,45 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Dr Hina Ayaz",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 9,
+            "bottom": 27,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Dr Hina Ayaz",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 14,
+            "bottom": 27,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for Dr Hina Ayaz",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 22,
+            "bottom": 27,
+            "right": 25
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -33551,6 +33629,19 @@
             "left": 4,
             "bottom": 64,
             "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "OS Lab (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 64,
+            "left": 22,
+            "bottom": 64,
+            "right": 30
           },
           "type": "ClassLab"
         }

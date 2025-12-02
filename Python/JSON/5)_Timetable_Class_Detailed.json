@@ -30636,7 +30636,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassLab",
-        "text": "ML Lab (AI, 22)",
+        "text": "ML Lab (AI, 22)Cancelled",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -30671,7 +30671,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -34544,6 +34544,58 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Islamic (DS-B) ReSch",
+        "bgColor": "#7f4cff",
+        "fgColor": "#7f4cff",
+        "position": {
+          "top": 17,
+          "left": 14,
+          "bottom": 17,
+          "right": 17
+        },
+        "row_idx": 16,
+        "col": 14,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS DS (2025)",
+        "ParsedSubject": {
+          "subject": "Islamic",
+          "course": [
+            "DS"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "DS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Prob & Stats (SE-C)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -37063,6 +37115,58 @@
           "degree": "BS",
           "course": "SE",
           "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "LA (DS-A) ReSch 01:00-02:00",
+        "bgColor": "#351c75",
+        "fgColor": "#351c75",
+        "position": {
+          "top": 28,
+          "left": 19,
+          "bottom": 28,
+          "right": 22
+        },
+        "row_idx": 27,
+        "col": 19,
+        "RoomName": "D-301",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS DS (2024)",
+        "ParsedSubject": {
+          "subject": "LA",
+          "course": [
+            "DS"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": "01:00-02:00",
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": "PM"
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "DS",
+          "batch": "2024",
           "is_elective": false,
           "is_repeat": false
         }
@@ -50012,17 +50116,17 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "Islamic (DS-A) 02:00-03:45",
+        "text": "Start from 01:30 Islamic (DS-A) 02:00-03:45 extended till 04:30",
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
         "position": {
           "top": 15,
-          "left": 22,
+          "left": 19,
           "bottom": 15,
           "right": 27
         },
         "row_idx": 14,
-        "col": 22,
+        "col": 19,
         "RoomName": "C-309",
         "LabName": null,
         "SectionHeader": "Room",
@@ -50038,7 +50142,7 @@
         ],
         "CourseBatch": "BS DS (2025)",
         "ParsedSubject": {
-          "subject": "Islamic",
+          "subject": "Start from 01:30 Islamic",
           "course": [
             "DS"
           ],
@@ -55601,6 +55705,58 @@
           "subsection": null,
           "time_slot": null,
           "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2022",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Fund of SPM (CS-A, G-1)ReSch",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 37,
+          "left": 19,
+          "bottom": 37,
+          "right": 22
+        },
+        "row_idx": 36,
+        "col": 19,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)",
+        "ParsedSubject": {
+          "subject": "Fund of SPM",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "A, G-1"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
           "isLab": false,
           "isTutorial": false,
           "is_international": false,
@@ -67263,6 +67419,150 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Reserved for Dr Hina Ayaz",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 27,
+          "left": 9,
+          "bottom": 27,
+          "right": 12
+        },
+        "row_idx": 26,
+        "col": 9,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Dr Hina Ayaz",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Dr Hina Ayaz",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 27,
+          "left": 14,
+          "bottom": 27,
+          "right": 17
+        },
+        "row_idx": 26,
+        "col": 14,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Dr Hina Ayaz",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Dr Hina Ayaz",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 27,
+          "left": 22,
+          "bottom": 27,
+          "right": 25
+        },
+        "row_idx": 26,
+        "col": 22,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Dr Hina Ayaz",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "FYP/Thesis Evaluations",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -71584,6 +71884,58 @@
           "degree": null,
           "course": null,
           "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "OS Lab (CY-A) ReSch",
+        "bgColor": "#599dda",
+        "fgColor": "#599dda",
+        "position": {
+          "top": 64,
+          "left": 22,
+          "bottom": 64,
+          "right": 30
+        },
+        "row_idx": 63,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "A-Karakoram 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CY (2023)",
+        "ParsedSubject": {
+          "subject": "OS Lab",
+          "course": [
+            "CY"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CY",
+          "batch": "2023",
           "is_elective": false,
           "is_repeat": false
         }

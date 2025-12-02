@@ -30189,7 +30189,7 @@
         },
         {
           "col": 24,
-          "text": "ML Lab (AI, 22)",
+          "text": "ML Lab (AI, 22)Cancelled",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -34278,9 +34278,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Islamic (DS-B) ReSch",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 17,
             "left": 14,
@@ -36709,9 +36709,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (DS-A) ReSch 01:00-02:00",
+          "bgColor": "#351c75",
+          "fgColor": "#351c75",
           "position": {
             "top": 28,
             "left": 19,
@@ -49000,24 +49000,12 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 15,
-            "left": 19,
-            "bottom": 15,
-            "right": 21
-          }
-        },
-        {
-          "col": 22,
-          "text": "Islamic (DS-A) 02:00-03:45",
+          "text": "Start from 01:30 Islamic (DS-A) 02:00-03:45 extended till 04:30",
           "bgColor": "#7f4cff",
           "fgColor": "#7f4cff",
           "position": {
             "top": 15,
-            "left": 22,
+            "left": 19,
             "bottom": 15,
             "right": 27
           }
@@ -53778,9 +53766,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Fund of SPM (CS-A, G-1)ReSch",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 37,
             "left": 19,
@@ -66180,7 +66168,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Dr Hina Ayaz",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66204,7 +66192,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Dr Hina Ayaz",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -66228,7 +66216,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved for Dr Hina Ayaz",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -72617,9 +72605,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OS Lab (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
           "position": {
             "top": 64,
             "left": 22,
