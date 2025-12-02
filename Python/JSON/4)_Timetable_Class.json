@@ -1131,31 +1131,6 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 15,
-          "left": 24,
-          "bottom": 15,
-          "right": 27
-        },
-        "row_idx": 14,
-        "col": 24,
-        "RoomName": "C-309",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
         "text": "ML for DS (DS)",
         "bgColor": "#bfbfbf",
         "fgColor": "#bfbfbf",
@@ -1281,9 +1256,9 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Tutorial (25)",
+        "bgColor": "#b7b7b7",
+        "fgColor": "#b7b7b7",
         "position": {
           "top": 16,
           "left": 24,
@@ -1381,7 +1356,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Reserved",
+        "text": "Reserved for Dr Rizwan",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -1406,9 +1381,9 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Tutorial (25)",
-        "bgColor": "#b7b7b7",
-        "fgColor": "#b7b7b7",
+        "text": "Reserved for Dr Rizwan",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 17,
           "left": 24,
@@ -1631,7 +1606,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Intro to SE (SE-A)Cancelled",
+        "text": "Intro to SE (SE-A)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -1656,7 +1631,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Intro to SE (SE-B)Cancelled",
+        "text": "Intro to SE (SE-B)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -1964,7 +1939,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Psychology (SE-C) 02:30-04:15 Extended till 05:15",
+        "text": "Psychology (SE-C) 02:30-04:15",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -2751,31 +2726,6 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Reserved",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 29,
-          "left": 29,
-          "bottom": 29,
-          "right": 32
-        },
-        "row_idx": 28,
-        "col": 29,
-        "RoomName": "D-302",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
         "text": "Data St (CS-C)",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
@@ -2826,7 +2776,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "COAL (CS-C)Cancelled",
+        "text": "COAL (CS-C)",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -2876,7 +2826,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "LA (CS-E)Cancelled",
+        "text": "LA (CS-E)",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -3119,31 +3069,6 @@
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS CS (2024)"
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
-        "text": "Discrete (CS-F) ReSch",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
-        "position": {
-          "top": 32,
-          "left": 19,
-          "bottom": 32,
-          "right": 22
-        },
-        "row_idx": 31,
-        "col": 19,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
           }
         ],
         "CourseBatch": "BS CS (2024)"
@@ -3951,7 +3876,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Automata (CS-B)Cancelled",
+        "text": "Automata (CS-B)",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
@@ -4476,7 +4401,7 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Prog for AI (AI-A)Cancelled",
+        "text": "Prog for AI (AI-A)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
         "position": {
@@ -5430,31 +5355,6 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Info Assur (CY-B) ReSch",
-        "bgColor": "#abcceb",
-        "fgColor": "#abcceb",
-        "position": {
-          "top": 52,
-          "left": 29,
-          "bottom": 52,
-          "right": 32
-        },
-        "row_idx": 51,
-        "col": 29,
-        "RoomName": "D-501",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CY (2022)"
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
         "text": "FYP Session",
         "bgColor": "#a5a5a5",
         "fgColor": "#a5a5a5",
@@ -5501,31 +5401,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
-        "text": "Cy Sec (CY-B) ReSch",
-        "bgColor": "#073763",
-        "fgColor": "#073763",
-        "position": {
-          "top": 53,
-          "left": 19,
-          "bottom": 53,
-          "right": 22
-        },
-        "row_idx": 52,
-        "col": 19,
-        "RoomName": "D-502",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CY (2024)"
       },
       {
         "sheet": "Monday",
@@ -6255,7 +6130,7 @@
       {
         "sheet": "Monday",
         "type": "ClassLab",
-        "text": "IICT Lab (AI-B)Cancelled",
+        "text": "IICT Lab (AI-B)",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
         "position": {
@@ -9625,7 +9500,7 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
-        "text": "LA (SE-C)",
+        "text": "LA (SE-C)Cancelled",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -17607,6 +17482,31 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Reserved for Dr. Asif",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 9,
+          "bottom": 21,
+          "right": 12
+        },
+        "row_idx": 20,
+        "col": 9,
+        "RoomName": "C-404",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Prob & Stats (SE-B)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -17674,31 +17574,6 @@
         "TimeIntervals": [
           {
             "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
-        "text": "OS (SE-B, 22) ReSch",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 21,
-          "left": 29,
-          "bottom": 21,
-          "right": 32
-        },
-        "row_idx": 20,
-        "col": 29,
-        "RoomName": "C-404",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
             "AM_PM": "PM"
           }
         ],
@@ -25801,6 +25676,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "Numerical (CS, 22)ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 24,
+          "left": 24,
+          "bottom": 24,
+          "right": 27
+        },
+        "row_idx": 23,
+        "col": 24,
+        "RoomName": "C-407",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "S/w Qual Engg (SE-A)",
         "bgColor": "#dd7e6b",
         "fgColor": "#dd7e6b",
@@ -33301,6 +33201,31 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "DAV (DS-A) ReSch",
+        "bgColor": "#b17fd7",
+        "fgColor": "#b17fd7",
+        "position": {
+          "top": 26,
+          "left": 14,
+          "bottom": 26,
+          "right": 17
+        },
+        "row_idx": 25,
+        "col": 14,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS DS (2023)"
       },
       {
         "sheet": "Friday",

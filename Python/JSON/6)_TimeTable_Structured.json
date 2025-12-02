@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-02 05:19:40 UTC",
-    "local_time_pkt": "2025-12-02 10:19:40 AM PKT"
+    "last_updated_utc": "2025-12-02 06:31:53 UTC",
+    "local_time_pkt": "2025-12-02 11:31:53 AM PKT"
   },
   "BS": {
     "AI": {
@@ -2381,11 +2381,9 @@
                   "type": "Class",
                   "location": "D-405",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Prog for AI (AI-A)Cancelled",
+                    "Text": "Prog for AI (AI-A)",
                     "CourseBatch": "BS AI (2024)",
                     "RoomName": "D-405",
                     "TimeIntervals": [
@@ -4391,11 +4389,9 @@
                   "type": "Lab",
                   "location": "D-IT Lab 3",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "IICT Lab (AI-B)Cancelled",
+                    "Text": "IICT Lab (AI-B)",
                     "CourseBatch": "BS AI (2025)",
                     "RoomName": "D-IT Lab 3",
                     "TimeIntervals": [
@@ -9361,11 +9357,9 @@
                   "type": "Class",
                   "location": "D-316",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Automata (CS-B)Cancelled",
+                    "Text": "Automata (CS-B)",
                     "CourseBatch": "BS CS (2023)",
                     "RoomName": "D-316",
                     "TimeIntervals": [
@@ -12587,11 +12581,9 @@
                   "type": "Class",
                   "location": "D-303",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "COAL (CS-C)Cancelled",
+                    "Text": "COAL (CS-C)",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-303",
                     "TimeIntervals": [
@@ -13531,11 +13523,9 @@
                   "type": "Class",
                   "location": "D-303",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "LA (CS-E)Cancelled",
+                    "Text": "LA (CS-E)",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-303",
                     "TimeIntervals": [
@@ -14028,42 +14018,6 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "01:00",
-                  "AM_PM": "PM",
-                  "value": 780
-                },
-                "end": {
-                  "text": "02:20",
-                  "AM_PM": "PM",
-                  "value": 860
-                }
-              },
-              "classes": [
-                {
-                  "name": "Discrete",
-                  "type": "Class",
-                  "location": "D-305",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "Discrete (CS-F) ReSch",
-                    "CourseBatch": "BS CS (2024)",
-                    "RoomName": "D-305",
-                    "TimeIntervals": [
-                      {
-                        "text": "01:00-02:20",
-                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -20315,42 +20269,6 @@
             {
               "time": {
                 "start": {
-                  "text": "03:55",
-                  "AM_PM": "PM",
-                  "value": 955
-                },
-                "end": {
-                  "text": "05:15",
-                  "AM_PM": "PM",
-                  "value": 1035
-                }
-              },
-              "classes": [
-                {
-                  "name": "Info Assur",
-                  "type": "Class",
-                  "location": "D-501",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "Info Assur (CY-B) ReSch",
-                    "CourseBatch": "BS CY (2022)",
-                    "RoomName": "D-501",
-                    "TimeIntervals": [
-                      {
-                        "text": "03:55-05:15",
-                        "AM_PM": "PM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
                   "text": "10:00",
                   "AM_PM": "AM",
                   "value": 600
@@ -22548,42 +22466,6 @@
                       {
                         "text": "11:30-12:50",
                         "AM_PM": "AM"
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "time": {
-                "start": {
-                  "text": "01:00",
-                  "AM_PM": "PM",
-                  "value": 780
-                },
-                "end": {
-                  "text": "02:20",
-                  "AM_PM": "PM",
-                  "value": 860
-                }
-              },
-              "classes": [
-                {
-                  "name": "Cy Sec",
-                  "type": "Class",
-                  "location": "D-502",
-                  "sub_Section": null,
-                  "info": [
-                    "ReSchedule"
-                  ],
-                  "detailed": {
-                    "Text": "Cy Sec (CY-B) ReSch",
-                    "CourseBatch": "BS CY (2024)",
-                    "RoomName": "D-502",
-                    "TimeIntervals": [
-                      {
-                        "text": "01:00-02:20",
-                        "AM_PM": "PM"
                       }
                     ]
                   }
@@ -26344,6 +26226,42 @@
             }
           ],
           "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "11:30",
+                  "AM_PM": "AM",
+                  "value": 690
+                },
+                "end": {
+                  "text": "12:50",
+                  "AM_PM": "PM",
+                  "value": 770
+                }
+              },
+              "classes": [
+                {
+                  "name": "DAV",
+                  "type": "Class",
+                  "location": "D-312",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "DAV (DS-A) ReSch",
+                    "CourseBatch": "BS DS (2023)",
+                    "RoomName": "D-312",
+                    "TimeIntervals": [
+                      {
+                        "text": "11:30-12:50",
+                        "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "time": {
                 "start": {
@@ -32251,11 +32169,9 @@
                   "type": "Class",
                   "location": "C-402",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Intro to SE (SE-A)Cancelled",
+                    "Text": "Intro to SE (SE-A)",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-402",
                     "TimeIntervals": [
@@ -32781,11 +32697,9 @@
                   "type": "Class",
                   "location": "C-402",
                   "sub_Section": null,
-                  "info": [
-                    "Cancelled"
-                  ],
+                  "info": [],
                   "detailed": {
-                    "Text": "Intro to SE (SE-B)Cancelled",
+                    "Text": "Intro to SE (SE-B)",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-402",
                     "TimeIntervals": [
@@ -33309,7 +33223,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Psychology (SE-C) 02:30-04:15 Extended till 05:15",
+                    "Text": "Psychology (SE-C) 02:30-04:15",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-405",
                     "TimeIntervals": [
@@ -33377,9 +33291,11 @@
                   "type": "Class",
                   "location": "C-406",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "LA (SE-C)",
+                    "Text": "LA (SE-C)Cancelled",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-406",
                     "TimeIntervals": [
@@ -38364,6 +38280,42 @@
                 },
                 "classes": [
                   {
+                    "name": "Numerical",
+                    "type": "Class",
+                    "location": "C-407",
+                    "sub_Section": null,
+                    "info": [
+                      "ReSchedule"
+                    ],
+                    "detailed": {
+                      "Text": "Numerical (CS, 22)ReSch",
+                      "CourseBatch": "Repeat Courses",
+                      "RoomName": "C-407",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
                     "name": "Stat Modeling",
                     "type": "Class",
                     "location": "D-306",
@@ -39572,42 +39524,6 @@
               {
                 "time": {
                   "start": {
-                    "text": "03:55",
-                    "AM_PM": "PM",
-                    "value": 955
-                  },
-                  "end": {
-                    "text": "05:15",
-                    "AM_PM": "PM",
-                    "value": 1035
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "OS",
-                    "type": "Class",
-                    "location": "C-404",
-                    "sub_Section": null,
-                    "info": [
-                      "ReSchedule"
-                    ],
-                    "detailed": {
-                      "Text": "OS (SE-B, 22) ReSch",
-                      "CourseBatch": "Repeat Courses",
-                      "RoomName": "C-404",
-                      "TimeIntervals": [
-                        {
-                          "text": "03:55-05:15",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
                     "text": "08:30",
                     "AM_PM": "AM",
                     "value": 510
@@ -40318,6 +40234,40 @@
               {
                 "time": {
                   "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Tutorial",
+                    "type": "Class",
+                    "location": "C-310",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Tutorial (25)",
+                      "CourseBatch": "",
+                      "RoomName": "C-310",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
                     "text": "08:30",
                     "AM_PM": "AM",
                     "value": 510
@@ -40343,40 +40293,6 @@
                         {
                           "text": "08:30-09:50",
                           "AM_PM": "AM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "02:30",
-                    "AM_PM": "PM",
-                    "value": 870
-                  },
-                  "end": {
-                    "text": "03:50",
-                    "AM_PM": "PM",
-                    "value": 950
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Tutorial",
-                    "type": "Class",
-                    "location": "C-311",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "Tutorial (25)",
-                      "CourseBatch": "",
-                      "RoomName": "C-311",
-                      "TimeIntervals": [
-                        {
-                          "text": "02:30-03:50",
-                          "AM_PM": "PM"
                         }
                       ]
                     }
@@ -45880,108 +45796,6 @@
               {
                 "time": {
                   "start": {
-                    "text": "02:30",
-                    "AM_PM": "PM",
-                    "value": 870
-                  },
-                  "end": {
-                    "text": "03:50",
-                    "AM_PM": "PM",
-                    "value": 950
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Reserved",
-                    "type": "Class",
-                    "location": "C-309",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "Reserved",
-                      "CourseBatch": "",
-                      "RoomName": "C-309",
-                      "TimeIntervals": [
-                        {
-                          "text": "02:30-03:50",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "02:30",
-                    "AM_PM": "PM",
-                    "value": 870
-                  },
-                  "end": {
-                    "text": "03:50",
-                    "AM_PM": "PM",
-                    "value": 950
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Reserved",
-                    "type": "Class",
-                    "location": "C-310",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "Reserved",
-                      "CourseBatch": "",
-                      "RoomName": "C-310",
-                      "TimeIntervals": [
-                        {
-                          "text": "02:30-03:50",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "01:00",
-                    "AM_PM": "PM",
-                    "value": 780
-                  },
-                  "end": {
-                    "text": "02:20",
-                    "AM_PM": "PM",
-                    "value": 860
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Reserved",
-                    "type": "Class",
-                    "location": "C-311",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "Reserved",
-                      "CourseBatch": "",
-                      "RoomName": "C-311",
-                      "TimeIntervals": [
-                        {
-                          "text": "01:00-02:20",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
                     "text": "08:30",
                     "AM_PM": "AM",
                     "value": 510
@@ -46007,40 +45821,6 @@
                         {
                           "text": "08:30-09:50",
                           "AM_PM": "AM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              },
-              {
-                "time": {
-                  "start": {
-                    "text": "03:55",
-                    "AM_PM": "PM",
-                    "value": 955
-                  },
-                  "end": {
-                    "text": "05:15",
-                    "AM_PM": "PM",
-                    "value": 1035
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "Reserved",
-                    "type": "Class",
-                    "location": "D-302",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "Reserved",
-                      "CourseBatch": "",
-                      "RoomName": "D-302",
-                      "TimeIntervals": [
-                        {
-                          "text": "03:55-05:15",
-                          "AM_PM": "PM"
                         }
                       ]
                     }
@@ -48001,6 +47781,124 @@
                         {
                           "text": "03:55-05:15",
                           "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserved for Dr Rizwan": {
+        "null": {
+          "null": {
+            "Monday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "01:00",
+                    "AM_PM": "PM",
+                    "value": 780
+                  },
+                  "end": {
+                    "text": "02:20",
+                    "AM_PM": "PM",
+                    "value": 860
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr Rizwan",
+                    "type": "Class",
+                    "location": "C-311",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr Rizwan",
+                      "CourseBatch": "",
+                      "RoomName": "C-311",
+                      "TimeIntervals": [
+                        {
+                          "text": "01:00-02:20",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr Rizwan",
+                    "type": "Class",
+                    "location": "C-311",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr Rizwan",
+                      "CourseBatch": "",
+                      "RoomName": "C-311",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserved for Dr. Asif": {
+        "null": {
+          "null": {
+            "Wednesday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "10:00",
+                    "AM_PM": "AM",
+                    "value": 600
+                  },
+                  "end": {
+                    "text": "11:20",
+                    "AM_PM": "AM",
+                    "value": 680
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Dr. Asif",
+                    "type": "Class",
+                    "location": "C-404",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Dr. Asif",
+                      "CourseBatch": "",
+                      "RoomName": "C-404",
+                      "TimeIntervals": [
+                        {
+                          "text": "10:00-11:20",
+                          "AM_PM": "AM"
                         }
                       ]
                     }
