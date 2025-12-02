@@ -19105,9 +19105,9 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (24)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "DAV (DS-B) ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 43,
             "left": 9,
@@ -31408,6 +31408,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 14,
+          "text": "Func Eng (AI-A) ReSch",
+          "bgColor": "#00ff00",
+          "fgColor": "#00ff00",
+          "position": {
+            "top": 28,
+            "left": 14,
+            "bottom": 28,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Func Eng (AI-B) ReSch",
+          "bgColor": "#00ff00",
+          "fgColor": "#00ff00",
+          "position": {
+            "top": 28,
+            "left": 22,
+            "bottom": 28,
+            "right": 30
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -33538,6 +33564,32 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 61,
+            "left": 4,
+            "bottom": 61,
+            "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 61,
+            "left": 22,
+            "bottom": 61,
+            "right": 30
+          },
+          "type": "ClassLab"
         }
       ]
     },

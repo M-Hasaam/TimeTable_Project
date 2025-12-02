@@ -39940,9 +39940,9 @@
         },
         {
           "col": 9,
-          "text": "Tutorial (24)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "DAV (DS-B) ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
           "position": {
             "top": 43,
             "left": 9,
@@ -66389,9 +66389,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng (AI-A) ReSch",
+          "bgColor": "#00ff00",
+          "fgColor": "#00ff00",
           "position": {
             "top": 28,
             "left": 14,
@@ -66413,36 +66413,12 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng (AI-B) ReSch",
+          "bgColor": "#00ff00",
+          "fgColor": "#00ff00",
           "position": {
             "top": 28,
             "left": 22,
-            "bottom": 28,
-            "right": 25
-          }
-        },
-        {
-          "col": 26,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 28,
-            "left": 26,
-            "bottom": 28,
-            "right": 26
-          }
-        },
-        {
-          "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 28,
-            "left": 27,
             "bottom": 28,
             "right": 30
           }
@@ -72206,36 +72182,12 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for CY FEST",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 61,
             "left": 4,
-            "bottom": 61,
-            "right": 7
-          }
-        },
-        {
-          "col": 8,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 61,
-            "left": 8,
-            "bottom": 61,
-            "right": 8
-          }
-        },
-        {
-          "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 61,
-            "left": 9,
             "bottom": 61,
             "right": 17
           }
@@ -72254,7 +72206,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved for CY FEST",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
