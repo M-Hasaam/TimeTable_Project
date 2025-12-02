@@ -13487,6 +13487,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "CSL",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 52,
+          "left": 24,
+          "bottom": 52,
+          "right": 27
+        },
+        "row_idx": 51,
+        "col": 24,
+        "RoomName": "D-501",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Reserved",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -16542,6 +16567,31 @@
           }
         ],
         "CourseBatch": "BS CY (2025)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 13,
+          "left": 9,
+          "bottom": 13,
+          "right": 12
+        },
+        "row_idx": 12,
+        "col": 9,
+        "RoomName": "C-307",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -21394,6 +21444,31 @@
           }
         ],
         "CourseBatch": "BS DS (2022)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "LA (CS-E) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 53,
+          "left": 9,
+          "bottom": 53,
+          "right": 12
+        },
+        "row_idx": 52,
+        "col": 9,
+        "RoomName": "D-502",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)"
       },
       {
         "sheet": "Wednesday",

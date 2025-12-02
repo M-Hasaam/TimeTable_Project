@@ -12893,6 +12893,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "CSL",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 52,
+            "left": 24,
+            "bottom": 52,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -16168,6 +16181,19 @@
             "left": 4,
             "bottom": 13,
             "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 13,
+            "left": 9,
+            "bottom": 13,
+            "right": 12
           },
           "type": "ClassRoom"
         },
@@ -19997,6 +20023,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 9,
+          "text": "LA (CS-E) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 53,
+            "left": 9,
+            "bottom": 53,
+            "right": 12
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,

@@ -26436,7 +26436,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "CSL",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -33430,7 +33430,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -41763,6 +41763,30 @@
             "top": 51,
             "left": 24,
             "bottom": 51,
+            "right": 27
+          }
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 51,
+            "left": 28,
+            "bottom": 51,
+            "right": 28
+          }
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 51,
+            "left": 29,
+            "bottom": 51,
             "right": 32
           }
         },
@@ -42102,9 +42126,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-E) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 53,
             "left": 9,

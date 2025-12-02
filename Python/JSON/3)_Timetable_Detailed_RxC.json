@@ -28597,7 +28597,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "CSL",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -28606,7 +28606,7 @@
             "bottom": 52,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -36169,7 +36169,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -36178,7 +36178,7 @@
             "bottom": 13,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -45180,6 +45180,32 @@
             "top": 51,
             "left": 24,
             "bottom": 51,
+            "right": 27
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 51,
+            "left": 28,
+            "bottom": 51,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 51,
+            "left": 29,
+            "bottom": 51,
             "right": 32
           },
           "type": "Empty"
@@ -45547,16 +45573,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-E) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 53,
             "left": 9,
             "bottom": 53,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
