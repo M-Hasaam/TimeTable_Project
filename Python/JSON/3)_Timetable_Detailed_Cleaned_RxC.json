@@ -9449,6 +9449,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 19,
+            "bottom": 18,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
           "text": "Islamic (AI-A) 02:30-04:15ReSch",
           "bgColor": "#00f600",
@@ -9951,6 +9964,19 @@
             "left": 19,
             "bottom": 23,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for CSL",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -33634,7 +33660,7 @@
         },
         {
           "col": 22,
-          "text": "OS Lab (CY-A) ReSch",
+          "text": "OS Lab (CY-B) ReSch",
           "bgColor": "#599dda",
           "fgColor": "#599dda",
           "position": {

@@ -8905,6 +8905,31 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 19,
+          "bottom": 18,
+          "right": 22
+        },
+        "row_idx": 17,
+        "col": 19,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "Islamic (AI-A) 02:30-04:15ReSch",
         "bgColor": "#00f600",
         "fgColor": "#00f600",
@@ -9546,6 +9571,31 @@
           }
         ],
         "CourseBatch": "BS SE (2025)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved for CSL",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 23,
+          "left": 24,
+          "bottom": 23,
+          "right": 27
+        },
+        "row_idx": 22,
+        "col": 24,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Tuesday",
@@ -35590,7 +35640,7 @@
       {
         "sheet": "Friday",
         "type": "ClassLab",
-        "text": "OS Lab (CY-A) ReSch",
+        "text": "OS Lab (CY-B) ReSch",
         "bgColor": "#599dda",
         "fgColor": "#599dda",
         "position": {

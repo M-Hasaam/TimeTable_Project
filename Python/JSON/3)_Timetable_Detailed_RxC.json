@@ -20575,7 +20575,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -20584,7 +20584,7 @@
             "bottom": 18,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -21705,7 +21705,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for CSL",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -21714,7 +21714,7 @@
             "bottom": 23,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -78548,7 +78548,7 @@
         },
         {
           "col": 22,
-          "text": "OS Lab (CY-A) ReSch",
+          "text": "OS Lab (CY-B) ReSch",
           "bgColor": "#599dda",
           "fgColor": "#599dda",
           "position": {

@@ -19018,7 +19018,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -20063,7 +20063,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for CSL",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -72605,7 +72605,7 @@
         },
         {
           "col": 22,
-          "text": "OS Lab (CY-A) ReSch",
+          "text": "OS Lab (CY-B) ReSch",
           "bgColor": "#599dda",
           "fgColor": "#599dda",
           "position": {
