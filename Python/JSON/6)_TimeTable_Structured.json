@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-02 12:42:33 UTC",
-    "local_time_pkt": "2025-12-02 05:42:33 PM PKT"
+    "last_updated_utc": "2025-12-02 13:36:15 UTC",
+    "local_time_pkt": "2025-12-02 06:36:15 PM PKT"
   },
   "BS": {
     "AI": {
@@ -23733,9 +23733,11 @@
                   "type": "Class",
                   "location": "C-307",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "ReSchedule"
+                  ],
                   "detailed": {
-                    "Text": "Ideology of Pak (CY-B) 02:30-04:15",
+                    "Text": "Ideology of Pak (CY-B) 02:30-04:15 ReSch",
                     "CourseBatch": "BS CY (2025)",
                     "RoomName": "C-307",
                     "TimeIntervals": [
