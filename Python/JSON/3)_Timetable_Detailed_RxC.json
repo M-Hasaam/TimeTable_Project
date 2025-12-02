@@ -22887,7 +22887,7 @@
         },
         {
           "col": 24,
-          "text": "Civics (CS-E) 02:30-04:15",
+          "text": "Civics (CS-E) 02:30-04:15 extend 05:15",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -49475,7 +49475,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng Lab (CY-B2)",
+          "text": "Func Eng Lab (CY-B2)Cancelled",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
@@ -65908,7 +65908,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (CY-C2)",
+          "text": "Func Eng Lab (CY-C2)Cancelled",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {

@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-02 08:28:54 UTC",
-    "local_time_pkt": "2025-12-02 01:28:54 PM PKT"
+    "last_updated_utc": "2025-12-02 09:25:44 UTC",
+    "local_time_pkt": "2025-12-02 02:25:44 PM PKT"
   },
   "BS": {
     "AI": {
@@ -13767,7 +13767,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Civics (CS-E) 02:30-04:15",
+                    "Text": "Civics (CS-E) 02:30-04:15 extend 05:15",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "D-301",
                     "TimeIntervals": [
@@ -23911,9 +23911,11 @@
                       "type": "Lab",
                       "location": "A-CALL-1",
                       "sub_Section": null,
-                      "info": [],
+                      "info": [
+                        "Cancelled"
+                      ],
                       "detailed": {
-                        "Text": "Func Eng Lab (CY-B2)",
+                        "Text": "Func Eng Lab (CY-B2)Cancelled",
                         "CourseBatch": "BS CY (2025)",
                         "RoomName": "A-CALL-1",
                         "TimeIntervals": [
@@ -24483,9 +24485,11 @@
                       "type": "Lab",
                       "location": "A-CALL-1",
                       "sub_Section": null,
-                      "info": [],
+                      "info": [
+                        "Cancelled"
+                      ],
                       "detailed": {
-                        "Text": "Func Eng Lab (CY-C2)",
+                        "Text": "Func Eng Lab (CY-C2)Cancelled",
                         "CourseBatch": "BS CY (2025)",
                         "RoomName": "A-CALL-1",
                         "TimeIntervals": [
