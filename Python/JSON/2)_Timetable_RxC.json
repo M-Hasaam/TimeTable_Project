@@ -32469,24 +32469,36 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Calculus (CS-B)",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
             "top": 8,
             "left": 14,
             "bottom": 8,
-            "right": 19
+            "right": 17
           }
         },
         {
-          "col": 20,
+          "col": 18,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 8,
-            "left": 20,
+            "left": 18,
+            "bottom": 8,
+            "right": 18
+          }
+        },
+        {
+          "col": 19,
+          "text": "LA (CS-A) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 8,
+            "left": 19,
             "bottom": 8,
             "right": 22
           }
@@ -32666,36 +32678,24 @@
         },
         {
           "col": 14,
-          "text": "Calculus (CS-B)",
+          "text": "Func Eng (CS-G) 11:30-01:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
             "top": 9,
             "left": 14,
             "bottom": 9,
-            "right": 17
+            "right": 19
           }
         },
         {
-          "col": 18,
+          "col": 20,
           "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 9,
-            "left": 18,
-            "bottom": 9,
-            "right": 18
-          }
-        },
-        {
-          "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 9,
-            "left": 19,
+            "left": 20,
             "bottom": 9,
             "right": 21
           }
@@ -34332,18 +34332,6 @@
           "position": {
             "top": 17,
             "left": 24,
-            "bottom": 17,
-            "right": 24
-          }
-        },
-        {
-          "col": 25,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 17,
-            "left": 25,
             "bottom": 17,
             "right": 25
           }
@@ -41105,7 +41093,7 @@
         },
         {
           "col": 24,
-          "text": "Psychology (DS-B) 02:30-04:15",
+          "text": "Psychology (DS-B) 02:30-04:15 Extended till 05:00",
           "bgColor": "#351c75",
           "fgColor": "#351c75",
           "position": {
@@ -43679,18 +43667,6 @@
           "position": {
             "top": 60,
             "left": 21,
-            "bottom": 60,
-            "right": 21
-          }
-        },
-        {
-          "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 60,
-            "left": 22,
             "bottom": 60,
             "right": 22
           }

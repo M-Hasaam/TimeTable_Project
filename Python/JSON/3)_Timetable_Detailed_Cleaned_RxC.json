@@ -15602,14 +15602,27 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Calculus (CS-B)",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
             "top": 8,
             "left": 14,
             "bottom": 8,
-            "right": 19
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "LA (CS-A) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 8,
+            "left": 19,
+            "bottom": 8,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -15724,14 +15737,14 @@
         },
         {
           "col": 14,
-          "text": "Calculus (CS-B)",
+          "text": "Func Eng (CS-G) 11:30-01:15",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
             "top": 9,
             "left": 14,
             "bottom": 9,
-            "right": 17
+            "right": 19
           },
           "type": "ClassRoom"
         },
@@ -19598,7 +19611,7 @@
         },
         {
           "col": 24,
-          "text": "Psychology (DS-B) 02:30-04:15",
+          "text": "Psychology (DS-B) 02:30-04:15 Extended till 05:00",
           "bgColor": "#351c75",
           "fgColor": "#351c75",
           "position": {

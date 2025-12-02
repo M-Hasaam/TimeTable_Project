@@ -32054,14 +32054,14 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Func Eng (CS-G) 11:30-01:15",
+        "text": "Calculus (CS-B)",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
           "top": 8,
           "left": 14,
           "bottom": 8,
-          "right": 19
+          "right": 17
         },
         "row_idx": 7,
         "col": 14,
@@ -32072,24 +32072,20 @@
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
-          },
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
           }
         ],
         "CourseBatch": "BS CS (2025)",
         "ParsedSubject": {
-          "subject": "Func Eng",
+          "subject": "Calculus",
           "course": [
             "CS"
           ],
           "section": [
-            "G"
+            "B"
           ],
           "batch": null,
           "subsection": null,
-          "time_slot": "11:30-01:15",
+          "time_slot": null,
           "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
@@ -32097,12 +32093,64 @@
           "is_PHD": false,
           "is_cancelled": false,
           "RoomNo": null,
-          "AM_PM": "AM"
+          "AM_PM": null
         },
         "ParsedCourseBatch": {
           "degree": "BS",
           "course": "CS",
           "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "LA (CS-A) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 8,
+          "left": 19,
+          "bottom": 8,
+          "right": 22
+        },
+        "row_idx": 7,
+        "col": 19,
+        "RoomName": "C-301",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)",
+        "ParsedSubject": {
+          "subject": "LA",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "A"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2024",
           "is_elective": false,
           "is_repeat": false
         }
@@ -32370,14 +32418,14 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Calculus (CS-B)",
+        "text": "Func Eng (CS-G) 11:30-01:15",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
           "top": 9,
           "left": 14,
           "bottom": 9,
-          "right": 17
+          "right": 19
         },
         "row_idx": 8,
         "col": 14,
@@ -32388,20 +32436,24 @@
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
+          },
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
           }
         ],
         "CourseBatch": "BS CS (2025)",
         "ParsedSubject": {
-          "subject": "Calculus",
+          "subject": "Func Eng",
           "course": [
             "CS"
           ],
           "section": [
-            "B"
+            "G"
           ],
           "batch": null,
           "subsection": null,
-          "time_slot": null,
+          "time_slot": "11:30-01:15",
           "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
@@ -32409,7 +32461,7 @@
           "is_PHD": false,
           "is_cancelled": false,
           "RoomNo": null,
-          "AM_PM": null
+          "AM_PM": "AM"
         },
         "ParsedCourseBatch": {
           "degree": "BS",
@@ -42452,7 +42504,7 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Psychology (DS-B) 02:30-04:15",
+        "text": "Psychology (DS-B) 02:30-04:15 Extended till 05:00",
         "bgColor": "#351c75",
         "fgColor": "#351c75",
         "position": {
