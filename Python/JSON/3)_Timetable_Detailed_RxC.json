@@ -6004,7 +6004,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -6013,7 +6013,7 @@
             "bottom": 24,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -37555,16 +37555,16 @@
         },
         {
           "col": 9,
-          "text": "Comp Net (CS-G) ReSch",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 21,
             "left": 9,
             "bottom": 21,
             "right": 12
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 13,
@@ -40007,7 +40007,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40016,7 +40016,7 @@
             "bottom": 33,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -40033,7 +40033,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40042,7 +40042,7 @@
             "bottom": 33,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -40059,7 +40059,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40068,7 +40068,7 @@
             "bottom": 33,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -40220,7 +40220,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40229,7 +40229,7 @@
             "bottom": 34,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -40246,7 +40246,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40255,7 +40255,7 @@
             "bottom": 34,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -40272,7 +40272,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40281,7 +40281,7 @@
             "bottom": 34,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -40433,7 +40433,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40442,7 +40442,7 @@
             "bottom": 35,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -40459,7 +40459,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40468,7 +40468,7 @@
             "bottom": 35,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -40485,7 +40485,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40494,7 +40494,7 @@
             "bottom": 35,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -43841,7 +43841,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43850,7 +43850,7 @@
             "bottom": 51,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -43867,7 +43867,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43876,7 +43876,7 @@
             "bottom": 51,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -43893,7 +43893,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43902,7 +43902,7 @@
             "bottom": 51,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -43919,7 +43919,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43928,7 +43928,7 @@
             "bottom": 51,
             "right": 25
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 26,
@@ -43945,7 +43945,7 @@
         },
         {
           "col": 27,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -43954,7 +43954,7 @@
             "bottom": 51,
             "right": 30
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 31,

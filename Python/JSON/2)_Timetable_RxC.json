@@ -5552,7 +5552,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -34713,9 +34713,9 @@
         },
         {
           "col": 9,
-          "text": "Comp Net (CS-G) ReSch",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 21,
             "left": 9,
@@ -36981,7 +36981,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37005,7 +37005,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37029,7 +37029,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37178,7 +37178,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37202,7 +37202,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37226,7 +37226,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37375,7 +37375,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37399,7 +37399,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -37423,7 +37423,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Asma",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40527,7 +40527,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40551,7 +40551,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40575,7 +40575,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40599,7 +40599,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -40623,7 +40623,7 @@
         },
         {
           "col": 27,
-          "text": "",
+          "text": "Reserved for HR",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
