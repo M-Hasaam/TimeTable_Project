@@ -3222,6 +3222,45 @@
             "right": 17
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 19,
+            "bottom": 23,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 29,
+            "bottom": 23,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -4769,6 +4808,32 @@
             "left": 19,
             "bottom": 39,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved For Ms. Amina Siddique",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 39,
+            "left": 24,
+            "bottom": 39,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved For Ms. Amina Siddique",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 39,
+            "left": 29,
+            "bottom": 39,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -12052,6 +12117,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "DAV (DS-C)ReSch",
+          "bgColor": "#b17fd7",
+          "fgColor": "#b17fd7",
+          "position": {
+            "top": 40,
+            "left": 24,
+            "bottom": 40,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -12242,6 +12320,32 @@
             "left": 19,
             "bottom": 42,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 42,
+            "left": 24,
+            "bottom": 42,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 42,
+            "left": 29,
+            "bottom": 42,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -13274,6 +13378,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 4,
+            "bottom": 53,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 53,
+            "left": 9,
+            "bottom": 53,
+            "right": 12
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,
@@ -16373,6 +16503,19 @@
             "left": 13,
             "bottom": 11,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Func Eng Lab (CS-H2) ReSch",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 11,
+            "left": 22,
+            "bottom": 11,
+            "right": 30
           },
           "type": "ClassRoom"
         },
