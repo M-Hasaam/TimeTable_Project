@@ -15737,7 +15737,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Func Eng (CS-G) 11:30-01:15Cancelled Reserved",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -16225,14 +16225,14 @@
         },
         {
           "col": 24,
-          "text": "Ideology of Pak (CY-B) 02:30-04:15 ReSch",
+          "text": "Ideology of Pak (CY-B) 02:30-05:15 ReSch",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
             "top": 13,
             "left": 24,
             "bottom": 13,
-            "right": 29
+            "right": 32
           },
           "type": "ClassRoom"
         },
@@ -16765,6 +16765,19 @@
             "left": 4,
             "bottom": 18,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 18,
+            "left": 14,
+            "bottom": 18,
+            "right": 17
           },
           "type": "ClassRoom"
         },
@@ -18726,6 +18739,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 38,
+            "left": 24,
+            "bottom": 38,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -18890,6 +18916,19 @@
             "left": 19,
             "bottom": 40,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 40,
+            "left": 24,
+            "bottom": 40,
+            "right": 27
           },
           "type": "ClassRoom"
         }
@@ -21375,6 +21414,19 @@
           "type": "LabName"
         },
         {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 70,
+            "left": 4,
+            "bottom": 70,
+            "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
           "col": 14,
           "text": "IICT (CS-Z) International Students",
           "bgColor": "#ffb740",
@@ -21441,6 +21493,19 @@
             "left": 4,
             "bottom": 71,
             "right": 12
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 14,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 71,
+            "left": 14,
+            "bottom": 71,
+            "right": 22
           },
           "type": "ClassLab"
         },

@@ -16014,7 +16014,7 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Func Eng (CS-G) 11:30-01:15",
+        "text": "Func Eng (CS-G) 11:30-01:15Cancelled Reserved",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -16650,14 +16650,14 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "Ideology of Pak (CY-B) 02:30-04:15 ReSch",
+        "text": "Ideology of Pak (CY-B) 02:30-05:15 ReSch",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
         "position": {
           "top": 13,
           "left": 24,
           "bottom": 13,
-          "right": 29
+          "right": 32
         },
         "row_idx": 12,
         "col": 24,
@@ -17299,6 +17299,31 @@
           }
         ],
         "CourseBatch": "BS AI (2025)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -19840,6 +19865,31 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 38,
+          "left": 24,
+          "bottom": 38,
+          "right": 27
+        },
+        "row_idx": 37,
+        "col": 24,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
         "text": "Algo (CS-A)",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
@@ -20036,6 +20086,31 @@
           }
         ],
         "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 40,
+          "left": 24,
+          "bottom": 40,
+          "right": 27
+        },
+        "row_idx": 39,
+        "col": 24,
+        "RoomName": "D-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
@@ -22935,6 +23010,31 @@
       {
         "sheet": "Wednesday",
         "type": "ClassLab",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 70,
+          "left": 4,
+          "bottom": 70,
+          "right": 12
+        },
+        "row_idx": 69,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "Rawal 3 (B-232)",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassLab",
         "text": "IICT (CS-Z) International Students",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
@@ -23006,6 +23106,31 @@
           }
         ],
         "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Wednesday",
+        "type": "ClassLab",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 71,
+          "left": 14,
+          "bottom": 71,
+          "right": 22
+        },
+        "row_idx": 70,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Rawal 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Wednesday",
