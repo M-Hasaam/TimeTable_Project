@@ -17273,19 +17273,6 @@
             "right": 17
           },
           "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "LA (CS-F) ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
-          "position": {
-            "top": 23,
-            "left": 19,
-            "bottom": 23,
-            "right": 22
-          },
-          "type": "ClassRoom"
         }
       ]
     },
@@ -21848,7 +21835,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng Lab (CY-B2)Cancelled",
+          "text": "Func Eng Lab (CY-B2)Cancelled Reserved",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
@@ -23610,6 +23597,19 @@
             "left": 9,
             "bottom": 15,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "LA (CS-F) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
+          "position": {
+            "top": 15,
+            "left": 14,
+            "bottom": 15,
+            "right": 17
           },
           "type": "ClassRoom"
         },
@@ -28816,19 +28816,6 @@
             "left": 14,
             "bottom": 70,
             "right": 22
-          },
-          "type": "ClassLab"
-        },
-        {
-          "col": 24,
-          "text": "Data St Lab (SE-A) ReSch",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
-          "position": {
-            "top": 70,
-            "left": 24,
-            "bottom": 70,
-            "right": 32
           },
           "type": "ClassLab"
         }

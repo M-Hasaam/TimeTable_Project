@@ -35580,9 +35580,9 @@
         },
         {
           "col": 19,
-          "text": "LA (CS-F) ReSch",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 23,
             "left": 19,
@@ -45721,7 +45721,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng Lab (CY-B2)Cancelled",
+          "text": "Func Eng Lab (CY-B2)Cancelled Reserved",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {
@@ -48964,9 +48964,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "LA (CS-F) ReSch",
+          "bgColor": "#6d5200",
+          "fgColor": "#6d5200",
           "position": {
             "top": 15,
             "left": 14,
@@ -60159,9 +60159,9 @@
         },
         {
           "col": 24,
-          "text": "Data St Lab (SE-A) ReSch",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 70,
             "left": 24,

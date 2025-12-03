@@ -17932,31 +17932,6 @@
       {
         "sheet": "Wednesday",
         "type": "ClassRoom",
-        "text": "LA (CS-F) ReSch",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
-        "position": {
-          "top": 23,
-          "left": 19,
-          "bottom": 23,
-          "right": 22
-        },
-        "row_idx": 22,
-        "col": 19,
-        "RoomName": "C-406",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2024)"
-      },
-      {
-        "sheet": "Wednesday",
-        "type": "ClassRoom",
         "text": "S/w Const (SE-A)",
         "bgColor": "#dd7e6b",
         "fgColor": "#dd7e6b",
@@ -23485,7 +23460,7 @@
       {
         "sheet": "Wednesday",
         "type": "ClassLab",
-        "text": "Func Eng Lab (CY-B2)Cancelled",
+        "text": "Func Eng Lab (CY-B2)Cancelled Reserved",
         "bgColor": "#0000ff",
         "fgColor": "#0000ff",
         "position": {
@@ -25048,6 +25023,31 @@
           }
         ],
         "CourseBatch": "BS AI (2025)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "LA (CS-F) ReSch",
+        "bgColor": "#6d5200",
+        "fgColor": "#6d5200",
+        "position": {
+          "top": 15,
+          "left": 14,
+          "bottom": 15,
+          "right": 17
+        },
+        "row_idx": 14,
+        "col": 14,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2024)"
       },
       {
         "sheet": "Thursday",
@@ -31584,31 +31584,6 @@
           }
         ],
         "CourseBatch": null
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassLab",
-        "text": "Data St Lab (SE-A) ReSch",
-        "bgColor": "#85200c",
-        "fgColor": "#85200c",
-        "position": {
-          "top": 70,
-          "left": 24,
-          "bottom": 70,
-          "right": 32
-        },
-        "row_idx": 69,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "Rawal 3 (B-232)",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS SE (2024)"
       },
       {
         "sheet": "Thursday",
