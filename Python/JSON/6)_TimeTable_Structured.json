@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-03 09:24:12 UTC",
-    "local_time_pkt": "2025-12-03 02:24:12 PM PKT"
+    "last_updated_utc": "2025-12-03 10:23:34 UTC",
+    "local_time_pkt": "2025-12-03 03:23:34 PM PKT"
   },
   "BS": {
     "AI": {
@@ -2502,6 +2502,42 @@
                       {
                         "text": "10:00-11:20",
                         "AM_PM": "AM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "time": {
+                "start": {
+                  "text": "03:00",
+                  "AM_PM": "PM",
+                  "value": 900
+                },
+                "end": {
+                  "text": "04:45",
+                  "AM_PM": "PM",
+                  "value": 1005
+                }
+              },
+              "classes": [
+                {
+                  "name": "Ideology of Pak",
+                  "type": "Class",
+                  "location": "C-404",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Ideology of Pak (AI-A) 03:00-04:45 ReSch",
+                    "CourseBatch": "BS AI (2025)",
+                    "RoomName": "C-404",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:00-04:45",
+                        "AM_PM": "PM"
                       }
                     ]
                   }

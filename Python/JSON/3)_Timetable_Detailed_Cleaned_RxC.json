@@ -10280,6 +10280,19 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Ideology of Pak (AI-A) 03:00-04:45 ReSch",
+          "bgColor": "#00f600",
+          "fgColor": "#00f600",
+          "position": {
+            "top": 21,
+            "left": 24,
+            "bottom": 21,
+            "right": 29
+          },
+          "type": "ClassRoom"
         }
       ]
     },
