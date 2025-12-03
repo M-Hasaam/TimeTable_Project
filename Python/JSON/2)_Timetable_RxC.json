@@ -20375,9 +20375,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "FYP Session",
+          "bgColor": "#a5a5a5",
+          "fgColor": "#a5a5a5",
           "position": {
             "top": 23,
             "left": 9,
@@ -22364,9 +22364,9 @@
         },
         {
           "col": 19,
-          "text": "PPIT (CS-B)ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 32,
             "left": 19,

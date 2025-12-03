@@ -20896,6 +20896,54 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "FYP Session",
+        "bgColor": "#a5a5a5",
+        "fgColor": "#a5a5a5",
+        "position": {
+          "top": 23,
+          "left": 9,
+          "bottom": 23,
+          "right": 12
+        },
+        "row_idx": 22,
+        "col": 9,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "FYP Session",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Psychology (SE-B) 12:45-02:30",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -23313,58 +23361,6 @@
           "degree": "BS",
           "course": "CS",
           "batch": "2023",
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "PPIT (CS-B)ReSch",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
-        "position": {
-          "top": 32,
-          "left": 19,
-          "bottom": 32,
-          "right": 22
-        },
-        "row_idx": 31,
-        "col": 19,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2022)",
-        "ParsedSubject": {
-          "subject": "PPIT",
-          "course": [
-            "CS"
-          ],
-          "section": [
-            "B"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": true,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CS",
-          "batch": "2022",
           "is_elective": false,
           "is_repeat": false
         }

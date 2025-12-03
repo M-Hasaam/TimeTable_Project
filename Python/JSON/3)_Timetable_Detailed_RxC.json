@@ -22042,16 +22042,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "FYP Session",
+          "bgColor": "#a5a5a5",
+          "fgColor": "#a5a5a5",
           "position": {
             "top": 23,
             "left": 9,
             "bottom": 23,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -24193,16 +24193,16 @@
         },
         {
           "col": 19,
-          "text": "PPIT (CS-B)ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 32,
             "left": 19,
             "bottom": 32,
             "right": 22
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 23,

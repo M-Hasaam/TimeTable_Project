@@ -10409,6 +10409,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 9,
+          "text": "FYP Session",
+          "bgColor": "#a5a5a5",
+          "fgColor": "#a5a5a5",
+          "position": {
+            "top": 23,
+            "left": 9,
+            "bottom": 23,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 16,
           "text": "Psychology (SE-B) 12:45-02:30",
           "bgColor": "#85200c",
@@ -11295,19 +11308,6 @@
             "left": 14,
             "bottom": 32,
             "right": 17
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 19,
-          "text": "PPIT (CS-B)ReSch",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
-          "position": {
-            "top": 32,
-            "left": 19,
-            "bottom": 32,
-            "right": 22
           },
           "type": "ClassRoom"
         },
