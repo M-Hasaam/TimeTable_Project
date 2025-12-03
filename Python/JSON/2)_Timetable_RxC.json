@@ -20447,9 +20447,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "SMD (CS-A)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 23,
             "left": 24,
@@ -22364,9 +22364,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "SMD (CS-B)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 32,
             "left": 19,
@@ -28528,60 +28528,12 @@
         },
         {
           "col": 19,
-          "text": "SMD (CS-B)",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "CY Ideathone",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 60,
             "left": 19,
-            "bottom": 60,
-            "right": 22
-          }
-        },
-        {
-          "col": 23,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 60,
-            "left": 23,
-            "bottom": 60,
-            "right": 23
-          }
-        },
-        {
-          "col": 24,
-          "text": "SMD (CS-A)",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
-          "position": {
-            "top": 60,
-            "left": 24,
-            "bottom": 60,
-            "right": 27
-          }
-        },
-        {
-          "col": 28,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 60,
-            "left": 28,
-            "bottom": 60,
-            "right": 28
-          }
-        },
-        {
-          "col": 29,
-          "text": "Reserved for Suventure",
-          "bgColor": "#d9d9d9",
-          "fgColor": "#d9d9d9",
-          "position": {
-            "top": 60,
-            "left": 29,
             "bottom": 60,
             "right": 32
           }
@@ -29100,7 +29052,7 @@
         },
         {
           "col": 24,
-          "text": "Reserved for Quantum Workshop",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -29427,7 +29379,7 @@
         },
         {
           "col": 4,
-          "text": "Game Design (CS-A, G-3)",
+          "text": "Game Design (CS-A, G-3)Cancelled",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
@@ -29475,7 +29427,7 @@
         },
         {
           "col": 24,
-          "text": "Game Design (CS-A)",
+          "text": "Game Design (CS-A)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {

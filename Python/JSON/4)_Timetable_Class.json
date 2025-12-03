@@ -10386,6 +10386,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "SMD (CS-A)",
+        "bgColor": "#c39401",
+        "fgColor": "#c39401",
+        "position": {
+          "top": 23,
+          "left": 24,
+          "bottom": 23,
+          "right": 27
+        },
+        "row_idx": 22,
+        "col": 24,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Data St (SE-B)",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
@@ -11537,6 +11562,31 @@
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "SMD (CS-B)",
+        "bgColor": "#c39401",
+        "fgColor": "#c39401",
+        "position": {
+          "top": 32,
+          "left": 19,
+          "bottom": 32,
+          "right": 22
+        },
+        "row_idx": 31,
+        "col": 19,
+        "RoomName": "D-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
           }
         ],
         "CourseBatch": "BS CS (2023)"
@@ -15323,14 +15373,14 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "SMD (CS-B)",
-        "bgColor": "#c39401",
-        "fgColor": "#c39401",
+        "text": "CY Ideathone",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 60,
           "left": 19,
           "bottom": 60,
-          "right": 22
+          "right": 32
         },
         "row_idx": 59,
         "col": 19,
@@ -15341,53 +15391,11 @@
           {
             "text": "01:00-02:20",
             "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2023)"
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "SMD (CS-A)",
-        "bgColor": "#c39401",
-        "fgColor": "#c39401",
-        "position": {
-          "top": 60,
-          "left": 24,
-          "bottom": 60,
-          "right": 27
-        },
-        "row_idx": 59,
-        "col": 24,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
+          },
           {
             "text": "02:30-03:50",
             "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2023)"
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassRoom",
-        "text": "Reserved for Suventure",
-        "bgColor": "#d9d9d9",
-        "fgColor": "#d9d9d9",
-        "position": {
-          "top": 60,
-          "left": 29,
-          "bottom": 60,
-          "right": 32
-        },
-        "row_idx": 59,
-        "col": 29,
-        "RoomName": "C-110",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
+          },
           {
             "text": "03:55-05:15",
             "AM_PM": "PM"
@@ -15648,31 +15656,6 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
-        "text": "Reserved for Quantum Workshop",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 64,
-          "left": 24,
-          "bottom": 64,
-          "right": 32
-        },
-        "row_idx": 63,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "D-IT Lab 3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Thursday",
-        "type": "ClassLab",
         "text": "Prog for AI Lab (AI-B)",
         "bgColor": "#274e13",
         "fgColor": "#274e13",
@@ -15823,7 +15806,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
-        "text": "Game Design (CS-A, G-3)",
+        "text": "Game Design (CS-A, G-3)Cancelled",
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
         "position": {
@@ -15873,7 +15856,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassLab",
-        "text": "Game Design (CS-A)",
+        "text": "Game Design (CS-A)Cancelled",
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {

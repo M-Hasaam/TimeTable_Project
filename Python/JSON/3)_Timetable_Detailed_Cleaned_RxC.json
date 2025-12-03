@@ -10433,6 +10433,19 @@
             "right": 21
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "SMD (CS-A)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 27
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -11308,6 +11321,19 @@
             "left": 14,
             "bottom": 32,
             "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "SMD (CS-B)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
+          "position": {
+            "top": 32,
+            "left": 19,
+            "bottom": 32,
+            "right": 22
           },
           "type": "ClassRoom"
         },
@@ -14144,38 +14170,12 @@
         },
         {
           "col": 19,
-          "text": "SMD (CS-B)",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "CY Ideathone",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 60,
             "left": 19,
-            "bottom": 60,
-            "right": 22
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 24,
-          "text": "SMD (CS-A)",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
-          "position": {
-            "top": 60,
-            "left": 24,
-            "bottom": 60,
-            "right": 27
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 29,
-          "text": "Reserved for Suventure",
-          "bgColor": "#d9d9d9",
-          "fgColor": "#d9d9d9",
-          "position": {
-            "top": 60,
-            "left": 29,
             "bottom": 60,
             "right": 32
           },
@@ -14490,19 +14490,6 @@
             "right": 22
           },
           "type": "ClassLab"
-        },
-        {
-          "col": 24,
-          "text": "Reserved for Quantum Workshop",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 64,
-            "left": 24,
-            "bottom": 64,
-            "right": 32
-          },
-          "type": "ClassLab"
         }
       ]
     },
@@ -14677,7 +14664,7 @@
         },
         {
           "col": 4,
-          "text": "Game Design (CS-A, G-3)",
+          "text": "Game Design (CS-A, G-3)Cancelled",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
@@ -14703,7 +14690,7 @@
         },
         {
           "col": 24,
-          "text": "Game Design (CS-A)",
+          "text": "Game Design (CS-A)Cancelled",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
