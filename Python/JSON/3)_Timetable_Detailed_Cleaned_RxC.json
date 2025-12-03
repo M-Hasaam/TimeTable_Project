@@ -21498,7 +21498,7 @@
         },
         {
           "col": 14,
-          "text": "Reserved",
+          "text": "Reserved for Sir Talha",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -22756,6 +22756,19 @@
             "left": 19,
             "bottom": 8,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Adv Algo (CS)ReSch",
+          "bgColor": "#66ffff",
+          "fgColor": "#66ffff",
+          "position": {
+            "top": 8,
+            "left": 29,
+            "bottom": 8,
+            "right": 32
           },
           "type": "ClassRoom"
         },
@@ -24046,6 +24059,19 @@
             "left": 19,
             "bottom": 19,
             "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 19,
+            "left": 24,
+            "bottom": 19,
+            "right": 27
           },
           "type": "ClassRoom"
         },
@@ -28781,6 +28807,19 @@
           "type": "ClassLab"
         },
         {
+          "col": 14,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 70,
+            "left": 14,
+            "bottom": 70,
+            "right": 22
+          },
+          "type": "ClassLab"
+        },
+        {
           "col": 24,
           "text": "Data St Lab (SE-A) ReSch",
           "bgColor": "#85200c",
@@ -31592,6 +31631,45 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for Sir Talha",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 4,
+            "bottom": 31,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Sir Talha",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 9,
+            "bottom": 31,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Sir Talha",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 14,
+            "bottom": 31,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -31623,6 +31701,71 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 4,
+            "bottom": 32,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 9,
+            "bottom": 32,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 14,
+            "bottom": 32,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 22,
+            "bottom": 32,
+            "right": 25
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 27,
+          "text": "Reserved for Ms. Mubrra",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 32,
+            "left": 27,
+            "bottom": 32,
+            "right": 30
+          },
+          "type": "ClassRoom"
         }
       ]
     },
