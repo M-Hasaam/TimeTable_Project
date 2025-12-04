@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-04 12:42:53 UTC",
-    "local_time_pkt": "2025-12-04 05:42:53 PM PKT"
+    "last_updated_utc": "2025-12-04 13:36:22 UTC",
+    "local_time_pkt": "2025-12-04 06:36:22 PM PKT"
   },
   "BS": {
     "AI": {
@@ -19565,6 +19565,150 @@
                         {
                           "text": "02:30-05:15",
                           "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "reserved": {
+        "null": {
+          "null": {
+            "Friday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "reserved",
+                    "type": "Class",
+                    "location": "D-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "10:00",
+                    "AM_PM": "AM",
+                    "value": 600
+                  },
+                  "end": {
+                    "text": "11:20",
+                    "AM_PM": "AM",
+                    "value": 680
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "reserved",
+                    "type": "Class",
+                    "location": "D-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "10:00-11:20",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "reserved",
+                    "type": "Class",
+                    "location": "D-306",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-306",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "10:00",
+                    "AM_PM": "AM",
+                    "value": 600
+                  },
+                  "end": {
+                    "text": "11:20",
+                    "AM_PM": "AM",
+                    "value": 680
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "reserved",
+                    "type": "Class",
+                    "location": "D-306",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "reserved",
+                      "CourseBatch": "",
+                      "RoomName": "D-306",
+                      "TimeIntervals": [
+                        {
+                          "text": "10:00-11:20",
+                          "AM_PM": "AM"
                         }
                       ]
                     }

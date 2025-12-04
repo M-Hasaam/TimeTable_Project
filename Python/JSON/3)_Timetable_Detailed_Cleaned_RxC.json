@@ -10293,6 +10293,32 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 4,
+            "bottom": 23,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 9,
+            "bottom": 23,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "Comp Net (DS-B) ReSch",
           "bgColor": "#b4a7d6",
@@ -10335,6 +10361,32 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 4,
+            "bottom": 24,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 9,
+            "bottom": 24,
+            "right": 12
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,
