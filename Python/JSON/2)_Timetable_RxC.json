@@ -3266,7 +3266,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "fyp",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -3905,9 +3905,9 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Deep Learning (DS) ReSch",
+          "bgColor": "#ff9900",
+          "fgColor": "#ff9900",
           "position": {
             "top": 16,
             "left": 29,
@@ -5344,7 +5344,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {

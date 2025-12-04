@@ -3532,7 +3532,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "fyp",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -3541,7 +3541,7 @@
             "bottom": 13,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -4223,16 +4223,16 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Deep Learning (DS) ReSch",
+          "bgColor": "#ff9900",
+          "fgColor": "#ff9900",
           "position": {
             "top": 16,
             "left": 29,
             "bottom": 16,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -5779,7 +5779,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5788,7 +5788,7 @@
             "bottom": 23,
             "right": 15
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 16,

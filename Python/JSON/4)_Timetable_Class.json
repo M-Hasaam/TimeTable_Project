@@ -927,6 +927,31 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
+        "text": "fyp",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 13,
+          "left": 19,
+          "bottom": 13,
+          "right": 22
+        },
+        "row_idx": 12,
+        "col": 19,
+        "RoomName": "C-307",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
         "text": "Func Eng (DS-B) 02:30-04:15",
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
@@ -1414,6 +1439,31 @@
           }
         ],
         "CourseBatch": "BS SE (2024)"
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Deep Learning (DS) ReSch",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 16,
+          "left": 29,
+          "bottom": 16,
+          "right": 32
+        },
+        "row_idx": 15,
+        "col": 29,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "MS Electives (All Prgrms)"
       },
       {
         "sheet": "Thursday",
@@ -2155,6 +2205,31 @@
         "TimeIntervals": [
           {
             "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Thursday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 23,
+          "left": 14,
+          "bottom": 23,
+          "right": 15
+        },
+        "row_idx": 22,
+        "col": 14,
+        "RoomName": "C-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
             "AM_PM": "AM"
           }
         ],
