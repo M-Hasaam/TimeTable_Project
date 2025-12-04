@@ -5579,7 +5579,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for Discerte Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5588,7 +5588,7 @@
             "bottom": 22,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -5605,7 +5605,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved for Discerte Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5614,7 +5614,7 @@
             "bottom": 22,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -16368,7 +16368,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved forAlgo Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16377,7 +16377,7 @@
             "bottom": 73,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 33,

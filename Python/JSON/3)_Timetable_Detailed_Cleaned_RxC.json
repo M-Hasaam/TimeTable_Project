@@ -3205,6 +3205,32 @@
             "right": 22
           },
           "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for Discerte Demo",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 24,
+            "bottom": 22,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for Discerte Demo",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 29,
+            "bottom": 22,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -7947,6 +7973,19 @@
             "left": 14,
             "bottom": 73,
             "right": 22
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 24,
+          "text": "Reserved forAlgo Demo",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 73,
+            "left": 24,
+            "bottom": 73,
+            "right": 32
           },
           "type": "ClassLab"
         }
