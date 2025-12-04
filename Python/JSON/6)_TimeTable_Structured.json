@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-04 06:31:38 UTC",
-    "local_time_pkt": "2025-12-04 11:31:38 AM PKT"
+    "last_updated_utc": "2025-12-04 07:20:49 UTC",
+    "local_time_pkt": "2025-12-04 12:20:49 PM PKT"
   },
   "BS": {
     "AI": {
@@ -5266,6 +5266,46 @@
             }
           ],
           "Subsections": {
+            "H1": {
+              "Thursday": [
+                {
+                  "time": {
+                    "start": {
+                      "text": "01:00",
+                      "AM_PM": "PM",
+                      "value": 780
+                    },
+                    "end": {
+                      "text": "02:20",
+                      "AM_PM": "PM",
+                      "value": 860
+                    }
+                  },
+                  "classes": [
+                    {
+                      "name": "Func Eng Lab",
+                      "type": "Lab",
+                      "location": "C-307",
+                      "sub_Section": null,
+                      "info": [
+                        "ReSchedule"
+                      ],
+                      "detailed": {
+                        "Text": "Func Eng Lab (CS-H1)ReSch",
+                        "CourseBatch": "BS CS (2025)",
+                        "RoomName": "C-307",
+                        "TimeIntervals": [
+                          {
+                            "text": "01:00-02:20",
+                            "AM_PM": "PM"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
             "H2": {
               "Friday": [
                 {
@@ -19040,48 +19080,6 @@
                       "TimeIntervals": [
                         {
                           "text": "06:45-08:05",
-                          "AM_PM": "PM"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      },
-      "fyp": {
-        "null": {
-          "null": {
-            "Thursday": [
-              {
-                "time": {
-                  "start": {
-                    "text": "01:00",
-                    "AM_PM": "PM",
-                    "value": 780
-                  },
-                  "end": {
-                    "text": "02:20",
-                    "AM_PM": "PM",
-                    "value": 860
-                  }
-                },
-                "classes": [
-                  {
-                    "name": "fyp",
-                    "type": "Class",
-                    "location": "C-307",
-                    "sub_Section": null,
-                    "info": [],
-                    "detailed": {
-                      "Text": "fyp",
-                      "CourseBatch": "",
-                      "RoomName": "C-307",
-                      "TimeIntervals": [
-                        {
-                          "text": "01:00-02:20",
                           "AM_PM": "PM"
                         }
                       ]

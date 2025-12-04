@@ -1852,9 +1852,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "fyp",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Func Eng Lab (CS-H1)ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
         "position": {
           "top": 13,
           "left": 19,
@@ -1872,16 +1872,20 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": null,
+        "CourseBatch": "BS CS (2025)",
         "ParsedSubject": {
-          "subject": "fyp",
-          "course": [],
-          "section": [],
+          "subject": "Func Eng Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "H1"
+          ],
           "batch": null,
           "subsection": null,
           "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
+          "is_reSchedule": true,
+          "isLab": true,
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
@@ -1890,9 +1894,9 @@
           "AM_PM": null
         },
         "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }

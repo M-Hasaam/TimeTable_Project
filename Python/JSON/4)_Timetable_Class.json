@@ -927,9 +927,9 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "fyp",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Func Eng Lab (CS-H1)ReSch",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
         "position": {
           "top": 13,
           "left": 19,
@@ -947,7 +947,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": null
+        "CourseBatch": "BS CS (2025)"
       },
       {
         "sheet": "Thursday",
