@@ -21201,7 +21201,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -21210,7 +21210,7 @@
             "bottom": 21,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -22401,7 +22401,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -22410,7 +22410,7 @@
             "bottom": 27,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -22614,7 +22614,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -22623,7 +22623,7 @@
             "bottom": 28,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -24292,7 +24292,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Maryam Sana",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24301,7 +24301,7 @@
             "bottom": 36,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -24318,7 +24318,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Reserved for Maryam Sana",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24327,7 +24327,7 @@
             "bottom": 36,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -24344,7 +24344,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Maryam Sana",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24353,7 +24353,7 @@
             "bottom": 36,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,

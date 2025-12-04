@@ -10179,6 +10179,19 @@
           "type": "RoomName"
         },
         {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 9,
+            "bottom": 21,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "Comp Net (CS, 22) ReSch",
           "bgColor": "#ffff00",
@@ -10469,6 +10482,19 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 4,
+            "bottom": 27,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 9,
           "text": "Reserved for Dr Hina Ayaz",
           "bgColor": "#ffffff",
@@ -10537,6 +10563,19 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 4,
+            "bottom": 28,
+            "right": 7
+          },
+          "type": "ClassRoom"
         },
         {
           "col": 14,
@@ -11097,6 +11136,45 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for Maryam Sana",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 36,
+            "left": 4,
+            "bottom": 36,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Maryam Sana",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 36,
+            "left": 9,
+            "bottom": 36,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Maryam Sana",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 36,
+            "left": 14,
+            "bottom": 36,
+            "right": 17
+          },
+          "type": "ClassRoom"
         }
       ]
     },

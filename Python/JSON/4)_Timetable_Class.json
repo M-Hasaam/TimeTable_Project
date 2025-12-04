@@ -10033,6 +10033,31 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 9,
+          "bottom": 21,
+          "right": 12
+        },
+        "row_idx": 20,
+        "col": 9,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Comp Net (CS, 22) ReSch",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
@@ -10241,6 +10266,31 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 27,
+          "left": 4,
+          "bottom": 27,
+          "right": 7
+        },
+        "row_idx": 26,
+        "col": 4,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "Reserved for Dr Hina Ayaz",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -10309,6 +10359,31 @@
           {
             "text": "02:30-03:50",
             "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 28,
+          "left": 4,
+          "bottom": 28,
+          "right": 7
+        },
+        "row_idx": 27,
+        "col": 4,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
           }
         ],
         "CourseBatch": null
@@ -10907,6 +10982,81 @@
         "row_idx": 34,
         "col": 14,
         "RoomName": "D-405",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Maryam Sana",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 36,
+          "left": 4,
+          "bottom": 36,
+          "right": 7
+        },
+        "row_idx": 35,
+        "col": 4,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Maryam Sana",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 36,
+          "left": 9,
+          "bottom": 36,
+          "right": 12
+        },
+        "row_idx": 35,
+        "col": 9,
+        "RoomName": "D-406",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
+        "text": "Reserved for Maryam Sana",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 36,
+          "left": 14,
+          "bottom": 36,
+          "right": 17
+        },
+        "row_idx": 35,
+        "col": 14,
+        "RoomName": "D-406",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
