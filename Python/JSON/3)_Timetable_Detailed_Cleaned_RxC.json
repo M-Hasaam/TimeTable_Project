@@ -2727,6 +2727,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 29,
+          "text": "Reserve",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 17,
+            "left": 29,
+            "bottom": 17,
+            "right": 32
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-314",
           "bgColor": "#a5a5a5",
@@ -8188,7 +8201,7 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (CY-C2)Cancelled",
+          "text": "Func Eng Lab (CY-C2)Cancelled Reserved",
           "bgColor": "#0000ff",
           "fgColor": "#0000ff",
           "position": {

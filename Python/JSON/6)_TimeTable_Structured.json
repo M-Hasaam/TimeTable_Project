@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-04 09:24:35 UTC",
-    "local_time_pkt": "2025-12-04 02:24:35 PM PKT"
+    "last_updated_utc": "2025-12-04 10:23:47 UTC",
+    "local_time_pkt": "2025-12-04 03:23:47 PM PKT"
   },
   "BS": {
     "AI": {
@@ -7261,7 +7261,7 @@
                         "Cancelled"
                       ],
                       "detailed": {
-                        "Text": "Func Eng Lab (CY-C2)Cancelled",
+                        "Text": "Func Eng Lab (CY-C2)Cancelled Reserved",
                         "CourseBatch": "BS CY (2025)",
                         "RoomName": "A-CALL-1",
                         "TimeIntervals": [
@@ -15976,6 +15976,48 @@
                       "TimeIntervals": [
                         {
                           "text": "01:00-02:20",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserve": {
+        "null": {
+          "null": {
+            "Thursday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "03:55",
+                    "AM_PM": "PM",
+                    "value": 955
+                  },
+                  "end": {
+                    "text": "05:15",
+                    "AM_PM": "PM",
+                    "value": 1035
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserve",
+                    "type": "Class",
+                    "location": "C-311",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserve",
+                      "CourseBatch": "",
+                      "RoomName": "C-311",
+                      "TimeIntervals": [
+                        {
+                          "text": "03:55-05:15",
                           "AM_PM": "PM"
                         }
                       ]
