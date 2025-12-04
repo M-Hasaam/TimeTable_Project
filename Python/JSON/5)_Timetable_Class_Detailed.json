@@ -19771,6 +19771,62 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
+        "text": "Islamic (SE-D) 09:00-11:00 ReSch",
+        "bgColor": "#e62c06",
+        "fgColor": "#e62c06",
+        "position": {
+          "top": 20,
+          "left": 6,
+          "bottom": 20,
+          "right": 11
+        },
+        "row_idx": 19,
+        "col": 6,
+        "RoomName": "D-302",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          },
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS SE (2025)",
+        "ParsedSubject": {
+          "subject": "Islamic",
+          "course": [
+            "SE"
+          ],
+          "section": [
+            "D"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": "09:00-11:00",
+          "is_reSchedule": true,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": "AM"
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "SE",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassRoom",
         "text": "OOP (CS-A)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",

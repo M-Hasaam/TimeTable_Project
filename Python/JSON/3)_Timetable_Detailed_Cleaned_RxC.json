@@ -10031,6 +10031,19 @@
           "type": "RoomName"
         },
         {
+          "col": 6,
+          "text": "Islamic (SE-D) 09:00-11:00 ReSch",
+          "bgColor": "#e62c06",
+          "fgColor": "#e62c06",
+          "position": {
+            "top": 20,
+            "left": 6,
+            "bottom": 20,
+            "right": 11
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 14,
           "text": "OOP (CS-A)",
           "bgColor": "#ffff00",
