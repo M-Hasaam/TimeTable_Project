@@ -1699,6 +1699,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 20,
+          "text": "Tutorial (25)",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
+          "position": {
+            "top": 9,
+            "left": 20,
+            "bottom": 9,
+            "right": 23
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 24,
           "text": "Ideology of Pak (CS-G) 02:30-04:15Cancelled",
           "bgColor": "#ffb740",
@@ -1822,9 +1835,9 @@
         },
         {
           "col": 20,
-          "text": "Tutorial (25)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 10,
             "left": 20,
@@ -5481,7 +5494,7 @@
         },
         {
           "col": 14,
-          "text": "OS (CY-A, 22)",
+          "text": "OS (CY-A, 22)Cancelled",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -9441,6 +9454,32 @@
             "left": 14,
             "bottom": 12,
             "right": 18
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 22,
+          "text": "Web (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 12,
+            "left": 22,
+            "bottom": 12,
+            "right": 25
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 27,
+          "text": "Web (CY-B) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
+          "position": {
+            "top": 12,
+            "left": 27,
+            "bottom": 12,
+            "right": 30
           },
           "type": "ClassRoom"
         },

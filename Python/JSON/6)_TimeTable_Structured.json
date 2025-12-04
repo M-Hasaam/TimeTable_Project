@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-04 07:20:49 UTC",
-    "local_time_pkt": "2025-12-04 12:20:49 PM PKT"
+    "last_updated_utc": "2025-12-04 08:28:26 UTC",
+    "local_time_pkt": "2025-12-04 01:28:26 PM PKT"
   },
   "BS": {
     "AI": {
@@ -6110,6 +6110,44 @@
                 }
               ]
             }
+          ],
+          "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "02:30",
+                  "AM_PM": "PM",
+                  "value": 870
+                },
+                "end": {
+                  "text": "03:50",
+                  "AM_PM": "PM",
+                  "value": 950
+                }
+              },
+              "classes": [
+                {
+                  "name": "Web",
+                  "type": "Class",
+                  "location": "C-305",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Web (CY-A) ReSch",
+                    "CourseBatch": "BS CY (2023)",
+                    "RoomName": "C-305",
+                    "TimeIntervals": [
+                      {
+                        "text": "02:30-03:50",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
           ]
         },
         "B": {
@@ -6252,6 +6290,42 @@
             }
           ],
           "Friday": [
+            {
+              "time": {
+                "start": {
+                  "text": "03:55",
+                  "AM_PM": "PM",
+                  "value": 955
+                },
+                "end": {
+                  "text": "05:15",
+                  "AM_PM": "PM",
+                  "value": 1035
+                }
+              },
+              "classes": [
+                {
+                  "name": "Web",
+                  "type": "Class",
+                  "location": "C-305",
+                  "sub_Section": null,
+                  "info": [
+                    "ReSchedule"
+                  ],
+                  "detailed": {
+                    "Text": "Web (CY-B) ReSch",
+                    "CourseBatch": "BS CY (2023)",
+                    "RoomName": "C-305",
+                    "TimeIntervals": [
+                      {
+                        "text": "03:55-05:15",
+                        "AM_PM": "PM"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "time": {
                 "start": {
@@ -12442,9 +12516,11 @@
                     "type": "Class",
                     "location": "D-406",
                     "sub_Section": null,
-                    "info": [],
+                    "info": [
+                      "Cancelled"
+                    ],
                     "detailed": {
-                      "Text": "OS (CY-A, 22)",
+                      "Text": "OS (CY-A, 22)Cancelled",
                       "CourseBatch": "Repeat Courses",
                       "RoomName": "D-406",
                       "TimeIntervals": [
@@ -13096,13 +13172,13 @@
                   {
                     "name": "Tutorial",
                     "type": "Class",
-                    "location": "C-303",
+                    "location": "C-302",
                     "sub_Section": null,
                     "info": [],
                     "detailed": {
                       "Text": "Tutorial (25)",
                       "CourseBatch": "",
-                      "RoomName": "C-303",
+                      "RoomName": "C-302",
                       "TimeIntervals": [
                         {
                           "text": "01:00-02:20",
@@ -15915,6 +15991,40 @@
         "null": {
           "null": {
             "Thursday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "01:00",
+                    "AM_PM": "PM",
+                    "value": 780
+                  },
+                  "end": {
+                    "text": "02:20",
+                    "AM_PM": "PM",
+                    "value": 860
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "C-303",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "C-303",
+                      "TimeIntervals": [
+                        {
+                          "text": "01:00-02:20",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
               {
                 "time": {
                   "start": {

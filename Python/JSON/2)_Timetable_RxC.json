@@ -2430,24 +2430,12 @@
         },
         {
           "col": 20,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Tutorial (25)",
+          "bgColor": "#b7b7b7",
+          "fgColor": "#b7b7b7",
           "position": {
             "top": 9,
             "left": 20,
-            "bottom": 9,
-            "right": 22
-          }
-        },
-        {
-          "col": 23,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 9,
-            "left": 23,
             "bottom": 9,
             "right": 23
           }
@@ -2627,9 +2615,9 @@
         },
         {
           "col": 20,
-          "text": "Tutorial (25)",
-          "bgColor": "#b7b7b7",
-          "fgColor": "#b7b7b7",
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 10,
             "left": 20,
@@ -10158,7 +10146,7 @@
         },
         {
           "col": 14,
-          "text": "OS (CY-A, 22)",
+          "text": "OS (CY-A, 22)Cancelled",
           "bgColor": "#ffff00",
           "fgColor": "#ffff00",
           "position": {
@@ -17921,9 +17909,9 @@
         },
         {
           "col": 22,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Web (CY-A) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
           "position": {
             "top": 12,
             "left": 22,
@@ -17945,9 +17933,9 @@
         },
         {
           "col": 27,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Web (CY-B) ReSch",
+          "bgColor": "#599dda",
+          "fgColor": "#599dda",
           "position": {
             "top": 12,
             "left": 27,
