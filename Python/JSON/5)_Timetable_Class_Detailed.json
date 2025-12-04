@@ -1112,7 +1112,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "PF (CS-H)",
+        "text": "PF (CS-H)Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -1149,7 +1149,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },
@@ -1696,7 +1696,7 @@
       {
         "sheet": "Thursday",
         "type": "ClassRoom",
-        "text": "PF (CS-J)",
+        "text": "PF (CS-J)Cancelled",
         "bgColor": "#ffb740",
         "fgColor": "#ffb740",
         "position": {
@@ -1733,7 +1733,7 @@
           "isTutorial": false,
           "is_international": false,
           "is_PHD": false,
-          "is_cancelled": false,
+          "is_cancelled": true,
           "RoomNo": null,
           "AM_PM": null
         },

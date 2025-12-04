@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-04 03:18:45 UTC",
-    "local_time_pkt": "2025-12-04 08:18:45 AM PKT"
+    "last_updated_utc": "2025-12-04 04:30:27 UTC",
+    "local_time_pkt": "2025-12-04 09:30:27 AM PKT"
   },
   "BS": {
     "AI": {
@@ -5141,9 +5141,11 @@
                   "type": "Class",
                   "location": "C-304",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "PF (CS-H)",
+                    "Text": "PF (CS-H)Cancelled",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-304",
                     "TimeIntervals": [
@@ -5399,9 +5401,11 @@
                   "type": "Class",
                   "location": "C-307",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "PF (CS-J)",
+                    "Text": "PF (CS-J)Cancelled",
                     "CourseBatch": "BS CS (2025)",
                     "RoomName": "C-307",
                     "TimeIntervals": [

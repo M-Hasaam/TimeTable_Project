@@ -1931,7 +1931,7 @@
         },
         {
           "col": 9,
-          "text": "PF (CS-H)",
+          "text": "PF (CS-H)Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -2162,7 +2162,7 @@
         },
         {
           "col": 4,
-          "text": "PF (CS-J)",
+          "text": "PF (CS-J)Cancelled",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
