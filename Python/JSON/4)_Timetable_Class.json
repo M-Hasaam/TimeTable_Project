@@ -8960,7 +8960,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Islamic (SE-A) 02:30-04:15",
+        "text": "Islamic (SE-A) 02:00-03:45",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
@@ -11170,7 +11170,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -11195,7 +11195,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -11220,7 +11220,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -11245,7 +11245,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -11270,7 +11270,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -11320,17 +11320,17 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved by Ms. Maryam Abid",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
           "top": 38,
-          "left": 9,
+          "left": 11,
           "bottom": 38,
-          "right": 12
+          "right": 17
         },
         "row_idx": 37,
-        "col": 9,
+        "col": 11,
         "RoomName": "D-412",
         "LabName": null,
         "SectionHeader": "Room",
@@ -11338,28 +11338,7 @@
           {
             "text": "10:00-11:20",
             "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 38,
-          "left": 14,
-          "bottom": 38,
-          "right": 17
-        },
-        "row_idx": 37,
-        "col": 14,
-        "RoomName": "D-412",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
+          },
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"

@@ -9114,7 +9114,7 @@
         },
         {
           "col": 22,
-          "text": "Islamic (SE-A) 02:30-04:15",
+          "text": "Islamic (SE-A) 02:00-03:45",
           "bgColor": "#e62c06",
           "fgColor": "#e62c06",
           "position": {
@@ -11261,7 +11261,7 @@
         },
         {
           "col": 4,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved for Discrete Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11274,7 +11274,7 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved for Discrete Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11287,7 +11287,7 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved for Discrete Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11300,7 +11300,7 @@
         },
         {
           "col": 22,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved for Discrete Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11313,7 +11313,7 @@
         },
         {
           "col": 27,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved for Discrete Demo",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11369,26 +11369,13 @@
           "type": "ClassRoom"
         },
         {
-          "col": 9,
-          "text": "FYP/Thesis Evaluations",
+          "col": 11,
+          "text": "Reserved by Ms. Maryam Abid",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 38,
-            "left": 9,
-            "bottom": 38,
-            "right": 12
-          },
-          "type": "ClassRoom"
-        },
-        {
-          "col": 14,
-          "text": "FYP/Thesis Evaluations",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 38,
-            "left": 14,
+            "left": 11,
             "bottom": 38,
             "right": 17
           },

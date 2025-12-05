@@ -18083,7 +18083,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "Islamic (SE-A) 02:30-04:15",
+        "text": "Islamic (SE-A) 02:00-03:45",
         "bgColor": "#e62c06",
         "fgColor": "#e62c06",
         "position": {
@@ -18118,7 +18118,7 @@
           ],
           "batch": null,
           "subsection": null,
-          "time_slot": "02:30-04:15",
+          "time_slot": "02:00-03:45",
           "is_reSchedule": false,
           "isLab": false,
           "isTutorial": false,
@@ -22449,7 +22449,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -22471,7 +22471,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Discrete Demo",
           "course": [],
           "section": [],
           "batch": null,
@@ -22497,7 +22497,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -22519,7 +22519,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Discrete Demo",
           "course": [],
           "section": [],
           "batch": null,
@@ -22545,7 +22545,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -22567,7 +22567,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Discrete Demo",
           "course": [],
           "section": [],
           "batch": null,
@@ -22593,7 +22593,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -22615,7 +22615,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Discrete Demo",
           "course": [],
           "section": [],
           "batch": null,
@@ -22641,7 +22641,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved for Discrete Demo",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -22663,7 +22663,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved for Discrete Demo",
           "course": [],
           "section": [],
           "batch": null,
@@ -22737,17 +22737,17 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved by Ms. Maryam Abid",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
           "top": 38,
-          "left": 9,
+          "left": 11,
           "bottom": 38,
-          "right": 12
+          "right": 17
         },
         "row_idx": 37,
-        "col": 9,
+        "col": 11,
         "RoomName": "D-412",
         "LabName": null,
         "SectionHeader": "Room",
@@ -22755,51 +22755,7 @@
           {
             "text": "10:00-11:20",
             "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Friday",
-        "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 38,
-          "left": 14,
-          "bottom": 38,
-          "right": 17
-        },
-        "row_idx": 37,
-        "col": 14,
-        "RoomName": "D-412",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
+          },
           {
             "text": "11:30-12:50",
             "AM_PM": "AM"
@@ -22807,7 +22763,7 @@
         ],
         "CourseBatch": null,
         "ParsedSubject": {
-          "subject": "FYP/Thesis Evaluations",
+          "subject": "Reserved by Ms. Maryam Abid",
           "course": [],
           "section": [],
           "batch": null,
