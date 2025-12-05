@@ -3918,7 +3918,7 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -3931,7 +3931,7 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5867,6 +5867,32 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 65,
+            "left": 4,
+            "bottom": 65,
+            "right": 17
+          },
+          "type": "ClassLab"
+        },
+        {
+          "col": 22,
+          "text": "Reserved for CY FEST",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 65,
+            "left": 22,
+            "bottom": 65,
+            "right": 30
+          },
+          "type": "ClassLab"
         }
       ]
     },

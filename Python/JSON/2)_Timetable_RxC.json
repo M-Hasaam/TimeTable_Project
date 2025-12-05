@@ -7969,7 +7969,7 @@
         },
         {
           "col": 9,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -7993,7 +7993,7 @@
         },
         {
           "col": 14,
-          "text": "FYP/Thesis Evaluations",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -12095,36 +12095,12 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for CY FEST",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
             "top": 65,
             "left": 4,
-            "bottom": 65,
-            "right": 12
-          }
-        },
-        {
-          "col": 13,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 65,
-            "left": 13,
-            "bottom": 65,
-            "right": 13
-          }
-        },
-        {
-          "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 65,
-            "left": 14,
             "bottom": 65,
             "right": 17
           }
@@ -12143,7 +12119,7 @@
         },
         {
           "col": 22,
-          "text": "",
+          "text": "Reserved for CY FEST",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {

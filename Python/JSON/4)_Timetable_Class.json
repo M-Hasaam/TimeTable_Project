@@ -2588,7 +2588,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -2613,7 +2613,7 @@
       {
         "sheet": "Friday",
         "type": "ClassRoom",
-        "text": "FYP/Thesis Evaluations",
+        "text": "Reserved",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -4719,6 +4719,56 @@
           }
         ],
         "CourseBatch": "BS CY (2023)"
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Reserved for CY FEST",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 65,
+          "left": 4,
+          "bottom": 65,
+          "right": 17
+        },
+        "row_idx": 64,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Friday",
+        "type": "ClassLab",
+        "text": "Reserved for CY FEST",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 65,
+          "left": 22,
+          "bottom": 65,
+          "right": 30
+        },
+        "row_idx": 64,
+        "col": 22,
+        "RoomName": null,
+        "LabName": "A-Mehran 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
       },
       {
         "sheet": "Friday",
