@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-05 09:21:01 UTC",
-    "local_time_pkt": "2025-12-05 02:21:01 PM PKT"
+    "last_updated_utc": "2025-12-05 10:21:23 UTC",
+    "local_time_pkt": "2025-12-05 03:21:23 PM PKT"
   },
   "BS": {
     "AI": {
@@ -277,9 +277,11 @@
                   "type": "Lab",
                   "location": "D-IT Lab 2",
                   "sub_Section": null,
-                  "info": [],
+                  "info": [
+                    "Cancelled"
+                  ],
                   "detailed": {
-                    "Text": "ML Lab (AI-B)",
+                    "Text": "ML Lab (AI-B)Cancelled",
                     "CourseBatch": "BS AI (2023)",
                     "RoomName": "D-IT Lab 2",
                     "TimeIntervals": [
