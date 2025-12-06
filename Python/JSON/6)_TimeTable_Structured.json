@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-06 05:52:32 UTC",
-    "local_time_pkt": "2025-12-06 10:52:32 AM PKT",
+    "last_updated_utc": "2025-12-06 06:27:56 UTC",
+    "local_time_pkt": "2025-12-06 11:27:56 AM PKT",
     "days_included": [
       "Friday",
       "Monday",
@@ -2473,7 +2473,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "COAL (CS-A)",
+                    "Text": "COAL (CS-A) NC",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "C-402",
                     "TimeIntervals": [
@@ -2691,7 +2691,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Discrete (CS-D)",
+                    "Text": "Discrete (CS-D) NC",
                     "CourseBatch": "BS CS (2024)",
                     "RoomName": "C-405",
                     "TimeIntervals": [
@@ -3659,7 +3659,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "App ML (CY-B)",
+                    "Text": "App ML (CY-B) NC",
                     "CourseBatch": "BS CY (2022)",
                     "RoomName": "C-408",
                     "TimeIntervals": [
@@ -3693,7 +3693,7 @@
                   "sub_Section": null,
                   "info": [],
                   "detailed": {
-                    "Text": "Info Assur (CY-B)",
+                    "Text": "Info Assur (CY-B) NC",
                     "CourseBatch": "BS CY (2022)",
                     "RoomName": "C-409",
                     "TimeIntervals": [
@@ -6339,7 +6339,7 @@
                     "ReSchedule"
                   ],
                   "detailed": {
-                    "Text": "Intro to SE (SE-A)  ReSch NC",
+                    "Text": "Intro to SE (SE-A) ReSch NC",
                     "CourseBatch": "BS SE (2024)",
                     "RoomName": "C-310",
                     "TimeIntervals": [

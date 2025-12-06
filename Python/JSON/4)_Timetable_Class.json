@@ -8239,7 +8239,7 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Intro to SE (SE-A)  ReSch NC",
+        "text": "Intro to SE (SE-A) ReSch NC",
         "bgColor": "#85200c",
         "fgColor": "#85200c",
         "position": {
@@ -8539,7 +8539,7 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "COAL (CS-A)",
+        "text": "COAL (CS-A) NC",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -8814,7 +8814,7 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Discrete (CS-D)",
+        "text": "Discrete (CS-D) NC",
         "bgColor": "#6d5200",
         "fgColor": "#6d5200",
         "position": {
@@ -9039,7 +9039,7 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "App ML (CY-B)",
+        "text": "App ML (CY-B) NC",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
         "position": {
@@ -9143,7 +9143,7 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Info Assur (CY-B)",
+        "text": "Info Assur (CY-B) NC",
         "bgColor": "#abcceb",
         "fgColor": "#abcceb",
         "position": {

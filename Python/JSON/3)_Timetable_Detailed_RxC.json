@@ -35313,7 +35313,7 @@
         },
         {
           "col": 9,
-          "text": "Intro to SE (SE-A)  ReSch NC",
+          "text": "Intro to SE (SE-A) ReSch NC",
           "bgColor": "#85200c",
           "fgColor": "#85200c",
           "position": {
@@ -36030,7 +36030,7 @@
         },
         {
           "col": 9,
-          "text": "COAL (CS-A)",
+          "text": "COAL (CS-A) NC",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -36747,7 +36747,7 @@
         },
         {
           "col": 9,
-          "text": "Discrete (CS-D)",
+          "text": "Discrete (CS-D) NC",
           "bgColor": "#6d5200",
           "fgColor": "#6d5200",
           "position": {
@@ -37464,7 +37464,7 @@
         },
         {
           "col": 9,
-          "text": "App ML (CY-B)",
+          "text": "App ML (CY-B) NC",
           "bgColor": "#abcceb",
           "fgColor": "#abcceb",
           "position": {
@@ -37677,7 +37677,7 @@
         },
         {
           "col": 9,
-          "text": "Info Assur (CY-B)",
+          "text": "Info Assur (CY-B) NC",
           "bgColor": "#abcceb",
           "fgColor": "#abcceb",
           "position": {
