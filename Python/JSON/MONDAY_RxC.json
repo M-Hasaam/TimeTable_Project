@@ -1318,9 +1318,9 @@
       },
       {
         "col": 4,
-        "text": "",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "OOP (CS-A) ReSch",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
         "position": {
           "top": 8,
           "left": 4,
