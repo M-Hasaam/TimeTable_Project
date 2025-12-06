@@ -9938,6 +9938,58 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
+        "text": "Func Eng Lab (CS-G2)",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 45,
+          "left": 24,
+          "bottom": 45,
+          "right": 32
+        },
+        "row_idx": 44,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "D-IT Lab 4",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Func Eng Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "G2"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Saturday",
+        "type": "ClassLab",
         "text": "DB Lab (CY-A)",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -9983,6 +10035,110 @@
           "degree": null,
           "course": null,
           "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Saturday",
+        "type": "ClassLab",
+        "text": "OOP Lab (AI-B)",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 46,
+          "left": 24,
+          "bottom": 46,
+          "right": 32
+        },
+        "row_idx": 45,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "Repeat Courses",
+        "ParsedSubject": {
+          "subject": "OOP Lab",
+          "course": [
+            "AI"
+          ],
+          "section": [
+            "B"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "Repeat Courses",
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": true
+        }
+      },
+      {
+        "sheet": "Saturday",
+        "type": "ClassLab",
+        "text": "Func Eng Lab (CS-G1)",
+        "bgColor": "#ffb740",
+        "fgColor": "#ffb740",
+        "position": {
+          "top": 47,
+          "left": 24,
+          "bottom": 47,
+          "right": 32
+        },
+        "row_idx": 46,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2025)",
+        "ParsedSubject": {
+          "subject": "Func Eng Lab",
+          "course": [
+            "CS"
+          ],
+          "section": [
+            "G1"
+          ],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": "BS",
+          "course": "CS",
+          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }
@@ -10642,58 +10798,6 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "OOP Lab (AI-B)",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
-        "position": {
-          "top": 54,
-          "left": 24,
-          "bottom": 54,
-          "right": 32
-        },
-        "row_idx": 53,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "A-Mehran 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "Repeat Courses",
-        "ParsedSubject": {
-          "subject": "OOP Lab",
-          "course": [
-            "AI"
-          ],
-          "section": [
-            "B"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "Repeat Courses",
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": true
-        }
-      },
-      {
-        "sheet": "Saturday",
-        "type": "ClassLab",
         "text": "Func Eng Lab (CS-J1)",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -10791,58 +10895,6 @@
           "degree": null,
           "course": null,
           "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Saturday",
-        "type": "ClassLab",
-        "text": "Func Eng Lab (CS-G1)",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 55,
-          "left": 24,
-          "bottom": 55,
-          "right": 32
-        },
-        "row_idx": 54,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "A-Mehran 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)",
-        "ParsedSubject": {
-          "subject": "Func Eng Lab",
-          "course": [
-            "CS"
-          ],
-          "section": [
-            "G1"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CS",
-          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }
@@ -11043,58 +11095,6 @@
           "degree": null,
           "course": null,
           "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Saturday",
-        "type": "ClassLab",
-        "text": "Func Eng Lab (CS-G2)",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
-        "position": {
-          "top": 58,
-          "left": 24,
-          "bottom": 58,
-          "right": 32
-        },
-        "row_idx": 57,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "A-CALL-3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": "BS CS (2025)",
-        "ParsedSubject": {
-          "subject": "Func Eng Lab",
-          "course": [
-            "CS"
-          ],
-          "section": [
-            "G2"
-          ],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": "BS",
-          "course": "CS",
-          "batch": "2025",
           "is_elective": false,
           "is_repeat": false
         }

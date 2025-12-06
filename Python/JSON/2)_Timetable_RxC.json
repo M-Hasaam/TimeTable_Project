@@ -26758,9 +26758,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng Lab (CS-G2)",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 45,
             "left": 24,
@@ -26883,9 +26883,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "OOP Lab (AI-B)",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
           "position": {
             "top": 46,
             "left": 24,
@@ -27008,9 +27008,9 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Func Eng Lab (CS-G1)",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
           "position": {
             "top": 47,
             "left": 24,
@@ -27883,9 +27883,9 @@
         },
         {
           "col": 24,
-          "text": "OOP Lab (AI-B)",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 54,
             "left": 24,
@@ -28008,9 +28008,9 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (CS-G1)",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 55,
             "left": 24,
@@ -28383,9 +28383,9 @@
         },
         {
           "col": 24,
-          "text": "Func Eng Lab (CS-G2)",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 58,
             "left": 24,

@@ -9491,6 +9491,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 24,
+          "text": "Func Eng Lab (CS-G2)",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 45,
+            "left": 24,
+            "bottom": 45,
+            "right": 32
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -9535,6 +9548,19 @@
             "right": 12
           },
           "type": "ClassLab"
+        },
+        {
+          "col": 24,
+          "text": "OOP Lab (AI-B)",
+          "bgColor": "#ffff00",
+          "fgColor": "#ffff00",
+          "position": {
+            "top": 46,
+            "left": 24,
+            "bottom": 46,
+            "right": 32
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -9566,6 +9592,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 24,
+          "text": "Func Eng Lab (CS-G1)",
+          "bgColor": "#ffb740",
+          "fgColor": "#ffb740",
+          "position": {
+            "top": 47,
+            "left": 24,
+            "bottom": 47,
+            "right": 32
+          },
+          "type": "ClassLab"
         }
       ]
     },
@@ -9952,19 +9991,6 @@
             "right": 12
           },
           "type": "ClassLab"
-        },
-        {
-          "col": 24,
-          "text": "OOP Lab (AI-B)",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
-          "position": {
-            "top": 54,
-            "left": 24,
-            "bottom": 54,
-            "right": 32
-          },
-          "type": "ClassLab"
         }
       ]
     },
@@ -10020,19 +10046,6 @@
             "left": 14,
             "bottom": 55,
             "right": 22
-          },
-          "type": "ClassLab"
-        },
-        {
-          "col": 24,
-          "text": "Func Eng Lab (CS-G1)",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 55,
-            "left": 24,
-            "bottom": 55,
-            "right": 32
           },
           "type": "ClassLab"
         }
@@ -10180,19 +10193,6 @@
             "right": 2
           },
           "type": "LabName"
-        },
-        {
-          "col": 24,
-          "text": "Func Eng Lab (CS-G2)",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
-          "position": {
-            "top": 58,
-            "left": 24,
-            "bottom": 58,
-            "right": 32
-          },
-          "type": "ClassLab"
         }
       ]
     },
