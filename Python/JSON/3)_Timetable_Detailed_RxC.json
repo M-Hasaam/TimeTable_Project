@@ -20682,7 +20682,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15",
+          "text": "Func Eng (CS-G) 11:30-01:15 NC",
           "bgColor": "#ffb740",
           "fgColor": "#ffb740",
           "position": {
@@ -21999,7 +21999,7 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (AI-A) 11:30-01:15",
+          "text": "Func Eng (AI-A) 11:30-01:15 NC",
           "bgColor": "#00f600",
           "fgColor": "#00f600",
           "position": {
@@ -24402,7 +24402,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24411,7 +24411,7 @@
             "bottom": 24,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -24428,7 +24428,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24437,7 +24437,7 @@
             "bottom": 24,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -24454,7 +24454,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -24463,7 +24463,7 @@
             "bottom": 24,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -25784,7 +25784,7 @@
         },
         {
           "col": 14,
-          "text": "SDA (CS-G)",
+          "text": "SDA (CS-G) NC",
           "bgColor": "#c39401",
           "fgColor": "#c39401",
           "position": {
@@ -26023,7 +26023,7 @@
         },
         {
           "col": 14,
-          "text": "Gen AI (CS-D, G-1)",
+          "text": "Gen AI (CS-D, G-1) NC",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
@@ -26501,7 +26501,7 @@
         },
         {
           "col": 14,
-          "text": "Blockchain (CS-A, G-2)",
+          "text": "Blockchain (CS-A, G-2) NC",
           "bgColor": "#ffe599",
           "fgColor": "#ffe599",
           "position": {
@@ -27218,7 +27218,7 @@
         },
         {
           "col": 14,
-          "text": "COAL (AI-C)",
+          "text": "COAL (AI-C) NC",
           "bgColor": "#274e13",
           "fgColor": "#274e13",
           "position": {
