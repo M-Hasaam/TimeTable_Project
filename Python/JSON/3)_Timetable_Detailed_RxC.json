@@ -5137,16 +5137,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-A) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 20,
             "left": 9,
             "bottom": 20,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -5163,16 +5163,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 20,
             "left": 14,
             "bottom": 20,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -20682,9 +20682,9 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (CS-G) 11:30-01:15 NC",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "Func Eng (CS-G) 11:30-01:15",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 8,
             "left": 14,
@@ -21069,9 +21069,9 @@
         },
         {
           "col": 4,
-          "text": "Discrete (CY-C) NC",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
+          "text": "Discrete (CY-C)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 10,
             "left": 4,
@@ -21282,9 +21282,9 @@
         },
         {
           "col": 4,
-          "text": "PF (SE-D) NC",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "PF (SE-D)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 11,
             "left": 4,
@@ -21747,9 +21747,9 @@
         },
         {
           "col": 9,
-          "text": "PF (DS-A) NC",
-          "bgColor": "#7f4cff",
-          "fgColor": "#7f4cff",
+          "text": "PF (DS-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 13,
             "left": 9,
@@ -21948,8 +21948,8 @@
         {
           "col": 4,
           "text": "Calculus (SE-C)Cancelled",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 14,
             "left": 4,
@@ -21973,9 +21973,9 @@
         },
         {
           "col": 9,
-          "text": "PF (SE-C) NC",
-          "bgColor": "#e62c06",
-          "fgColor": "#e62c06",
+          "text": "PF (SE-C)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 14,
             "left": 9,
@@ -21999,9 +21999,9 @@
         },
         {
           "col": 14,
-          "text": "Func Eng (AI-A) 11:30-01:15 NC",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "Func Eng (AI-A) 11:30-01:15",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 14,
             "left": 14,
@@ -22174,8 +22174,8 @@
         {
           "col": 4,
           "text": "OS (SE-B, 22)Cancelled",
-          "bgColor": "#ffff00",
-          "fgColor": "#ffff00",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 15,
             "left": 4,
@@ -22226,8 +22226,8 @@
         {
           "col": 14,
           "text": "LA (DS-B)ReSch",
-          "bgColor": "#351c75",
-          "fgColor": "#351c75",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 15,
             "left": 14,
@@ -22438,9 +22438,9 @@
         },
         {
           "col": 9,
-          "text": "Intro to SE (SE-A) ReSch NC",
-          "bgColor": "#85200c",
-          "fgColor": "#85200c",
+          "text": "Intro to SE (SE-A) ReSch",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 16,
             "left": 9,
@@ -22651,9 +22651,9 @@
         },
         {
           "col": 4,
-          "text": "S/w Re-Engg (SE-A) NC",
-          "bgColor": "#f4cccc",
-          "fgColor": "#f4cccc",
+          "text": "S/w Re-Engg (SE-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 17,
             "left": 4,
@@ -23129,9 +23129,9 @@
         },
         {
           "col": 4,
-          "text": "Data St (CS-A) NC",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "Data St (CS-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 19,
             "left": 4,
@@ -23155,9 +23155,9 @@
         },
         {
           "col": 9,
-          "text": "COAL (CS-A) NC",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "COAL (CS-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 19,
             "left": 9,
@@ -23182,8 +23182,8 @@
         {
           "col": 14,
           "text": "Discrete (CS-A)",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 19,
             "left": 14,
@@ -23368,9 +23368,9 @@
         },
         {
           "col": 4,
-          "text": "COAL (CS-B) NC",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "COAL (CS-B)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 20,
             "left": 4,
@@ -23660,8 +23660,8 @@
         {
           "col": 14,
           "text": "Cy Sec (CY-B)",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 21,
             "left": 14,
@@ -23686,8 +23686,8 @@
         {
           "col": 19,
           "text": "Data St (CY-A)Cancelled",
-          "bgColor": "#073763",
-          "fgColor": "#073763",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 21,
             "left": 19,
@@ -23872,9 +23872,9 @@
         },
         {
           "col": 9,
-          "text": "Discrete (CS-D) NC",
-          "bgColor": "#6d5200",
-          "fgColor": "#6d5200",
+          "text": "Discrete (CS-D)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 22,
             "left": 9,
@@ -24164,8 +24164,8 @@
         {
           "col": 19,
           "text": "TBW (DS-C)",
-          "bgColor": "#b17fd7",
-          "fgColor": "#b17fd7",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 23,
             "left": 19,
@@ -24589,9 +24589,9 @@
         },
         {
           "col": 9,
-          "text": "App ML (CY-B) NC",
-          "bgColor": "#abcceb",
-          "fgColor": "#abcceb",
+          "text": "App ML (CY-B)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 25,
             "left": 9,
@@ -24802,9 +24802,9 @@
         },
         {
           "col": 9,
-          "text": "Info Assur (CY-B) NC",
-          "bgColor": "#abcceb",
-          "fgColor": "#abcceb",
+          "text": "Info Assur (CY-B)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 26,
             "left": 9,
@@ -25254,9 +25254,9 @@
         },
         {
           "col": 4,
-          "text": "Comp Net (CS-F) NC",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "Comp Net (CS-F)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 28,
             "left": 4,
@@ -25519,9 +25519,9 @@
         },
         {
           "col": 9,
-          "text": "Comp Net (CS-E) NC",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "Comp Net (CS-E)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 29,
             "left": 9,
@@ -25784,9 +25784,9 @@
         },
         {
           "col": 14,
-          "text": "SDA (CS-G) NC",
-          "bgColor": "#c39401",
-          "fgColor": "#c39401",
+          "text": "SDA (CS-G)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 30,
             "left": 14,
@@ -25998,8 +25998,8 @@
         {
           "col": 9,
           "text": "Gen AI (CS-C, G-1)",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 31,
             "left": 9,
@@ -26023,9 +26023,9 @@
         },
         {
           "col": 14,
-          "text": "Gen AI (CS-D, G-1) NC",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "Gen AI (CS-D, G-1)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 31,
             "left": 14,
@@ -26237,8 +26237,8 @@
         {
           "col": 9,
           "text": "NLP (CS-A, G-2)",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 32,
             "left": 9,
@@ -26289,8 +26289,8 @@
         {
           "col": 19,
           "text": "Blockchain (CS-B, G-2)",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 32,
             "left": 19,
@@ -26501,9 +26501,9 @@
         },
         {
           "col": 14,
-          "text": "Blockchain (CS-A, G-2) NC",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "text": "Blockchain (CS-A, G-2)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 33,
             "left": 14,
@@ -27218,9 +27218,9 @@
         },
         {
           "col": 14,
-          "text": "COAL (AI-C) NC",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
+          "text": "COAL (AI-C)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 36,
             "left": 14,
@@ -27245,8 +27245,8 @@
         {
           "col": 19,
           "text": "LA (AI-C)",
-          "bgColor": "#274e13",
-          "fgColor": "#274e13",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 36,
             "left": 19,
@@ -28770,9 +28770,9 @@
         },
         {
           "col": 4,
-          "text": "PF Lab (AI-A) NC",
-          "bgColor": "#00f600",
-          "fgColor": "#00f600",
+          "text": "PF Lab (AI-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 44,
             "left": 4,
@@ -29040,9 +29040,9 @@
         },
         {
           "col": 4,
-          "text": "DB Lab (CY-A) NC",
-          "bgColor": "#599dda",
-          "fgColor": "#599dda",
+          "text": "DB Lab (CY-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 46,
             "left": 4,
@@ -29607,8 +29607,8 @@
         {
           "col": 14,
           "text": "IICT (CS-Z) International Students",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 50,
             "left": 14,
@@ -30120,9 +30120,9 @@
         },
         {
           "col": 4,
-          "text": "IICT Lab (CY-A) NC",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
+          "text": "IICT Lab (CY-A)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 54,
             "left": 4,
@@ -30255,9 +30255,9 @@
         },
         {
           "col": 4,
-          "text": "Func Eng Lab (CS-J1) NC",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "Func Eng Lab (CS-J1)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 55,
             "left": 4,
@@ -30282,8 +30282,8 @@
         {
           "col": 14,
           "text": "Func Eng Lab (CY-B1)",
-          "bgColor": "#0000ff",
-          "fgColor": "#0000ff",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 55,
             "left": 14,
@@ -30525,9 +30525,9 @@
         },
         {
           "col": 4,
-          "text": "Func Eng Lab (CS-H1) NC",
-          "bgColor": "#ffb740",
-          "fgColor": "#ffb740",
+          "text": "Func Eng Lab (CS-H1)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 57,
             "left": 4,

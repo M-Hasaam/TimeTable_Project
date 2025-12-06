@@ -3922,9 +3922,9 @@
       },
       {
         "col": 9,
-        "text": "",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Comp Vision (AI-A) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
         "position": {
           "top": 20,
           "left": 9,
@@ -3946,9 +3946,9 @@
       },
       {
         "col": 14,
-        "text": "",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
+        "text": "Comp Vision (AI-D) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
         "position": {
           "top": 20,
           "left": 14,

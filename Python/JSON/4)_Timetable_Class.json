@@ -1344,6 +1344,56 @@
       },
       {
         "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-A) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 20,
+          "left": 9,
+          "bottom": 20,
+          "right": 12
+        },
+        "row_idx": 19,
+        "col": 9,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-D) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 20,
+          "left": 14,
+          "bottom": 20,
+          "right": 17
+        },
+        "row_idx": 19,
+        "col": 14,
+        "RoomName": "D-303",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Monday",
         "type": "ClassLab",
         "text": "Computer Networks Lab Demos",
         "bgColor": "#ffffff",
@@ -2428,9 +2478,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Func Eng (CS-G) 11:30-01:15 NC",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
+        "text": "Func Eng (CS-G) 11:30-01:15",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 8,
           "left": 14,
@@ -2452,7 +2502,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS CS (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -2565,9 +2615,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Discrete (CY-C) NC",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
+        "text": "Discrete (CY-C)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 10,
           "left": 4,
@@ -2585,7 +2635,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -2673,9 +2723,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "PF (SE-D) NC",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "text": "PF (SE-D)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 11,
           "left": 4,
@@ -2693,7 +2743,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -2835,9 +2885,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "PF (DS-A) NC",
-        "bgColor": "#7f4cff",
-        "fgColor": "#7f4cff",
+        "text": "PF (DS-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 13,
           "left": 9,
@@ -2855,7 +2905,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS DS (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -2965,8 +3015,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Calculus (SE-C)Cancelled",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 14,
           "left": 4,
@@ -2984,14 +3034,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "PF (SE-C) NC",
-        "bgColor": "#e62c06",
-        "fgColor": "#e62c06",
+        "text": "PF (SE-C)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 14,
           "left": 9,
@@ -3009,14 +3059,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Func Eng (AI-A) 11:30-01:15 NC",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
+        "text": "Func Eng (AI-A) 11:30-01:15",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 14,
           "left": 14,
@@ -3038,7 +3088,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS AI (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3069,8 +3119,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "OS (SE-B, 22)Cancelled",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 15,
           "left": 4,
@@ -3088,14 +3138,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "Repeat Courses"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "LA (DS-B)ReSch",
-        "bgColor": "#351c75",
-        "fgColor": "#351c75",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 15,
           "left": 14,
@@ -3113,7 +3163,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS DS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3168,9 +3218,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Intro to SE (SE-A) ReSch NC",
-        "bgColor": "#85200c",
-        "fgColor": "#85200c",
+        "text": "Intro to SE (SE-A) ReSch",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 16,
           "left": 9,
@@ -3188,7 +3238,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3293,9 +3343,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "S/w Re-Engg (SE-A) NC",
-        "bgColor": "#f4cccc",
-        "fgColor": "#f4cccc",
+        "text": "S/w Re-Engg (SE-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 17,
           "left": 4,
@@ -3313,7 +3363,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS SE (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3443,9 +3493,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Data St (CS-A) NC",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
+        "text": "Data St (CS-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 19,
           "left": 4,
@@ -3463,14 +3513,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "COAL (CS-A) NC",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
+        "text": "COAL (CS-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 19,
           "left": 9,
@@ -3488,14 +3538,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Discrete (CS-A)",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 19,
           "left": 14,
@@ -3513,7 +3563,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3543,9 +3593,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "COAL (CS-B) NC",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
+        "text": "COAL (CS-B)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 20,
           "left": 4,
@@ -3563,7 +3613,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3669,8 +3719,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Cy Sec (CY-B)",
-        "bgColor": "#073763",
-        "fgColor": "#073763",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 21,
           "left": 14,
@@ -3688,14 +3738,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Data St (CY-A)Cancelled",
-        "bgColor": "#073763",
-        "fgColor": "#073763",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 21,
           "left": 19,
@@ -3713,7 +3763,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS CY (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3743,9 +3793,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Discrete (CS-D) NC",
-        "bgColor": "#6d5200",
-        "fgColor": "#6d5200",
+        "text": "Discrete (CS-D)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 22,
           "left": 9,
@@ -3763,7 +3813,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3894,8 +3944,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "TBW (DS-C)",
-        "bgColor": "#b17fd7",
-        "fgColor": "#b17fd7",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 23,
           "left": 19,
@@ -3913,7 +3963,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS DS (2023)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4043,9 +4093,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "App ML (CY-B) NC",
-        "bgColor": "#abcceb",
-        "fgColor": "#abcceb",
+        "text": "App ML (CY-B)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 25,
           "left": 9,
@@ -4063,7 +4113,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4147,9 +4197,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Info Assur (CY-B) NC",
-        "bgColor": "#abcceb",
-        "fgColor": "#abcceb",
+        "text": "Info Assur (CY-B)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 26,
           "left": 9,
@@ -4167,7 +4217,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4297,9 +4347,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-F) NC",
-        "bgColor": "#c39401",
-        "fgColor": "#c39401",
+        "text": "Comp Net (CS-F)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 28,
           "left": 4,
@@ -4317,7 +4367,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2023)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4422,9 +4472,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Comp Net (CS-E) NC",
-        "bgColor": "#c39401",
-        "fgColor": "#c39401",
+        "text": "Comp Net (CS-E)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 29,
           "left": 9,
@@ -4442,7 +4492,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2023)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4522,9 +4572,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "SDA (CS-G) NC",
-        "bgColor": "#c39401",
-        "fgColor": "#c39401",
+        "text": "SDA (CS-G)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 30,
           "left": 14,
@@ -4542,7 +4592,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2023)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4573,8 +4623,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Gen AI (CS-C, G-1)",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 31,
           "left": 9,
@@ -4592,14 +4642,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Gen AI (CS-D, G-1) NC",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "text": "Gen AI (CS-D, G-1)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 31,
           "left": 14,
@@ -4617,14 +4667,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "NLP (CS-A, G-2)",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 32,
           "left": 9,
@@ -4642,7 +4692,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4673,8 +4723,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Blockchain (CS-B, G-2)",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 32,
           "left": 19,
@@ -4692,7 +4742,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4722,9 +4772,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "Blockchain (CS-A, G-2) NC",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "text": "Blockchain (CS-A, G-2)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 33,
           "left": 14,
@@ -4742,7 +4792,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4897,9 +4947,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
-        "text": "COAL (AI-C) NC",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
+        "text": "COAL (AI-C)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 36,
           "left": 14,
@@ -4917,14 +4967,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS AI (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "LA (AI-C)",
-        "bgColor": "#274e13",
-        "fgColor": "#274e13",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 36,
           "left": 19,
@@ -4942,7 +4992,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS AI (2024)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -4997,9 +5047,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "PF Lab (AI-A) NC",
-        "bgColor": "#00f600",
-        "fgColor": "#00f600",
+        "text": "PF Lab (AI-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 44,
           "left": 4,
@@ -5017,7 +5067,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS AI (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -5047,9 +5097,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "DB Lab (CY-A) NC",
-        "bgColor": "#599dda",
-        "fgColor": "#599dda",
+        "text": "DB Lab (CY-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 46,
           "left": 4,
@@ -5067,7 +5117,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2023)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -5123,8 +5173,8 @@
         "sheet": "Saturday",
         "type": "ClassLab",
         "text": "IICT (CS-Z) International Students",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 50,
           "left": 14,
@@ -5142,7 +5192,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -5372,9 +5422,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "IICT Lab (CY-A) NC",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
+        "text": "IICT Lab (CY-A)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 54,
           "left": 4,
@@ -5392,7 +5442,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -5422,9 +5472,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "Func Eng Lab (CS-J1) NC",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
+        "text": "Func Eng Lab (CS-J1)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 55,
           "left": 4,
@@ -5442,14 +5492,14 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
         "type": "ClassLab",
         "text": "Func Eng Lab (CY-B1)",
-        "bgColor": "#0000ff",
-        "fgColor": "#0000ff",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 55,
           "left": 14,
@@ -5467,7 +5517,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CY (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -5547,9 +5597,9 @@
       {
         "sheet": "Saturday",
         "type": "ClassLab",
-        "text": "Func Eng Lab (CS-H1) NC",
-        "bgColor": "#ffb740",
-        "fgColor": "#ffb740",
+        "text": "Func Eng Lab (CS-H1)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 57,
           "left": 4,
@@ -5567,7 +5617,7 @@
             "AM_PM": "AM"
           }
         ],
-        "CourseBatch": "BS CS (2025)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
