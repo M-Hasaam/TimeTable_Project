@@ -1,0 +1,827 @@
+[
+  {
+    "row": 1,
+    "data": [
+      {
+        "col": 1,
+        "text": "1",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 2,
+          "left": 1,
+          "bottom": 2,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "TimeTable, Fall-2025 SemesterFAST School of Computing",
+        "bgColor": "#783f04",
+        "fgColor": "#783f04",
+        "position": {
+          "top": 2,
+          "left": 2,
+          "bottom": 2,
+          "right": 4
+        }
+      }
+    ]
+  },
+  {
+    "row": 2,
+    "data": [
+      {
+        "col": 1,
+        "text": "2",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 3,
+          "left": 1,
+          "bottom": 3,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "The day-wise timetable is provided in separate sheets. Please refer to the respective day tabs to view the course schedule.",
+        "bgColor": "#ffd966",
+        "fgColor": "#ffd966",
+        "position": {
+          "top": 3,
+          "left": 2,
+          "bottom": 3,
+          "right": 4
+        }
+      }
+    ]
+  },
+  {
+    "row": 3,
+    "data": [
+      {
+        "col": 1,
+        "text": "3",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 4,
+          "left": 1,
+          "bottom": 4,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "For any queries related to the TimeTable, please send email to: fahad.shahzad@nu.edu.pk",
+        "bgColor": "#3c78d8",
+        "fgColor": "#3c78d8",
+        "position": {
+          "top": 4,
+          "left": 2,
+          "bottom": 4,
+          "right": 4
+        }
+      }
+    ]
+  },
+  {
+    "row": 4,
+    "data": [
+      {
+        "col": 1,
+        "text": "6",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 5,
+          "left": 1,
+          "bottom": 5,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Map",
+        "bgColor": "#f8faf8",
+        "fgColor": "#f8faf8",
+        "position": {
+          "top": 5,
+          "left": 2,
+          "bottom": 5,
+          "right": 3
+        }
+      },
+      {
+        "col": 4,
+        "text": "",
+        "bgColor": "#f8faf8",
+        "fgColor": "#f8faf8",
+        "position": {
+          "top": 5,
+          "left": 4,
+          "bottom": 22,
+          "right": 4
+        }
+      }
+    ]
+  },
+  {
+    "row": 5,
+    "data": [
+      {
+        "col": 1,
+        "text": "7",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 6,
+          "left": 1,
+          "bottom": 6,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Classrooms/Labs",
+        "bgColor": "#000000",
+        "fgColor": "#000000",
+        "position": {
+          "top": 6,
+          "left": 2,
+          "bottom": 6,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "Location",
+        "bgColor": "#000000",
+        "fgColor": "#000000",
+        "position": {
+          "top": 6,
+          "left": 3,
+          "bottom": 6,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 6,
+    "data": [
+      {
+        "col": 1,
+        "text": "8",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 7,
+          "left": 1,
+          "bottom": 7,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "C-301 to C-311",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 7,
+          "left": 2,
+          "bottom": 7,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "3rd Floor, Block-C",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 7,
+          "left": 3,
+          "bottom": 7,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 7,
+    "data": [
+      {
+        "col": 1,
+        "text": "9",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 8,
+          "left": 1,
+          "bottom": 8,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "C-401-C-410",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 8,
+          "left": 2,
+          "bottom": 8,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "4th Floor, Block-C",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 8,
+          "left": 3,
+          "bottom": 8,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 8,
+    "data": [
+      {
+        "col": 1,
+        "text": "10",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 9,
+          "left": 1,
+          "bottom": 9,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "C-110",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 9,
+          "left": 2,
+          "bottom": 9,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "1st Floor, Block-C",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
+        "position": {
+          "top": 9,
+          "left": 3,
+          "bottom": 9,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 9,
+    "data": [
+      {
+        "col": 1,
+        "text": "11",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 10,
+          "left": 1,
+          "bottom": 10,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "D-301 to D-316",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 10,
+          "left": 2,
+          "bottom": 10,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "3rd Floor, Block-D",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 10,
+          "left": 3,
+          "bottom": 10,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 10,
+    "data": [
+      {
+        "col": 1,
+        "text": "12",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 11,
+          "left": 1,
+          "bottom": 11,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "D-401 to D-416",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 11,
+          "left": 2,
+          "bottom": 11,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "4th Floor, Block-D",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 11,
+          "left": 3,
+          "bottom": 11,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 11,
+    "data": [
+      {
+        "col": 1,
+        "text": "13",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 12,
+          "left": 1,
+          "bottom": 12,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "D-501 to D-506",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 12,
+          "left": 2,
+          "bottom": 12,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "5th Floor, Block-D",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 12,
+          "left": 3,
+          "bottom": 12,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 12,
+    "data": [
+      {
+        "col": 1,
+        "text": "14",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 13,
+          "left": 1,
+          "bottom": 13,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "D-IT Labs (1 to 4)",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 13,
+          "left": 2,
+          "bottom": 13,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "2nd Floor, Block-D",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
+        "position": {
+          "top": 13,
+          "left": 3,
+          "bottom": 13,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 13,
+    "data": [
+      {
+        "col": 1,
+        "text": "15",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 14,
+          "left": 1,
+          "bottom": 14,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Margala Labs (1 to 4)",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 14,
+          "left": 2,
+          "bottom": 14,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "2nd Floor, Block-C",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 14,
+          "left": 3,
+          "bottom": 14,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 14,
+    "data": [
+      {
+        "col": 1,
+        "text": "16",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 15,
+          "left": 1,
+          "bottom": 15,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Rawal Labs (1 & 4)",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 15,
+          "left": 2,
+          "bottom": 15,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "5th Floor, Block-C",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 15,
+          "left": 3,
+          "bottom": 15,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 15,
+    "data": [
+      {
+        "col": 1,
+        "text": "17",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 16,
+          "left": 1,
+          "bottom": 16,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "GPU Lab",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 16,
+          "left": 2,
+          "bottom": 16,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "5th Floor, Block-C",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 16,
+          "left": 3,
+          "bottom": 16,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 16,
+    "data": [
+      {
+        "col": 1,
+        "text": "18",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 17,
+          "left": 1,
+          "bottom": 17,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Rawal Lab (3)",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 17,
+          "left": 2,
+          "bottom": 17,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "2nd Floor, Block-B",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 17,
+          "left": 3,
+          "bottom": 17,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 17,
+    "data": [
+      {
+        "col": 1,
+        "text": "19",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 18,
+          "left": 1,
+          "bottom": 18,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Mehran Labs (1 & 2)",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 18,
+          "left": 2,
+          "bottom": 18,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "3rd Floor, Block-A",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 18,
+          "left": 3,
+          "bottom": 18,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 18,
+    "data": [
+      {
+        "col": 1,
+        "text": "20",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 19,
+          "left": 1,
+          "bottom": 19,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "DLD Lab",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 19,
+          "left": 2,
+          "bottom": 19,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "2nd Floor, Block-B",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
+        "position": {
+          "top": 19,
+          "left": 3,
+          "bottom": 19,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 19,
+    "data": [
+      {
+        "col": 1,
+        "text": "21",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 20,
+          "left": 1,
+          "bottom": 20,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Call Labs (1 & 2)",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 20,
+          "left": 2,
+          "bottom": 20,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "2nd Floor, Block-A",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 20,
+          "left": 3,
+          "bottom": 20,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 20,
+    "data": [
+      {
+        "col": 1,
+        "text": "22",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 21,
+          "left": 1,
+          "bottom": 21,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Call Lab (3)",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 21,
+          "left": 2,
+          "bottom": 21,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "3rd Floor, Block A",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 21,
+          "left": 3,
+          "bottom": 21,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 21,
+    "data": [
+      {
+        "col": 1,
+        "text": "23",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 22,
+          "left": 1,
+          "bottom": 22,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Auditorium",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 22,
+          "left": 2,
+          "bottom": 22,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "Ground Floor, Block-A",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 22,
+          "left": 3,
+          "bottom": 22,
+          "right": 3
+        }
+      }
+    ]
+  }
+]
