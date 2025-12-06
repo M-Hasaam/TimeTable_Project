@@ -20830,8 +20830,8 @@
         {
           "col": 29,
           "text": "Info Sec (CS-B)",
-          "bgColor": "#ffe599",
-          "fgColor": "#ffe599",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 16,
             "left": 29,
@@ -22156,8 +22156,8 @@
         {
           "col": 29,
           "text": "Deep Learning (DS-A)",
-          "bgColor": "#b4a7d6",
-          "fgColor": "#b4a7d6",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 22,
             "left": 29,

@@ -3319,8 +3319,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Info Sec (CS-B)",
-        "bgColor": "#ffe599",
-        "fgColor": "#ffe599",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 16,
           "left": 29,
@@ -3338,7 +3338,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS CS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
@@ -3869,8 +3869,8 @@
         "sheet": "Saturday",
         "type": "ClassRoom",
         "text": "Deep Learning (DS-A)",
-        "bgColor": "#b4a7d6",
-        "fgColor": "#b4a7d6",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
         "position": {
           "top": 22,
           "left": 29,
@@ -3888,7 +3888,7 @@
             "AM_PM": "PM"
           }
         ],
-        "CourseBatch": "BS DS (2022)"
+        "CourseBatch": null
       },
       {
         "sheet": "Saturday",
