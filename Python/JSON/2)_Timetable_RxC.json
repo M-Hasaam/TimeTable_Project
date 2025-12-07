@@ -10986,8 +10986,8 @@
         {
           "col": 4,
           "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 10,
             "left": 4,
@@ -11427,9 +11427,9 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 12,
             "left": 4,
@@ -11451,9 +11451,9 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 12,
             "left": 9,
@@ -11475,9 +11475,9 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 12,
             "left": 14,
@@ -11499,9 +11499,9 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 12,
             "left": 19,
@@ -11870,8 +11870,8 @@
         {
           "col": 4,
           "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 14,
             "left": 4,

@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-07 13:24:52 UTC",
-    "local_time_pkt": "2025-12-07 06:24:52 PM PKT",
+    "last_updated_utc": "2025-12-07 14:16:50 UTC",
+    "local_time_pkt": "2025-12-07 07:16:50 PM PKT",
     "days_included": [
       "Friday",
       "Monday",
@@ -11,7 +11,7 @@
       "Tuesday",
       "Welcome"
     ],
-    "total_classes": 217
+    "total_classes": 221
   },
   "BS": {
     "AI": {
@@ -8055,6 +8055,150 @@
                       "TimeIntervals": [
                         {
                           "text": "03:55-05:15",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Reserved for Sir Ismail": {
+        "null": {
+          "null": {
+            "Tuesday": [
+              {
+                "time": {
+                  "start": {
+                    "text": "08:30",
+                    "AM_PM": "AM",
+                    "value": 510
+                  },
+                  "end": {
+                    "text": "09:50",
+                    "AM_PM": "AM",
+                    "value": 590
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Sir Ismail",
+                    "type": "Class",
+                    "location": "C-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Sir Ismail",
+                      "CourseBatch": "",
+                      "RoomName": "C-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "08:30-09:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "10:00",
+                    "AM_PM": "AM",
+                    "value": 600
+                  },
+                  "end": {
+                    "text": "11:20",
+                    "AM_PM": "AM",
+                    "value": 680
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Sir Ismail",
+                    "type": "Class",
+                    "location": "C-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Sir Ismail",
+                      "CourseBatch": "",
+                      "RoomName": "C-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "10:00-11:20",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "11:30",
+                    "AM_PM": "AM",
+                    "value": 690
+                  },
+                  "end": {
+                    "text": "12:50",
+                    "AM_PM": "PM",
+                    "value": 770
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Sir Ismail",
+                    "type": "Class",
+                    "location": "C-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Sir Ismail",
+                      "CourseBatch": "",
+                      "RoomName": "C-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "11:30-12:50",
+                          "AM_PM": "AM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "01:00",
+                    "AM_PM": "PM",
+                    "value": 780
+                  },
+                  "end": {
+                    "text": "02:20",
+                    "AM_PM": "PM",
+                    "value": 860
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved for Sir Ismail",
+                    "type": "Class",
+                    "location": "C-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved for Sir Ismail",
+                      "CourseBatch": "",
+                      "RoomName": "C-305",
+                      "TimeIntervals": [
+                        {
+                          "text": "01:00-02:20",
                           "AM_PM": "PM"
                         }
                       ]

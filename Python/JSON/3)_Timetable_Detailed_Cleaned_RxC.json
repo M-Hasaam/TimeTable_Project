@@ -4828,6 +4828,58 @@
           "type": "RoomName"
         },
         {
+          "col": 4,
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 4,
+            "bottom": 12,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 9,
+            "bottom": 12,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 14,
+            "bottom": 12,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved for Sir Ismail",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
+          "position": {
+            "top": 12,
+            "left": 19,
+            "bottom": 12,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-305",
           "bgColor": "#a5a5a5",

@@ -2200,6 +2200,106 @@
       },
       {
         "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved for Sir Ismail",
+        "bgColor": "#f1c232",
+        "fgColor": "#f1c232",
+        "position": {
+          "top": 12,
+          "left": 4,
+          "bottom": 12,
+          "right": 7
+        },
+        "row_idx": 11,
+        "col": 4,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved for Sir Ismail",
+        "bgColor": "#f1c232",
+        "fgColor": "#f1c232",
+        "position": {
+          "top": 12,
+          "left": 9,
+          "bottom": 12,
+          "right": 12
+        },
+        "row_idx": 11,
+        "col": 9,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved for Sir Ismail",
+        "bgColor": "#f1c232",
+        "fgColor": "#f1c232",
+        "position": {
+          "top": 12,
+          "left": 14,
+          "bottom": 12,
+          "right": 17
+        },
+        "row_idx": 11,
+        "col": 14,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved for Sir Ismail",
+        "bgColor": "#f1c232",
+        "fgColor": "#f1c232",
+        "position": {
+          "top": 12,
+          "left": 19,
+          "bottom": 12,
+          "right": 22
+        },
+        "row_idx": 11,
+        "col": 19,
+        "RoomName": "C-305",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
         "type": "ClassLab",
         "text": "Computer Networks Lab Demos",
         "bgColor": "#ffffff",
