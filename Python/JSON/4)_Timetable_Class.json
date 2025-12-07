@@ -1394,6 +1394,106 @@
       },
       {
         "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Discrete (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 4,
+          "bottom": 21,
+          "right": 7
+        },
+        "row_idx": 20,
+        "col": 4,
+        "RoomName": "D-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Discrete (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 9,
+          "bottom": 21,
+          "right": 12
+        },
+        "row_idx": 20,
+        "col": 9,
+        "RoomName": "D-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Discrete (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 14,
+          "bottom": 21,
+          "right": 17
+        },
+        "row_idx": 20,
+        "col": 14,
+        "RoomName": "D-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
+        "type": "ClassRoom",
+        "text": "Discrete (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 21,
+          "left": 19,
+          "bottom": 21,
+          "right": 22
+        },
+        "row_idx": 20,
+        "col": 19,
+        "RoomName": "D-304",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Monday",
         "type": "ClassLab",
         "text": "Computer Networks Lab Demos",
         "bgColor": "#ffffff",

@@ -2768,6 +2768,58 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Discrete (CY) Demos",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 4,
+            "bottom": 21,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Discrete (CY) Demos",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 9,
+            "bottom": 21,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Discrete (CY) Demos",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 14,
+            "bottom": 21,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Discrete (CY) Demos",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 19,
+            "bottom": 21,
+            "right": 22
+          },
+          "type": "ClassRoom"
         }
       ]
     },

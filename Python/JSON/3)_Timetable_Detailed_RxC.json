@@ -5350,7 +5350,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Discrete (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5359,7 +5359,7 @@
             "bottom": 21,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -5376,7 +5376,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Discrete (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5385,7 +5385,7 @@
             "bottom": 21,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -5402,7 +5402,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Discrete (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5411,7 +5411,7 @@
             "bottom": 21,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -5428,7 +5428,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Discrete (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -5437,7 +5437,7 @@
             "bottom": 21,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
