@@ -2851,6 +2851,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 4,
+            "bottom": 22,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 9,
+            "bottom": 22,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 14,
+            "bottom": 22,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 19,
+            "bottom": 22,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 24,
+            "bottom": 22,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "IICT (Demos) CS",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 22,
+            "left": 29,
+            "bottom": 22,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -2882,6 +2960,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 4,
+            "bottom": 23,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 9,
+            "bottom": 23,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 14,
+            "bottom": 23,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 19,
+            "bottom": 23,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 24,
+            "bottom": 23,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 23,
+            "left": 29,
+            "bottom": 23,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -2913,6 +3069,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 4,
+            "bottom": 24,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 9,
+            "bottom": 24,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 14,
+            "bottom": 24,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 19,
+            "bottom": 24,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 24,
+            "bottom": 24,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 24,
+            "left": 29,
+            "bottom": 24,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -2944,6 +3178,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 4,
+            "bottom": 25,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 9,
+            "bottom": 25,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 14,
+            "bottom": 25,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 19,
+            "bottom": 25,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 24,
+            "bottom": 25,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 25,
+            "left": 29,
+            "bottom": 25,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -2975,6 +3287,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 4,
+            "bottom": 26,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 9,
+            "bottom": 26,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 14,
+            "bottom": 26,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 19,
+            "bottom": 26,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 24,
+            "bottom": 26,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 26,
+            "left": 29,
+            "bottom": 26,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -3006,6 +3396,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 4,
+            "bottom": 27,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 9,
+            "bottom": 27,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 14,
+            "bottom": 27,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 19,
+            "bottom": 27,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 24,
+            "bottom": 27,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 27,
+            "left": 29,
+            "bottom": 27,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -3037,6 +3505,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 4,
+            "bottom": 28,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 9,
+            "bottom": 28,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 14,
+            "bottom": 28,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 19,
+            "bottom": 28,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 24,
+            "bottom": 28,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "PF Demos (CS)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 28,
+            "left": 29,
+            "bottom": 28,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
@@ -3186,6 +3732,19 @@
             "right": 2
           },
           "type": "LabName"
+        },
+        {
+          "col": 14,
+          "text": "COAL Lab (CS-C)",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 31,
+            "left": 14,
+            "bottom": 31,
+            "right": 22
+          },
+          "type": "ClassLab"
         }
       ]
     },
