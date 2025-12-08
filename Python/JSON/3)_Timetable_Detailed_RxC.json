@@ -16603,13 +16603,252 @@
       "data": [
         {
           "col": 1,
-          "text": "59",
+          "text": "56",
           "bgColor": null,
           "fgColor": null,
           "position": {
             "top": 30,
             "left": 1,
             "bottom": 30,
+            "right": 1
+          },
+          "type": "Number"
+        },
+        {
+          "col": 2,
+          "text": "C-110",
+          "bgColor": "#a5a5a5",
+          "fgColor": "#a5a5a5",
+          "position": {
+            "top": 30,
+            "left": 2,
+            "bottom": 30,
+            "right": 2
+          },
+          "type": "RoomName"
+        },
+        {
+          "col": 3,
+          "text": "",
+          "bgColor": null,
+          "fgColor": null,
+          "position": {
+            "top": 30,
+            "left": 3,
+            "bottom": 30,
+            "right": 3
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 4,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 4,
+            "bottom": 30,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 8,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 8,
+            "bottom": 30,
+            "right": 8
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 9,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 9,
+            "bottom": 30,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 13,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 13,
+            "bottom": 30,
+            "right": 13
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 14,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 14,
+            "bottom": 30,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 18,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 18,
+            "bottom": 30,
+            "right": 18
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 19,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 19,
+            "bottom": 30,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 23,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 23,
+            "bottom": 30,
+            "right": 23
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 24,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 24,
+            "bottom": 30,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 28,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 28,
+            "bottom": 30,
+            "right": 28
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 29,
+          "text": "Soventure' 25 Closing Ceremony",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 29,
+            "bottom": 30,
+            "right": 32
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 33,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 33,
+            "bottom": 30,
+            "right": 33
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 34,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 34,
+            "bottom": 30,
+            "right": 37
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 38,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 38,
+            "bottom": 30,
+            "right": 38
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 39,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 30,
+            "left": 39,
+            "bottom": 30,
+            "right": 42
+          },
+          "type": "Empty"
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "data": [
+        {
+          "col": 1,
+          "text": "59",
+          "bgColor": null,
+          "fgColor": null,
+          "position": {
+            "top": 31,
+            "left": 1,
+            "bottom": 31,
             "right": 1
           },
           "type": "Number"
@@ -16620,9 +16859,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 2,
-            "bottom": 30,
+            "bottom": 31,
             "right": 2
           },
           "type": "SectionHeader"
@@ -16633,9 +16872,9 @@
           "bgColor": null,
           "fgColor": null,
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 3,
-            "bottom": 30,
+            "bottom": 31,
             "right": 3
           },
           "type": "Empty"
@@ -16646,9 +16885,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 4,
-            "bottom": 30,
+            "bottom": 31,
             "right": 12
           },
           "type": "TimeInterval",
@@ -16660,9 +16899,9 @@
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 13,
-            "bottom": 30,
+            "bottom": 31,
             "right": 13
           },
           "type": "Empty"
@@ -16673,9 +16912,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 14,
-            "bottom": 30,
+            "bottom": 31,
             "right": 22
           },
           "type": "TimeInterval",
@@ -16687,9 +16926,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 23,
-            "bottom": 30,
+            "bottom": 31,
             "right": 23
           },
           "type": "Empty"
@@ -16700,9 +16939,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 24,
-            "bottom": 30,
+            "bottom": 31,
             "right": 32
           },
           "type": "TimeInterval",
@@ -16714,9 +16953,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 33,
-            "bottom": 30,
+            "bottom": 31,
             "right": 33
           },
           "type": "Empty"
@@ -16727,9 +16966,9 @@
           "bgColor": "#a5a5a5",
           "fgColor": "#a5a5a5",
           "position": {
-            "top": 30,
+            "top": 31,
             "left": 34,
-            "bottom": 30,
+            "bottom": 31,
             "right": 42
           },
           "type": "TimeInterval",
@@ -16738,146 +16977,11 @@
       ]
     },
     {
-      "row": 30,
-      "data": [
-        {
-          "col": 1,
-          "text": "60",
-          "bgColor": null,
-          "fgColor": null,
-          "position": {
-            "top": 31,
-            "left": 1,
-            "bottom": 31,
-            "right": 1
-          },
-          "type": "Number"
-        },
-        {
-          "col": 2,
-          "text": "D-IT Lab 1",
-          "bgColor": "#f2f2f2",
-          "fgColor": "#f2f2f2",
-          "position": {
-            "top": 31,
-            "left": 2,
-            "bottom": 31,
-            "right": 2
-          },
-          "type": "LabName"
-        },
-        {
-          "col": 3,
-          "text": "",
-          "bgColor": null,
-          "fgColor": null,
-          "position": {
-            "top": 31,
-            "left": 3,
-            "bottom": 31,
-            "right": 3
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 4,
-            "bottom": 31,
-            "right": 12
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 13,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 13,
-            "bottom": 31,
-            "right": 13
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 14,
-            "bottom": 31,
-            "right": 22
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 23,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 23,
-            "bottom": 31,
-            "right": 23
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 24,
-            "bottom": 31,
-            "right": 32
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 33,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 33,
-            "bottom": 31,
-            "right": 33
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 34,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 31,
-            "left": 34,
-            "bottom": 31,
-            "right": 42
-          },
-          "type": "Empty"
-        }
-      ]
-    },
-    {
       "row": 31,
       "data": [
         {
           "col": 1,
-          "text": "61",
+          "text": "60",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -16890,7 +16994,7 @@
         },
         {
           "col": 2,
-          "text": "D-IT Lab 2",
+          "text": "D-IT Lab 1",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17012,7 +17116,7 @@
       "data": [
         {
           "col": 1,
-          "text": "62",
+          "text": "61",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17025,7 +17129,7 @@
         },
         {
           "col": 2,
-          "text": "D-IT Lab 3",
+          "text": "D-IT Lab 2",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17147,7 +17251,7 @@
       "data": [
         {
           "col": 1,
-          "text": "63",
+          "text": "62",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17160,7 +17264,7 @@
         },
         {
           "col": 2,
-          "text": "D-IT Lab 4",
+          "text": "D-IT Lab 3",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17282,7 +17386,7 @@
       "data": [
         {
           "col": 1,
-          "text": "64",
+          "text": "63",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17295,7 +17399,7 @@
         },
         {
           "col": 2,
-          "text": "C-Margala 1",
+          "text": "D-IT Lab 4",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17321,7 +17425,7 @@
         },
         {
           "col": 4,
-          "text": "Computer Networks Lab Demos",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17330,7 +17434,7 @@
             "bottom": 35,
             "right": 12
           },
-          "type": "ClassLab"
+          "type": "Empty"
         },
         {
           "col": 13,
@@ -17347,7 +17451,7 @@
         },
         {
           "col": 14,
-          "text": "Computer Networks Lab Demos",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17356,7 +17460,7 @@
             "bottom": 35,
             "right": 22
           },
-          "type": "ClassLab"
+          "type": "Empty"
         },
         {
           "col": 23,
@@ -17373,7 +17477,7 @@
         },
         {
           "col": 24,
-          "text": "Computer Networks Lab Demos",
+          "text": "",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17382,7 +17486,7 @@
             "bottom": 35,
             "right": 32
           },
-          "type": "ClassLab"
+          "type": "Empty"
         },
         {
           "col": 33,
@@ -17417,7 +17521,7 @@
       "data": [
         {
           "col": 1,
-          "text": "65",
+          "text": "64",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17430,7 +17534,7 @@
         },
         {
           "col": 2,
-          "text": "C-Margala 3",
+          "text": "C-Margala 1",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17552,7 +17656,7 @@
       "data": [
         {
           "col": 1,
-          "text": "66",
+          "text": "65",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17565,7 +17669,7 @@
         },
         {
           "col": 2,
-          "text": "C-Margala 4",
+          "text": "C-Margala 3",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17687,7 +17791,7 @@
       "data": [
         {
           "col": 1,
-          "text": "67",
+          "text": "66",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17700,7 +17804,7 @@
         },
         {
           "col": 2,
-          "text": "C-Rawal 1",
+          "text": "C-Margala 4",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17726,7 +17830,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Computer Networks Lab Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17735,7 +17839,7 @@
             "bottom": 38,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 13,
@@ -17752,7 +17856,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Computer Networks Lab Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17761,7 +17865,7 @@
             "bottom": 38,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 23,
@@ -17778,7 +17882,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Computer Networks Lab Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17787,7 +17891,7 @@
             "bottom": 38,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 33,
@@ -17822,7 +17926,7 @@
       "data": [
         {
           "col": 1,
-          "text": "68",
+          "text": "67",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17835,7 +17939,7 @@
         },
         {
           "col": 2,
-          "text": "Rawal 3 (B-232)",
+          "text": "C-Rawal 1",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -17957,7 +18061,7 @@
       "data": [
         {
           "col": 1,
-          "text": "69",
+          "text": "68",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -17970,7 +18074,7 @@
         },
         {
           "col": 2,
-          "text": "C-Rawal 4",
+          "text": "Rawal 3 (B-232)",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18092,7 +18196,7 @@
       "data": [
         {
           "col": 1,
-          "text": "70",
+          "text": "69",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18105,7 +18209,7 @@
         },
         {
           "col": 2,
-          "text": "C-GPU Lab",
+          "text": "C-Rawal 4",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18227,7 +18331,7 @@
       "data": [
         {
           "col": 1,
-          "text": "71",
+          "text": "70",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18240,7 +18344,7 @@
         },
         {
           "col": 2,
-          "text": "A-Karakoram 3",
+          "text": "C-GPU Lab",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18362,7 +18466,7 @@
       "data": [
         {
           "col": 1,
-          "text": "72",
+          "text": "71",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18375,7 +18479,7 @@
         },
         {
           "col": 2,
-          "text": "A-Mehran 1",
+          "text": "A-Karakoram 3",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18497,7 +18601,7 @@
       "data": [
         {
           "col": 1,
-          "text": "73",
+          "text": "72",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18510,7 +18614,7 @@
         },
         {
           "col": 2,
-          "text": "A-Mehran 2",
+          "text": "A-Mehran 1",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18632,7 +18736,7 @@
       "data": [
         {
           "col": 1,
-          "text": "74",
+          "text": "73",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18645,7 +18749,7 @@
         },
         {
           "col": 2,
-          "text": "A-CALL-1",
+          "text": "A-Mehran 2",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18767,7 +18871,7 @@
       "data": [
         {
           "col": 1,
-          "text": "75",
+          "text": "74",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18780,7 +18884,7 @@
         },
         {
           "col": 2,
-          "text": "A-CALL-2",
+          "text": "A-CALL-1",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -18902,7 +19006,7 @@
       "data": [
         {
           "col": 1,
-          "text": "76",
+          "text": "75",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -18915,7 +19019,7 @@
         },
         {
           "col": 2,
-          "text": "A-CALL-3",
+          "text": "A-CALL-2",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -19037,7 +19141,7 @@
       "data": [
         {
           "col": 1,
-          "text": "77",
+          "text": "76",
           "bgColor": null,
           "fgColor": null,
           "position": {
@@ -19050,7 +19154,7 @@
         },
         {
           "col": 2,
-          "text": "B-Digital",
+          "text": "A-CALL-3",
           "bgColor": "#f2f2f2",
           "fgColor": "#f2f2f2",
           "position": {
@@ -19161,6 +19265,141 @@
             "top": 48,
             "left": 34,
             "bottom": 48,
+            "right": 42
+          },
+          "type": "Empty"
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "data": [
+        {
+          "col": 1,
+          "text": "77",
+          "bgColor": null,
+          "fgColor": null,
+          "position": {
+            "top": 49,
+            "left": 1,
+            "bottom": 49,
+            "right": 1
+          },
+          "type": "Number"
+        },
+        {
+          "col": 2,
+          "text": "B-Digital",
+          "bgColor": "#f2f2f2",
+          "fgColor": "#f2f2f2",
+          "position": {
+            "top": 49,
+            "left": 2,
+            "bottom": 49,
+            "right": 2
+          },
+          "type": "LabName"
+        },
+        {
+          "col": 3,
+          "text": "",
+          "bgColor": null,
+          "fgColor": null,
+          "position": {
+            "top": 49,
+            "left": 3,
+            "bottom": 49,
+            "right": 3
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 4,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 4,
+            "bottom": 49,
+            "right": 12
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 13,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 13,
+            "bottom": 49,
+            "right": 13
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 14,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 14,
+            "bottom": 49,
+            "right": 22
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 23,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 23,
+            "bottom": 49,
+            "right": 23
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 24,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 24,
+            "bottom": 49,
+            "right": 32
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 33,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 33,
+            "bottom": 49,
+            "right": 33
+          },
+          "type": "Empty"
+        },
+        {
+          "col": 34,
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 49,
+            "left": 34,
+            "bottom": 49,
             "right": 42
           },
           "type": "Empty"
