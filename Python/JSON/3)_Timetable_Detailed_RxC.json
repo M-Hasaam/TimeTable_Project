@@ -11514,7 +11514,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11523,7 +11523,7 @@
             "bottom": 8,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -11540,7 +11540,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11549,7 +11549,7 @@
             "bottom": 8,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -11566,7 +11566,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11575,7 +11575,7 @@
             "bottom": 8,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -11592,7 +11592,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Reserved",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -11601,7 +11601,7 @@
             "bottom": 8,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -14013,16 +14013,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 19,
             "left": 4,
             "bottom": 19,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -14039,16 +14039,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 19,
             "left": 9,
             "bottom": 19,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -14065,22 +14065,22 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 19,
             "left": 14,
             "bottom": 19,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
           "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 19,
             "left": 18,
@@ -14091,16 +14091,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 19,
             "left": 19,
             "bottom": 19,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -14117,16 +14117,16 @@
         },
         {
           "col": 24,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 19,
             "left": 24,
             "bottom": 19,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -14143,16 +14143,16 @@
         },
         {
           "col": 29,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#f1c232",
+          "fgColor": "#f1c232",
           "position": {
             "top": 19,
             "left": 29,
             "bottom": 19,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -14169,16 +14169,16 @@
         },
         {
           "col": 34,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Reserved For Dr. Nouman Noor",
+          "bgColor": "#7f4cff",
+          "fgColor": "#7f4cff",
           "position": {
             "top": 19,
             "left": 34,
             "bottom": 19,
             "right": 37
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 38,
@@ -14491,7 +14491,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14500,7 +14500,7 @@
             "bottom": 21,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -14517,7 +14517,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14526,7 +14526,7 @@
             "bottom": 21,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -14543,7 +14543,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14552,7 +14552,7 @@
             "bottom": 21,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -14569,7 +14569,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14578,7 +14578,7 @@
             "bottom": 21,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -14595,7 +14595,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14604,7 +14604,7 @@
             "bottom": 21,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -14621,7 +14621,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "Discrete Structures (Demos CY)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14630,7 +14630,7 @@
             "bottom": 21,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -14730,7 +14730,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14739,7 +14739,7 @@
             "bottom": 22,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -14756,7 +14756,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14765,7 +14765,7 @@
             "bottom": 22,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -14782,7 +14782,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14791,7 +14791,7 @@
             "bottom": 22,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -14808,7 +14808,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14817,7 +14817,7 @@
             "bottom": 22,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -14834,7 +14834,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14843,7 +14843,7 @@
             "bottom": 22,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -14860,7 +14860,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14869,7 +14869,7 @@
             "bottom": 22,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -14969,7 +14969,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -14978,7 +14978,7 @@
             "bottom": 23,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -14995,7 +14995,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15004,7 +15004,7 @@
             "bottom": 23,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -15021,7 +15021,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15030,7 +15030,7 @@
             "bottom": 23,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -15047,7 +15047,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15056,7 +15056,7 @@
             "bottom": 23,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -15073,7 +15073,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15082,7 +15082,7 @@
             "bottom": 23,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -15099,7 +15099,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15108,7 +15108,7 @@
             "bottom": 23,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -15208,7 +15208,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15217,7 +15217,7 @@
             "bottom": 24,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -15234,7 +15234,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15243,7 +15243,7 @@
             "bottom": 24,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -15260,7 +15260,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15269,7 +15269,7 @@
             "bottom": 24,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -15286,7 +15286,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15295,7 +15295,7 @@
             "bottom": 24,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -15312,7 +15312,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15321,7 +15321,7 @@
             "bottom": 24,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -15338,7 +15338,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15347,7 +15347,7 @@
             "bottom": 24,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -15447,7 +15447,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15456,7 +15456,7 @@
             "bottom": 25,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -15473,7 +15473,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15482,7 +15482,7 @@
             "bottom": 25,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -15499,7 +15499,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15508,7 +15508,7 @@
             "bottom": 25,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -15525,7 +15525,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15534,7 +15534,7 @@
             "bottom": 25,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -15551,7 +15551,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15560,7 +15560,7 @@
             "bottom": 25,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -15577,7 +15577,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15586,7 +15586,7 @@
             "bottom": 25,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -15686,7 +15686,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15695,7 +15695,7 @@
             "bottom": 26,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -15712,7 +15712,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15721,7 +15721,7 @@
             "bottom": 26,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -15738,7 +15738,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15747,7 +15747,7 @@
             "bottom": 26,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -15764,7 +15764,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15773,7 +15773,7 @@
             "bottom": 26,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -15790,7 +15790,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15799,7 +15799,7 @@
             "bottom": 26,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -15816,7 +15816,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15825,7 +15825,7 @@
             "bottom": 26,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -15925,7 +15925,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15934,7 +15934,7 @@
             "bottom": 27,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -15951,7 +15951,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15960,7 +15960,7 @@
             "bottom": 27,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -15977,7 +15977,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -15986,7 +15986,7 @@
             "bottom": 27,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -16003,7 +16003,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16012,7 +16012,7 @@
             "bottom": 27,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -16029,7 +16029,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16038,7 +16038,7 @@
             "bottom": 27,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -16055,7 +16055,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16064,7 +16064,7 @@
             "bottom": 27,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -16164,7 +16164,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16173,7 +16173,7 @@
             "bottom": 28,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -16190,7 +16190,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16199,7 +16199,7 @@
             "bottom": 28,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -16216,7 +16216,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16225,7 +16225,7 @@
             "bottom": 28,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -16242,7 +16242,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16251,7 +16251,7 @@
             "bottom": 28,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -16268,7 +16268,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16277,7 +16277,7 @@
             "bottom": 28,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -16294,7 +16294,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16303,7 +16303,7 @@
             "bottom": 28,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -16403,7 +16403,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16412,7 +16412,7 @@
             "bottom": 29,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -16429,7 +16429,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16438,7 +16438,7 @@
             "bottom": 29,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -16455,7 +16455,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16464,7 +16464,7 @@
             "bottom": 29,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -16481,7 +16481,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16490,7 +16490,7 @@
             "bottom": 29,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -16507,7 +16507,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16516,7 +16516,7 @@
             "bottom": 29,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -16533,7 +16533,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF Demos (CS)",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -16542,7 +16542,7 @@
             "bottom": 29,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -17155,7 +17155,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "Reserved for Ms. Kainat",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17164,7 +17164,7 @@
             "bottom": 33,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 13,
@@ -17181,7 +17181,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "Reserved for Ms. Kainat",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17190,7 +17190,7 @@
             "bottom": 33,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 23,
@@ -17207,7 +17207,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "Reserved for Ms. Kainat",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -17216,7 +17216,7 @@
             "bottom": 33,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassLab"
         },
         {
           "col": 33,
