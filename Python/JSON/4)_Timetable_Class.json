@@ -1345,56 +1345,6 @@
       {
         "sheet": "Monday",
         "type": "ClassRoom",
-        "text": "Comp Vision (AI-A) ReSch",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 20,
-          "left": 9,
-          "bottom": 20,
-          "right": 12
-        },
-        "row_idx": 19,
-        "col": 9,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
-        "text": "Comp Vision (AI-D) ReSch",
-        "bgColor": "#b6d7a8",
-        "fgColor": "#b6d7a8",
-        "position": {
-          "top": 20,
-          "left": 14,
-          "bottom": 20,
-          "right": 17
-        },
-        "row_idx": 19,
-        "col": 14,
-        "RoomName": "D-303",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": "BS AI (2022)"
-      },
-      {
-        "sheet": "Monday",
-        "type": "ClassRoom",
         "text": "Discrete (CY) Demos",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -3372,6 +3322,585 @@
           }
         ],
         "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-A) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 13,
+          "left": 9,
+          "bottom": 13,
+          "right": 12
+        },
+        "row_idx": 12,
+        "col": 9,
+        "RoomName": "C-307",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Comp Vision (AI-D) ReSch",
+        "bgColor": "#b6d7a8",
+        "fgColor": "#b6d7a8",
+        "position": {
+          "top": 13,
+          "left": 14,
+          "bottom": 13,
+          "right": 17
+        },
+        "row_idx": 12,
+        "col": 14,
+        "RoomName": "C-307",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS AI (2022)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 4,
+          "bottom": 15,
+          "right": 7
+        },
+        "row_idx": 14,
+        "col": 4,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 9,
+          "bottom": 15,
+          "right": 12
+        },
+        "row_idx": 14,
+        "col": 9,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 14,
+          "bottom": 15,
+          "right": 17
+        },
+        "row_idx": 14,
+        "col": 14,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 19,
+          "bottom": 15,
+          "right": 22
+        },
+        "row_idx": 14,
+        "col": 19,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 24,
+          "bottom": 15,
+          "right": 27
+        },
+        "row_idx": 14,
+        "col": 24,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 15,
+          "left": 29,
+          "bottom": 15,
+          "right": 32
+        },
+        "row_idx": 14,
+        "col": 29,
+        "RoomName": "C-309",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 4,
+          "bottom": 16,
+          "right": 7
+        },
+        "row_idx": 15,
+        "col": 4,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 9,
+          "bottom": 16,
+          "right": 12
+        },
+        "row_idx": 15,
+        "col": 9,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 14,
+          "bottom": 16,
+          "right": 17
+        },
+        "row_idx": 15,
+        "col": 14,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 19,
+          "bottom": 16,
+          "right": 22
+        },
+        "row_idx": 15,
+        "col": 19,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 24,
+          "bottom": 16,
+          "right": 27
+        },
+        "row_idx": 15,
+        "col": 24,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 16,
+          "left": 29,
+          "bottom": 16,
+          "right": 32
+        },
+        "row_idx": 15,
+        "col": 29,
+        "RoomName": "C-310",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 4,
+          "bottom": 17,
+          "right": 7
+        },
+        "row_idx": 16,
+        "col": 4,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 9,
+          "bottom": 17,
+          "right": 12
+        },
+        "row_idx": 16,
+        "col": 9,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 14,
+          "bottom": 17,
+          "right": 17
+        },
+        "row_idx": 16,
+        "col": 14,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 19,
+          "bottom": 17,
+          "right": 22
+        },
+        "row_idx": 16,
+        "col": 19,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 24,
+          "bottom": 17,
+          "right": 27
+        },
+        "row_idx": 16,
+        "col": 24,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF (CY) Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 17,
+          "left": 29,
+          "bottom": 17,
+          "right": 32
+        },
+        "row_idx": 16,
+        "col": 29,
+        "RoomName": "C-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Game Design (CS-A, G-3)",
+        "bgColor": "#ffe599",
+        "fgColor": "#ffe599",
+        "position": {
+          "top": 18,
+          "left": 4,
+          "bottom": 18,
+          "right": 12
+        },
+        "row_idx": 17,
+        "col": 4,
+        "RoomName": "D-301",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          },
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2022)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Game Design (CS-A)",
+        "bgColor": "#c39401",
+        "fgColor": "#c39401",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "D-301",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": "BS CS (2023)"
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Game Design (CS-A)",
+        "bgColor": "#c39401",
+        "fgColor": "#c39401",
+        "position": {
+          "top": 18,
+          "left": 19,
+          "bottom": 18,
+          "right": 22
+        },
+        "row_idx": 17,
+        "col": 19,
+        "RoomName": "D-301",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": "BS CS (2023)"
       },
       {
         "sheet": "Tuesday",

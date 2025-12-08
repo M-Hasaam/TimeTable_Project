@@ -5137,16 +5137,16 @@
         },
         {
           "col": 9,
-          "text": "Comp Vision (AI-A) ReSch",
-          "bgColor": "#b6d7a8",
-          "fgColor": "#b6d7a8",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 20,
             "left": 9,
             "bottom": 20,
             "right": 12
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 13,
@@ -5163,16 +5163,16 @@
         },
         {
           "col": 14,
-          "text": "Comp Vision (AI-D) ReSch",
-          "bgColor": "#b6d7a8",
-          "fgColor": "#b6d7a8",
+          "text": "",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
           "position": {
             "top": 20,
             "left": 14,
             "bottom": 20,
             "right": 17
           },
-          "type": "ClassRoom"
+          "type": "Empty"
         },
         {
           "col": 18,
@@ -12631,16 +12631,16 @@
         },
         {
           "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-A) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 13,
             "left": 9,
             "bottom": 13,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -12657,16 +12657,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Comp Vision (AI-D) ReSch",
+          "bgColor": "#b6d7a8",
+          "fgColor": "#b6d7a8",
           "position": {
             "top": 13,
             "left": 14,
             "bottom": 13,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -13083,7 +13083,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13092,7 +13092,7 @@
             "bottom": 15,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -13109,7 +13109,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13118,7 +13118,7 @@
             "bottom": 15,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -13135,7 +13135,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13144,7 +13144,7 @@
             "bottom": 15,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -13161,7 +13161,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13170,7 +13170,7 @@
             "bottom": 15,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -13187,7 +13187,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13196,7 +13196,7 @@
             "bottom": 15,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -13213,7 +13213,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13222,7 +13222,7 @@
             "bottom": 15,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -13322,7 +13322,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13331,7 +13331,7 @@
             "bottom": 16,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -13348,7 +13348,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13357,7 +13357,7 @@
             "bottom": 16,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -13374,7 +13374,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13383,7 +13383,7 @@
             "bottom": 16,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -13400,7 +13400,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13409,7 +13409,7 @@
             "bottom": 16,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -13426,7 +13426,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13435,7 +13435,7 @@
             "bottom": 16,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -13452,7 +13452,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13461,7 +13461,7 @@
             "bottom": 16,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -13561,7 +13561,7 @@
         },
         {
           "col": 4,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13570,7 +13570,7 @@
             "bottom": 17,
             "right": 7
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 8,
@@ -13587,7 +13587,7 @@
         },
         {
           "col": 9,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13596,7 +13596,7 @@
             "bottom": 17,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -13613,7 +13613,7 @@
         },
         {
           "col": 14,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13622,7 +13622,7 @@
             "bottom": 17,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -13639,7 +13639,7 @@
         },
         {
           "col": 19,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13648,7 +13648,7 @@
             "bottom": 17,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
@@ -13665,7 +13665,7 @@
         },
         {
           "col": 24,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13674,7 +13674,7 @@
             "bottom": 17,
             "right": 27
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 28,
@@ -13691,7 +13691,7 @@
         },
         {
           "col": 29,
-          "text": "",
+          "text": "PF (CY) Demos",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -13700,7 +13700,7 @@
             "bottom": 17,
             "right": 32
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 33,
@@ -13800,42 +13800,16 @@
         },
         {
           "col": 4,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Game Design (CS-A, G-3)",
+          "bgColor": "#ffe599",
+          "fgColor": "#ffe599",
           "position": {
             "top": 18,
             "left": 4,
             "bottom": 18,
-            "right": 7
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 8,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 8,
-            "bottom": 18,
-            "right": 8
-          },
-          "type": "Empty"
-        },
-        {
-          "col": 9,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
-          "position": {
-            "top": 18,
-            "left": 9,
-            "bottom": 18,
             "right": 12
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 13,
@@ -13852,16 +13826,16 @@
         },
         {
           "col": 14,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Game Design (CS-A)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 18,
             "left": 14,
             "bottom": 18,
             "right": 17
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 18,
@@ -13878,16 +13852,16 @@
         },
         {
           "col": 19,
-          "text": "",
-          "bgColor": "#ffffff",
-          "fgColor": "#ffffff",
+          "text": "Game Design (CS-A)",
+          "bgColor": "#c39401",
+          "fgColor": "#c39401",
           "position": {
             "top": 18,
             "left": 19,
             "bottom": 18,
             "right": 22
           },
-          "type": "Empty"
+          "type": "ClassRoom"
         },
         {
           "col": 23,
