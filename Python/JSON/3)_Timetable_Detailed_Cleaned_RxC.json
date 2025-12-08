@@ -5195,6 +5195,32 @@
           "type": "ClassRoom"
         },
         {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 10,
+            "left": 19,
+            "bottom": 10,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 10,
+            "left": 24,
+            "bottom": 10,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-303",
           "bgColor": "#a5a5a5",
@@ -6036,6 +6062,110 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 4,
+            "bottom": 20,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 9,
+            "bottom": 20,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 14,
+            "bottom": 20,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 19,
+            "bottom": 20,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 24,
+            "bottom": 20,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 29,
+            "bottom": 20,
+            "right": 32
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 34,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 34,
+            "bottom": 20,
+            "right": 37
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 39,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 39,
+            "bottom": 20,
+            "right": 42
+          },
+          "type": "ClassRoom"
         }
       ]
     },
