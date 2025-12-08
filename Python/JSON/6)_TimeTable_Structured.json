@@ -2,8 +2,8 @@
   "Update": {
     "status": "success",
     "message": "Timetable extraction completed successfully.",
-    "last_updated_utc": "2025-12-08 16:27:32 UTC",
-    "local_time_pkt": "2025-12-08 09:27:32 PM PKT",
+    "last_updated_utc": "2025-12-08 17:19:51 UTC",
+    "local_time_pkt": "2025-12-08 10:19:51 PM PKT",
     "days_included": [
       "Friday",
       "Monday",
@@ -11,7 +11,7 @@
       "Tuesday",
       "Welcome"
     ],
-    "total_classes": 242
+    "total_classes": 243
   },
   "BS": {
     "AI": {
@@ -7396,6 +7396,40 @@
                       "Text": "Reserved",
                       "CourseBatch": "",
                       "RoomName": "C-303",
+                      "TimeIntervals": [
+                        {
+                          "text": "02:30-03:50",
+                          "AM_PM": "PM"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "time": {
+                  "start": {
+                    "text": "02:30",
+                    "AM_PM": "PM",
+                    "value": 870
+                  },
+                  "end": {
+                    "text": "03:50",
+                    "AM_PM": "PM",
+                    "value": 950
+                  }
+                },
+                "classes": [
+                  {
+                    "name": "Reserved",
+                    "type": "Class",
+                    "location": "C-305",
+                    "sub_Section": null,
+                    "info": [],
+                    "detailed": {
+                      "Text": "Reserved",
+                      "CourseBatch": "",
+                      "RoomName": "C-305",
                       "TimeIntervals": [
                         {
                           "text": "02:30-03:50",

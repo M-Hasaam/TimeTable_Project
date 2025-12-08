@@ -5491,6 +5491,19 @@
           "type": "ClassRoom"
         },
         {
+          "col": 24,
+          "text": "Reserved",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 12,
+            "left": 24,
+            "bottom": 12,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
           "col": 33,
           "text": "D-305",
           "bgColor": "#a5a5a5",
