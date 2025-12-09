@@ -6900,6 +6900,294 @@
       {
         "sheet": "Tuesday",
         "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 4,
+          "bottom": 14,
+          "right": 7
+        },
+        "row_idx": 13,
+        "col": 4,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 9,
+          "bottom": 14,
+          "right": 12
+        },
+        "row_idx": 13,
+        "col": 9,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 14,
+          "bottom": 14,
+          "right": 17
+        },
+        "row_idx": 13,
+        "col": 14,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 19,
+          "bottom": 14,
+          "right": 22
+        },
+        "row_idx": 13,
+        "col": 19,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 24,
+          "bottom": 14,
+          "right": 27
+        },
+        "row_idx": 13,
+        "col": 24,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Mr. Daniyal Kaleem",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 14,
+          "left": 29,
+          "bottom": 14,
+          "right": 32
+        },
+        "row_idx": 13,
+        "col": 29,
+        "RoomName": "C-308",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Mr. Daniyal Kaleem",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
         "text": "PF (CY) Demos",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
@@ -7776,6 +8064,486 @@
           "course": [
             "CY"
           ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 4,
+          "bottom": 18,
+          "right": 7
+        },
+        "row_idx": 17,
+        "col": 4,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 9,
+          "bottom": 18,
+          "right": 12
+        },
+        "row_idx": 17,
+        "col": 9,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 14,
+          "bottom": 18,
+          "right": 17
+        },
+        "row_idx": 17,
+        "col": 14,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 19,
+          "bottom": 18,
+          "right": 22
+        },
+        "row_idx": 17,
+        "col": 19,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 24,
+          "bottom": 18,
+          "right": 27
+        },
+        "row_idx": 17,
+        "col": 24,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved by Mr. Saad Salman",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 18,
+          "left": 29,
+          "bottom": 18,
+          "right": 32
+        },
+        "row_idx": 17,
+        "col": 29,
+        "RoomName": "C-401",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved by Mr. Saad Salman",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 14,
+          "bottom": 19,
+          "right": 17
+        },
+        "row_idx": 18,
+        "col": 14,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Reserved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 19,
+          "left": 19,
+          "bottom": 19,
+          "right": 22
+        },
+        "row_idx": 18,
+        "col": 19,
+        "RoomName": "C-402",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "Resre",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 4,
+          "bottom": 20,
+          "right": 7
+        },
+        "row_idx": 19,
+        "col": 4,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Resre",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "resereved",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 20,
+          "left": 9,
+          "bottom": 20,
+          "right": 12
+        },
+        "row_idx": 19,
+        "col": 9,
+        "RoomName": "C-403",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "resereved",
+          "course": [],
           "section": [],
           "batch": null,
           "subsection": null,
@@ -7804,12 +8572,12 @@
         "bgColor": "#ffe599",
         "fgColor": "#ffe599",
         "position": {
-          "top": 18,
+          "top": 23,
           "left": 4,
-          "bottom": 18,
+          "bottom": 23,
           "right": 12
         },
-        "row_idx": 17,
+        "row_idx": 22,
         "col": 4,
         "RoomName": "D-301",
         "LabName": null,
@@ -7860,12 +8628,12 @@
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
-          "top": 18,
+          "top": 23,
           "left": 14,
-          "bottom": 18,
+          "bottom": 23,
           "right": 17
         },
-        "row_idx": 17,
+        "row_idx": 22,
         "col": 14,
         "RoomName": "D-301",
         "LabName": null,
@@ -7912,12 +8680,12 @@
         "bgColor": "#c39401",
         "fgColor": "#c39401",
         "position": {
-          "top": 18,
+          "top": 23,
           "left": 19,
-          "bottom": 18,
+          "bottom": 23,
           "right": 22
         },
-        "row_idx": 17,
+        "row_idx": 22,
         "col": 19,
         "RoomName": "D-301",
         "LabName": null,
@@ -7964,12 +8732,12 @@
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 4,
-          "bottom": 19,
+          "bottom": 24,
           "right": 7
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 4,
         "RoomName": "D-302",
         "LabName": null,
@@ -8012,12 +8780,12 @@
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 9,
-          "bottom": 19,
+          "bottom": 24,
           "right": 12
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 9,
         "RoomName": "D-302",
         "LabName": null,
@@ -8060,12 +8828,12 @@
         "bgColor": "#f1c232",
         "fgColor": "#f1c232",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 14,
-          "bottom": 19,
+          "bottom": 24,
           "right": 17
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 14,
         "RoomName": "D-302",
         "LabName": null,
@@ -8108,12 +8876,12 @@
         "bgColor": "#f1c232",
         "fgColor": "#f1c232",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 19,
-          "bottom": 19,
+          "bottom": 24,
           "right": 22
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 19,
         "RoomName": "D-302",
         "LabName": null,
@@ -8156,12 +8924,12 @@
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 24,
-          "bottom": 19,
+          "bottom": 24,
           "right": 27
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 24,
         "RoomName": "D-302",
         "LabName": null,
@@ -8204,12 +8972,12 @@
         "bgColor": "#f1c232",
         "fgColor": "#f1c232",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 29,
-          "bottom": 19,
+          "bottom": 24,
           "right": 32
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 29,
         "RoomName": "D-302",
         "LabName": null,
@@ -8252,12 +9020,12 @@
         "bgColor": "#7f4cff",
         "fgColor": "#7f4cff",
         "position": {
-          "top": 19,
+          "top": 24,
           "left": 34,
-          "bottom": 19,
+          "bottom": 24,
           "right": 37
         },
-        "row_idx": 18,
+        "row_idx": 23,
         "col": 34,
         "RoomName": "D-302",
         "LabName": null,
@@ -8300,12 +9068,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 4,
-          "bottom": 20,
+          "bottom": 25,
           "right": 7
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 4,
         "RoomName": "D-303",
         "LabName": null,
@@ -8348,12 +9116,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 9,
-          "bottom": 20,
+          "bottom": 25,
           "right": 12
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 9,
         "RoomName": "D-303",
         "LabName": null,
@@ -8396,12 +9164,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 14,
-          "bottom": 20,
+          "bottom": 25,
           "right": 17
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 14,
         "RoomName": "D-303",
         "LabName": null,
@@ -8444,12 +9212,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 19,
-          "bottom": 20,
+          "bottom": 25,
           "right": 22
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 19,
         "RoomName": "D-303",
         "LabName": null,
@@ -8492,12 +9260,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 24,
-          "bottom": 20,
+          "bottom": 25,
           "right": 27
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 24,
         "RoomName": "D-303",
         "LabName": null,
@@ -8540,12 +9308,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 29,
-          "bottom": 20,
+          "bottom": 25,
           "right": 32
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 29,
         "RoomName": "D-303",
         "LabName": null,
@@ -8588,12 +9356,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 34,
-          "bottom": 20,
+          "bottom": 25,
           "right": 37
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 34,
         "RoomName": "D-303",
         "LabName": null,
@@ -8636,12 +9404,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 20,
+          "top": 25,
           "left": 39,
-          "bottom": 20,
+          "bottom": 25,
           "right": 42
         },
-        "row_idx": 19,
+        "row_idx": 24,
         "col": 39,
         "RoomName": "D-303",
         "LabName": null,
@@ -8684,12 +9452,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 4,
-          "bottom": 21,
+          "bottom": 26,
           "right": 7
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 4,
         "RoomName": "D-304",
         "LabName": null,
@@ -8734,12 +9502,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 9,
-          "bottom": 21,
+          "bottom": 26,
           "right": 12
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 9,
         "RoomName": "D-304",
         "LabName": null,
@@ -8784,12 +9552,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 14,
-          "bottom": 21,
+          "bottom": 26,
           "right": 17
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 14,
         "RoomName": "D-304",
         "LabName": null,
@@ -8834,12 +9602,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 19,
-          "bottom": 21,
+          "bottom": 26,
           "right": 22
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 19,
         "RoomName": "D-304",
         "LabName": null,
@@ -8884,12 +9652,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 24,
-          "bottom": 21,
+          "bottom": 26,
           "right": 27
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 24,
         "RoomName": "D-304",
         "LabName": null,
@@ -8934,12 +9702,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 21,
+          "top": 26,
           "left": 29,
-          "bottom": 21,
+          "bottom": 26,
           "right": 32
         },
-        "row_idx": 20,
+        "row_idx": 25,
         "col": 29,
         "RoomName": "D-304",
         "LabName": null,
@@ -8984,1506 +9752,6 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 22,
-          "left": 4,
-          "bottom": 22,
-          "right": 7
-        },
-        "row_idx": 21,
-        "col": 4,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 22,
-          "left": 9,
-          "bottom": 22,
-          "right": 12
-        },
-        "row_idx": 21,
-        "col": 9,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 22,
-          "left": 14,
-          "bottom": 22,
-          "right": 17
-        },
-        "row_idx": 21,
-        "col": 14,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 22,
-          "left": 19,
-          "bottom": 22,
-          "right": 22
-        },
-        "row_idx": 21,
-        "col": 19,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 22,
-          "left": 24,
-          "bottom": 22,
-          "right": 27
-        },
-        "row_idx": 21,
-        "col": 24,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 22,
-          "left": 29,
-          "bottom": 22,
-          "right": 32
-        },
-        "row_idx": 21,
-        "col": 29,
-        "RoomName": "D-305",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 4,
-          "bottom": 23,
-          "right": 7
-        },
-        "row_idx": 22,
-        "col": 4,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 9,
-          "bottom": 23,
-          "right": 12
-        },
-        "row_idx": 22,
-        "col": 9,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 14,
-          "bottom": 23,
-          "right": 17
-        },
-        "row_idx": 22,
-        "col": 14,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 19,
-          "bottom": 23,
-          "right": 22
-        },
-        "row_idx": 22,
-        "col": 19,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 24,
-          "bottom": 23,
-          "right": 27
-        },
-        "row_idx": 22,
-        "col": 24,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 23,
-          "left": 29,
-          "bottom": 23,
-          "right": 32
-        },
-        "row_idx": 22,
-        "col": 29,
-        "RoomName": "D-306",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 4,
-          "bottom": 24,
-          "right": 7
-        },
-        "row_idx": 23,
-        "col": 4,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 9,
-          "bottom": 24,
-          "right": 12
-        },
-        "row_idx": 23,
-        "col": 9,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 14,
-          "bottom": 24,
-          "right": 17
-        },
-        "row_idx": 23,
-        "col": 14,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 19,
-          "bottom": 24,
-          "right": 22
-        },
-        "row_idx": 23,
-        "col": 19,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 24,
-          "bottom": 24,
-          "right": 27
-        },
-        "row_idx": 23,
-        "col": 24,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 24,
-          "left": 29,
-          "bottom": 24,
-          "right": 32
-        },
-        "row_idx": 23,
-        "col": 29,
-        "RoomName": "D-311",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 4,
-          "bottom": 25,
-          "right": 7
-        },
-        "row_idx": 24,
-        "col": 4,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 9,
-          "bottom": 25,
-          "right": 12
-        },
-        "row_idx": 24,
-        "col": 9,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 14,
-          "bottom": 25,
-          "right": 17
-        },
-        "row_idx": 24,
-        "col": 14,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 19,
-          "bottom": 25,
-          "right": 22
-        },
-        "row_idx": 24,
-        "col": 19,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 24,
-          "bottom": 25,
-          "right": 27
-        },
-        "row_idx": 24,
-        "col": 24,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 25,
-          "left": 29,
-          "bottom": 25,
-          "right": 32
-        },
-        "row_idx": 24,
-        "col": 29,
-        "RoomName": "D-312",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 4,
-          "bottom": 26,
-          "right": 7
-        },
-        "row_idx": 25,
-        "col": 4,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "08:30-09:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 9,
-          "bottom": 26,
-          "right": 12
-        },
-        "row_idx": 25,
-        "col": 9,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "10:00-11:20",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 14,
-          "bottom": 26,
-          "right": 17
-        },
-        "row_idx": 25,
-        "col": 14,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "11:30-12:50",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 19,
-          "bottom": 26,
-          "right": 22
-        },
-        "row_idx": 25,
-        "col": 19,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "01:00-02:20",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 24,
-          "bottom": 26,
-          "right": 27
-        },
-        "row_idx": 25,
-        "col": 24,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "02:30-03:50",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 26,
-          "left": 29,
-          "bottom": 26,
-          "right": 32
-        },
-        "row_idx": 25,
-        "col": 29,
-        "RoomName": "D-313",
-        "LabName": null,
-        "SectionHeader": "Room",
-        "TimeIntervals": [
-          {
-            "text": "03:55-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "PF Demos",
-          "course": [
-            "CS"
-          ],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassRoom",
-        "text": "PF Demos (CS)",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
           "top": 27,
           "left": 4,
           "bottom": 27,
@@ -10491,7 +9759,7 @@
         },
         "row_idx": 26,
         "col": 4,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10541,7 +9809,7 @@
         },
         "row_idx": 26,
         "col": 9,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10591,7 +9859,7 @@
         },
         "row_idx": 26,
         "col": 14,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10641,7 +9909,7 @@
         },
         "row_idx": 26,
         "col": 19,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10691,7 +9959,7 @@
         },
         "row_idx": 26,
         "col": 24,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10741,7 +10009,7 @@
         },
         "row_idx": 26,
         "col": 29,
-        "RoomName": "D-314",
+        "RoomName": "D-305",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10791,7 +10059,7 @@
         },
         "row_idx": 27,
         "col": 4,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10841,7 +10109,7 @@
         },
         "row_idx": 27,
         "col": 9,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10891,7 +10159,7 @@
         },
         "row_idx": 27,
         "col": 14,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10941,7 +10209,7 @@
         },
         "row_idx": 27,
         "col": 19,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -10991,7 +10259,7 @@
         },
         "row_idx": 27,
         "col": 24,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -11041,7 +10309,7 @@
         },
         "row_idx": 27,
         "col": 29,
-        "RoomName": "D-315",
+        "RoomName": "D-306",
         "LabName": null,
         "SectionHeader": "Room",
         "TimeIntervals": [
@@ -11090,6 +10358,1506 @@
           "right": 7
         },
         "row_idx": 28,
+        "col": 4,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 29,
+          "left": 9,
+          "bottom": 29,
+          "right": 12
+        },
+        "row_idx": 28,
+        "col": 9,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 29,
+          "left": 14,
+          "bottom": 29,
+          "right": 17
+        },
+        "row_idx": 28,
+        "col": 14,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 29,
+          "left": 19,
+          "bottom": 29,
+          "right": 22
+        },
+        "row_idx": 28,
+        "col": 19,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 29,
+          "left": 24,
+          "bottom": 29,
+          "right": 27
+        },
+        "row_idx": 28,
+        "col": 24,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 29,
+          "left": 29,
+          "bottom": 29,
+          "right": 32
+        },
+        "row_idx": 28,
+        "col": 29,
+        "RoomName": "D-311",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 4,
+          "bottom": 30,
+          "right": 7
+        },
+        "row_idx": 29,
+        "col": 4,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 9,
+          "bottom": 30,
+          "right": 12
+        },
+        "row_idx": 29,
+        "col": 9,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 14,
+          "bottom": 30,
+          "right": 17
+        },
+        "row_idx": 29,
+        "col": 14,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 19,
+          "bottom": 30,
+          "right": 22
+        },
+        "row_idx": 29,
+        "col": 19,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 24,
+          "bottom": 30,
+          "right": 27
+        },
+        "row_idx": 29,
+        "col": 24,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 30,
+          "left": 29,
+          "bottom": 30,
+          "right": 32
+        },
+        "row_idx": 29,
+        "col": 29,
+        "RoomName": "D-312",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 4,
+          "bottom": 31,
+          "right": 7
+        },
+        "row_idx": 30,
+        "col": 4,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 9,
+          "bottom": 31,
+          "right": 12
+        },
+        "row_idx": 30,
+        "col": 9,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 14,
+          "bottom": 31,
+          "right": 17
+        },
+        "row_idx": 30,
+        "col": 14,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 19,
+          "bottom": 31,
+          "right": 22
+        },
+        "row_idx": 30,
+        "col": 19,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 24,
+          "bottom": 31,
+          "right": 27
+        },
+        "row_idx": 30,
+        "col": 24,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 31,
+          "left": 29,
+          "bottom": 31,
+          "right": 32
+        },
+        "row_idx": 30,
+        "col": 29,
+        "RoomName": "D-313",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 4,
+          "bottom": 32,
+          "right": 7
+        },
+        "row_idx": 31,
+        "col": 4,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 9,
+          "bottom": 32,
+          "right": 12
+        },
+        "row_idx": 31,
+        "col": 9,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 14,
+          "bottom": 32,
+          "right": 17
+        },
+        "row_idx": 31,
+        "col": 14,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 19,
+          "bottom": 32,
+          "right": 22
+        },
+        "row_idx": 31,
+        "col": 19,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 24,
+          "bottom": 32,
+          "right": 27
+        },
+        "row_idx": 31,
+        "col": 24,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 32,
+          "left": 29,
+          "bottom": 32,
+          "right": 32
+        },
+        "row_idx": 31,
+        "col": 29,
+        "RoomName": "D-314",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 4,
+          "bottom": 33,
+          "right": 7
+        },
+        "row_idx": 32,
+        "col": 4,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "08:30-09:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 9,
+          "bottom": 33,
+          "right": 12
+        },
+        "row_idx": 32,
+        "col": 9,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "10:00-11:20",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 14,
+          "bottom": 33,
+          "right": 17
+        },
+        "row_idx": 32,
+        "col": 14,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "11:30-12:50",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 19,
+          "bottom": 33,
+          "right": 22
+        },
+        "row_idx": 32,
+        "col": 19,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "01:00-02:20",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 24,
+          "bottom": 33,
+          "right": 27
+        },
+        "row_idx": 32,
+        "col": 24,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "02:30-03:50",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 33,
+          "left": 29,
+          "bottom": 33,
+          "right": 32
+        },
+        "row_idx": 32,
+        "col": 29,
+        "RoomName": "D-315",
+        "LabName": null,
+        "SectionHeader": "Room",
+        "TimeIntervals": [
+          {
+            "text": "03:55-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "PF Demos",
+          "course": [
+            "CS"
+          ],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassRoom",
+        "text": "PF Demos (CS)",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 34,
+          "left": 4,
+          "bottom": 34,
+          "right": 7
+        },
+        "row_idx": 33,
         "col": 4,
         "RoomName": "D-316",
         "LabName": null,
@@ -11134,12 +11902,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 29,
+          "top": 34,
           "left": 9,
-          "bottom": 29,
+          "bottom": 34,
           "right": 12
         },
-        "row_idx": 28,
+        "row_idx": 33,
         "col": 9,
         "RoomName": "D-316",
         "LabName": null,
@@ -11184,12 +11952,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 29,
+          "top": 34,
           "left": 14,
-          "bottom": 29,
+          "bottom": 34,
           "right": 17
         },
-        "row_idx": 28,
+        "row_idx": 33,
         "col": 14,
         "RoomName": "D-316",
         "LabName": null,
@@ -11234,12 +12002,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 29,
+          "top": 34,
           "left": 19,
-          "bottom": 29,
+          "bottom": 34,
           "right": 22
         },
-        "row_idx": 28,
+        "row_idx": 33,
         "col": 19,
         "RoomName": "D-316",
         "LabName": null,
@@ -11284,12 +12052,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 29,
+          "top": 34,
           "left": 24,
-          "bottom": 29,
+          "bottom": 34,
           "right": 27
         },
-        "row_idx": 28,
+        "row_idx": 33,
         "col": 24,
         "RoomName": "D-316",
         "LabName": null,
@@ -11334,12 +12102,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 29,
+          "top": 34,
           "left": 29,
-          "bottom": 29,
+          "bottom": 34,
           "right": 32
         },
-        "row_idx": 28,
+        "row_idx": 33,
         "col": 29,
         "RoomName": "D-316",
         "LabName": null,
@@ -11384,12 +12152,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 4,
-          "bottom": 30,
+          "bottom": 35,
           "right": 7
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 4,
         "RoomName": "C-110",
         "LabName": null,
@@ -11432,12 +12200,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 9,
-          "bottom": 30,
+          "bottom": 35,
           "right": 12
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 9,
         "RoomName": "C-110",
         "LabName": null,
@@ -11480,12 +12248,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 14,
-          "bottom": 30,
+          "bottom": 35,
           "right": 17
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 14,
         "RoomName": "C-110",
         "LabName": null,
@@ -11528,12 +12296,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 19,
-          "bottom": 30,
+          "bottom": 35,
           "right": 22
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 19,
         "RoomName": "C-110",
         "LabName": null,
@@ -11576,12 +12344,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 24,
-          "bottom": 30,
+          "bottom": 35,
           "right": 27
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 24,
         "RoomName": "C-110",
         "LabName": null,
@@ -11624,12 +12392,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 30,
+          "top": 35,
           "left": 29,
-          "bottom": 30,
+          "bottom": 35,
           "right": 32
         },
-        "row_idx": 29,
+        "row_idx": 34,
         "col": 29,
         "RoomName": "C-110",
         "LabName": null,
@@ -11669,438 +12437,6 @@
         "sheet": "Tuesday",
         "type": "ClassLab",
         "text": "Reserved for Ms. Kainat",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 33,
-          "left": 4,
-          "bottom": 33,
-          "right": 12
-        },
-        "row_idx": 32,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "D-IT Lab 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Reserved for Ms. Kainat",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Reserved for Ms. Kainat",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 33,
-          "left": 14,
-          "bottom": 33,
-          "right": 22
-        },
-        "row_idx": 32,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "D-IT Lab 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "11:30-02:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Reserved for Ms. Kainat",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Reserved for Ms. Kainat",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 33,
-          "left": 24,
-          "bottom": 33,
-          "right": 32
-        },
-        "row_idx": 32,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "D-IT Lab 2",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Reserved for Ms. Kainat",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": false,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 36,
-          "left": 4,
-          "bottom": 36,
-          "right": 12
-        },
-        "row_idx": 35,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "C-Margala 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 36,
-          "left": 14,
-          "bottom": 36,
-          "right": 22
-        },
-        "row_idx": 35,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "C-Margala 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "11:30-02:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 36,
-          "left": 24,
-          "bottom": 36,
-          "right": 32
-        },
-        "row_idx": 35,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "C-Margala 1",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 37,
-          "left": 4,
-          "bottom": 37,
-          "right": 12
-        },
-        "row_idx": 36,
-        "col": 4,
-        "RoomName": null,
-        "LabName": "C-Margala 3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "08:30-11:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 37,
-          "left": 14,
-          "bottom": 37,
-          "right": 22
-        },
-        "row_idx": 36,
-        "col": 14,
-        "RoomName": null,
-        "LabName": "C-Margala 3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "11:30-02:15",
-            "AM_PM": "AM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
-        "bgColor": "#ffffff",
-        "fgColor": "#ffffff",
-        "position": {
-          "top": 37,
-          "left": 24,
-          "bottom": 37,
-          "right": 32
-        },
-        "row_idx": 36,
-        "col": 24,
-        "RoomName": null,
-        "LabName": "C-Margala 3",
-        "SectionHeader": "Lab",
-        "TimeIntervals": [
-          {
-            "text": "02:30-05:15",
-            "AM_PM": "PM"
-          }
-        ],
-        "CourseBatch": null,
-        "ParsedSubject": {
-          "subject": "Computer Networks Lab Demos",
-          "course": [],
-          "section": [],
-          "batch": null,
-          "subsection": null,
-          "time_slot": null,
-          "is_reSchedule": false,
-          "isLab": true,
-          "isTutorial": false,
-          "is_international": false,
-          "is_PHD": false,
-          "is_cancelled": false,
-          "RoomNo": null,
-          "AM_PM": null
-        },
-        "ParsedCourseBatch": {
-          "degree": null,
-          "course": null,
-          "batch": null,
-          "is_elective": false,
-          "is_repeat": false
-        }
-      },
-      {
-        "sheet": "Tuesday",
-        "type": "ClassLab",
-        "text": "Computer Networks Lab Demos",
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
@@ -12110,6 +12446,438 @@
           "right": 12
         },
         "row_idx": 37,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "D-IT Lab 2",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Ms. Kainat",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Reserved for Ms. Kainat",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 38,
+          "left": 14,
+          "bottom": 38,
+          "right": 22
+        },
+        "row_idx": 37,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "D-IT Lab 2",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Ms. Kainat",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Reserved for Ms. Kainat",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 38,
+          "left": 24,
+          "bottom": 38,
+          "right": 32
+        },
+        "row_idx": 37,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "D-IT Lab 2",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Reserved for Ms. Kainat",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": false,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 4,
+          "bottom": 41,
+          "right": 12
+        },
+        "row_idx": 40,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 14,
+          "bottom": 41,
+          "right": 22
+        },
+        "row_idx": 40,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 41,
+          "left": 24,
+          "bottom": 41,
+          "right": 32
+        },
+        "row_idx": 40,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "C-Margala 1",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 4,
+          "bottom": 42,
+          "right": 12
+        },
+        "row_idx": 41,
+        "col": 4,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "08:30-11:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 14,
+          "bottom": 42,
+          "right": 22
+        },
+        "row_idx": 41,
+        "col": 14,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "11:30-02:15",
+            "AM_PM": "AM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 42,
+          "left": 24,
+          "bottom": 42,
+          "right": 32
+        },
+        "row_idx": 41,
+        "col": 24,
+        "RoomName": null,
+        "LabName": "C-Margala 3",
+        "SectionHeader": "Lab",
+        "TimeIntervals": [
+          {
+            "text": "02:30-05:15",
+            "AM_PM": "PM"
+          }
+        ],
+        "CourseBatch": null,
+        "ParsedSubject": {
+          "subject": "Computer Networks Lab Demos",
+          "course": [],
+          "section": [],
+          "batch": null,
+          "subsection": null,
+          "time_slot": null,
+          "is_reSchedule": false,
+          "isLab": true,
+          "isTutorial": false,
+          "is_international": false,
+          "is_PHD": false,
+          "is_cancelled": false,
+          "RoomNo": null,
+          "AM_PM": null
+        },
+        "ParsedCourseBatch": {
+          "degree": null,
+          "course": null,
+          "batch": null,
+          "is_elective": false,
+          "is_repeat": false
+        }
+      },
+      {
+        "sheet": "Tuesday",
+        "type": "ClassLab",
+        "text": "Computer Networks Lab Demos",
+        "bgColor": "#ffffff",
+        "fgColor": "#ffffff",
+        "position": {
+          "top": 43,
+          "left": 4,
+          "bottom": 43,
+          "right": 12
+        },
+        "row_idx": 42,
         "col": 4,
         "RoomName": null,
         "LabName": "C-Margala 4",
@@ -12152,12 +12920,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 43,
           "left": 14,
-          "bottom": 38,
+          "bottom": 43,
           "right": 22
         },
-        "row_idx": 37,
+        "row_idx": 42,
         "col": 14,
         "RoomName": null,
         "LabName": "C-Margala 4",
@@ -12200,12 +12968,12 @@
         "bgColor": "#ffffff",
         "fgColor": "#ffffff",
         "position": {
-          "top": 38,
+          "top": 43,
           "left": 24,
-          "bottom": 38,
+          "bottom": 43,
           "right": 32
         },
-        "row_idx": 37,
+        "row_idx": 42,
         "col": 24,
         "RoomName": null,
         "LabName": "C-Margala 4",
@@ -12337,15 +13105,15 @@
         ]
       },
       {
-        "row": 30,
+        "row": 35,
         "TimeIntervals": [
           {
             "text": "08:30-11:15",
             "AM_PM": "AM",
             "position": {
-              "top": 31,
+              "top": 36,
               "left": 4,
-              "bottom": 31,
+              "bottom": 36,
               "right": 12
             },
             "col": 4
@@ -12354,9 +13122,9 @@
             "text": "11:30-02:15",
             "AM_PM": "AM",
             "position": {
-              "top": 31,
+              "top": 36,
               "left": 14,
-              "bottom": 31,
+              "bottom": 36,
               "right": 22
             },
             "col": 14
@@ -12365,9 +13133,9 @@
             "text": "02:30-05:15",
             "AM_PM": "PM",
             "position": {
-              "top": 31,
+              "top": 36,
               "left": 24,
-              "bottom": 31,
+              "bottom": 36,
               "right": 32
             },
             "col": 24
@@ -12376,9 +13144,9 @@
             "text": "05:20 - 08:05 (inc. 10 min. break)",
             "AM_PM": "PM",
             "position": {
-              "top": 31,
+              "top": 36,
               "left": 34,
-              "bottom": 31,
+              "bottom": 36,
               "right": 42
             },
             "col": 34
