@@ -6299,7 +6299,7 @@
         },
         {
           "col": 4,
-          "text": "Resre",
+          "text": "Reserved by Ms. Tajiya",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -6312,7 +6312,7 @@
         },
         {
           "col": 9,
-          "text": "resereved",
+          "text": "Reserved by Ms. Tajiya",
           "bgColor": "#ffffff",
           "fgColor": "#ffffff",
           "position": {
@@ -6320,6 +6320,58 @@
             "left": 9,
             "bottom": 20,
             "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved by Ms. Tajiya",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 14,
+            "bottom": 20,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved by Ms. Tajiya",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 19,
+            "bottom": 20,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved by Ms. Tajiya",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 24,
+            "bottom": 20,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved by Ms. Tajiya",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 20,
+            "left": 29,
+            "bottom": 20,
+            "right": 32
           },
           "type": "ClassRoom"
         }
@@ -6353,6 +6405,84 @@
             "right": 2
           },
           "type": "RoomName"
+        },
+        {
+          "col": 4,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 4,
+            "bottom": 21,
+            "right": 7
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 9,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 9,
+            "bottom": 21,
+            "right": 12
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 14,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 14,
+            "bottom": 21,
+            "right": 17
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 19,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 19,
+            "bottom": 21,
+            "right": 22
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 24,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 24,
+            "bottom": 21,
+            "right": 27
+          },
+          "type": "ClassRoom"
+        },
+        {
+          "col": 29,
+          "text": "Reserved for Sir Imran",
+          "bgColor": "#ffffff",
+          "fgColor": "#ffffff",
+          "position": {
+            "top": 21,
+            "left": 29,
+            "bottom": 21,
+            "right": 32
+          },
+          "type": "ClassRoom"
         }
       ]
     },
