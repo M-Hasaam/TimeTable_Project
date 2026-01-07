@@ -91,7 +91,7 @@
     "data": [
       {
         "col": 1,
-        "text": "6",
+        "text": "4",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -103,12 +103,24 @@
       },
       {
         "col": 2,
-        "text": "Map",
-        "bgColor": "#f8faf8",
-        "fgColor": "#f8faf8",
+        "text": "",
+        "bgColor": "#38761d",
+        "fgColor": "#38761d",
         "position": {
           "top": 5,
           "left": 2,
+          "bottom": 5,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "",
+        "bgColor": "#38761d",
+        "fgColor": "#38761d",
+        "position": {
+          "top": 5,
+          "left": 3,
           "bottom": 5,
           "right": 3
         }
@@ -116,12 +128,12 @@
       {
         "col": 4,
         "text": "",
-        "bgColor": "#f8faf8",
-        "fgColor": "#f8faf8",
+        "bgColor": "#38761d",
+        "fgColor": "#38761d",
         "position": {
           "top": 5,
           "left": 4,
-          "bottom": 22,
+          "bottom": 5,
           "right": 4
         }
       }
@@ -132,7 +144,7 @@
     "data": [
       {
         "col": 1,
-        "text": "7",
+        "text": "6",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -144,26 +156,26 @@
       },
       {
         "col": 2,
-        "text": "Classrooms/Labs",
-        "bgColor": "#000000",
-        "fgColor": "#000000",
+        "text": "Map",
+        "bgColor": "#f8faf8",
+        "fgColor": "#f8faf8",
         "position": {
           "top": 6,
           "left": 2,
           "bottom": 6,
-          "right": 2
+          "right": 3
         }
       },
       {
-        "col": 3,
-        "text": "Location",
-        "bgColor": "#000000",
-        "fgColor": "#000000",
+        "col": 4,
+        "text": "",
+        "bgColor": "#f8faf8",
+        "fgColor": "#f8faf8",
         "position": {
           "top": 6,
-          "left": 3,
-          "bottom": 6,
-          "right": 3
+          "left": 4,
+          "bottom": 23,
+          "right": 4
         }
       }
     ]
@@ -173,7 +185,7 @@
     "data": [
       {
         "col": 1,
-        "text": "8",
+        "text": "7",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -185,9 +197,9 @@
       },
       {
         "col": 2,
-        "text": "C-301 to C-311",
-        "bgColor": "#ff9900",
-        "fgColor": "#ff9900",
+        "text": "Classrooms/Labs",
+        "bgColor": "#000000",
+        "fgColor": "#000000",
         "position": {
           "top": 7,
           "left": 2,
@@ -197,9 +209,9 @@
       },
       {
         "col": 3,
-        "text": "3rd Floor, Block-C",
-        "bgColor": "#ff9900",
-        "fgColor": "#ff9900",
+        "text": "Location",
+        "bgColor": "#000000",
+        "fgColor": "#000000",
         "position": {
           "top": 7,
           "left": 3,
@@ -214,7 +226,7 @@
     "data": [
       {
         "col": 1,
-        "text": "9",
+        "text": "8",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -226,7 +238,7 @@
       },
       {
         "col": 2,
-        "text": "C-401-C-410",
+        "text": "C-301 to C-311",
         "bgColor": "#ff9900",
         "fgColor": "#ff9900",
         "position": {
@@ -238,7 +250,7 @@
       },
       {
         "col": 3,
-        "text": "4th Floor, Block-C",
+        "text": "3rd Floor, Block-C",
         "bgColor": "#ff9900",
         "fgColor": "#ff9900",
         "position": {
@@ -255,7 +267,7 @@
     "data": [
       {
         "col": 1,
-        "text": "10",
+        "text": "9",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -267,7 +279,7 @@
       },
       {
         "col": 2,
-        "text": "C-110",
+        "text": "C-401-C-410",
         "bgColor": "#ff9900",
         "fgColor": "#ff9900",
         "position": {
@@ -279,7 +291,7 @@
       },
       {
         "col": 3,
-        "text": "1st Floor, Block-C",
+        "text": "4th Floor, Block-C",
         "bgColor": "#ff9900",
         "fgColor": "#ff9900",
         "position": {
@@ -296,7 +308,7 @@
     "data": [
       {
         "col": 1,
-        "text": "11",
+        "text": "10",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -308,9 +320,9 @@
       },
       {
         "col": 2,
-        "text": "D-301 to D-316",
-        "bgColor": "#00ff00",
-        "fgColor": "#00ff00",
+        "text": "C-110",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
         "position": {
           "top": 10,
           "left": 2,
@@ -320,9 +332,9 @@
       },
       {
         "col": 3,
-        "text": "3rd Floor, Block-D",
-        "bgColor": "#00ff00",
-        "fgColor": "#00ff00",
+        "text": "1st Floor, Block-C",
+        "bgColor": "#ff9900",
+        "fgColor": "#ff9900",
         "position": {
           "top": 10,
           "left": 3,
@@ -337,7 +349,7 @@
     "data": [
       {
         "col": 1,
-        "text": "12",
+        "text": "11",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -349,7 +361,7 @@
       },
       {
         "col": 2,
-        "text": "D-401 to D-416",
+        "text": "D-301 to D-316",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -361,7 +373,7 @@
       },
       {
         "col": 3,
-        "text": "4th Floor, Block-D",
+        "text": "3rd Floor, Block-D",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -378,7 +390,7 @@
     "data": [
       {
         "col": 1,
-        "text": "13",
+        "text": "12",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -390,7 +402,7 @@
       },
       {
         "col": 2,
-        "text": "D-501 to D-506",
+        "text": "D-401 to D-416",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -402,7 +414,7 @@
       },
       {
         "col": 3,
-        "text": "5th Floor, Block-D",
+        "text": "4th Floor, Block-D",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -419,7 +431,7 @@
     "data": [
       {
         "col": 1,
-        "text": "14",
+        "text": "13",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -431,7 +443,7 @@
       },
       {
         "col": 2,
-        "text": "D-IT Labs (1 to 4)",
+        "text": "D-501 to D-506",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -443,7 +455,7 @@
       },
       {
         "col": 3,
-        "text": "2nd Floor, Block-D",
+        "text": "5th Floor, Block-D",
         "bgColor": "#00ff00",
         "fgColor": "#00ff00",
         "position": {
@@ -460,7 +472,7 @@
     "data": [
       {
         "col": 1,
-        "text": "15",
+        "text": "14",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -472,9 +484,9 @@
       },
       {
         "col": 2,
-        "text": "Margala Labs (1 to 4)",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
+        "text": "D-IT Labs (1 to 4)",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
         "position": {
           "top": 14,
           "left": 2,
@@ -484,9 +496,9 @@
       },
       {
         "col": 3,
-        "text": "2nd Floor, Block-C",
-        "bgColor": "#ffff00",
-        "fgColor": "#ffff00",
+        "text": "2nd Floor, Block-D",
+        "bgColor": "#00ff00",
+        "fgColor": "#00ff00",
         "position": {
           "top": 14,
           "left": 3,
@@ -501,7 +513,7 @@
     "data": [
       {
         "col": 1,
-        "text": "16",
+        "text": "15",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -513,7 +525,7 @@
       },
       {
         "col": 2,
-        "text": "Rawal Labs (1 & 4)",
+        "text": "Margala Labs (1 to 4)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -525,7 +537,7 @@
       },
       {
         "col": 3,
-        "text": "5th Floor, Block-C",
+        "text": "2nd Floor, Block-C",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -542,7 +554,7 @@
     "data": [
       {
         "col": 1,
-        "text": "17",
+        "text": "16",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -554,7 +566,7 @@
       },
       {
         "col": 2,
-        "text": "GPU Lab",
+        "text": "Rawal Labs (1 & 4)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -583,7 +595,7 @@
     "data": [
       {
         "col": 1,
-        "text": "18",
+        "text": "17",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -595,7 +607,7 @@
       },
       {
         "col": 2,
-        "text": "Rawal Lab (3)",
+        "text": "GPU Lab",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -607,7 +619,7 @@
       },
       {
         "col": 3,
-        "text": "2nd Floor, Block-B",
+        "text": "5th Floor, Block-C",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -624,7 +636,7 @@
     "data": [
       {
         "col": 1,
-        "text": "19",
+        "text": "18",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -636,7 +648,7 @@
       },
       {
         "col": 2,
-        "text": "Mehran Labs (1 & 2)",
+        "text": "Rawal Lab (3)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -648,7 +660,7 @@
       },
       {
         "col": 3,
-        "text": "3rd Floor, Block-A",
+        "text": "2nd Floor, Block-B",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -665,7 +677,7 @@
     "data": [
       {
         "col": 1,
-        "text": "20",
+        "text": "19",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -677,7 +689,7 @@
       },
       {
         "col": 2,
-        "text": "DLD Lab",
+        "text": "Mehran Labs (1 & 2)",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -689,7 +701,7 @@
       },
       {
         "col": 3,
-        "text": "2nd Floor, Block-B",
+        "text": "3rd Floor, Block-A",
         "bgColor": "#ffff00",
         "fgColor": "#ffff00",
         "position": {
@@ -706,7 +718,7 @@
     "data": [
       {
         "col": 1,
-        "text": "21",
+        "text": "20",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -718,9 +730,9 @@
       },
       {
         "col": 2,
-        "text": "Call Labs (1 & 2)",
-        "bgColor": "#ff00ff",
-        "fgColor": "#ff00ff",
+        "text": "DLD Lab",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
         "position": {
           "top": 20,
           "left": 2,
@@ -730,9 +742,9 @@
       },
       {
         "col": 3,
-        "text": "2nd Floor, Block-A",
-        "bgColor": "#ff00ff",
-        "fgColor": "#ff00ff",
+        "text": "2nd Floor, Block-B",
+        "bgColor": "#ffff00",
+        "fgColor": "#ffff00",
         "position": {
           "top": 20,
           "left": 3,
@@ -747,7 +759,7 @@
     "data": [
       {
         "col": 1,
-        "text": "22",
+        "text": "21",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -759,7 +771,7 @@
       },
       {
         "col": 2,
-        "text": "Call Lab (3)",
+        "text": "Call Labs (1 & 2)",
         "bgColor": "#ff00ff",
         "fgColor": "#ff00ff",
         "position": {
@@ -771,7 +783,7 @@
       },
       {
         "col": 3,
-        "text": "3rd Floor, Block A",
+        "text": "2nd Floor, Block-A",
         "bgColor": "#ff00ff",
         "fgColor": "#ff00ff",
         "position": {
@@ -788,7 +800,7 @@
     "data": [
       {
         "col": 1,
-        "text": "23",
+        "text": "22",
         "bgColor": null,
         "fgColor": null,
         "position": {
@@ -800,7 +812,7 @@
       },
       {
         "col": 2,
-        "text": "Auditorium",
+        "text": "Call Lab (3)",
         "bgColor": "#ff00ff",
         "fgColor": "#ff00ff",
         "position": {
@@ -812,13 +824,54 @@
       },
       {
         "col": 3,
-        "text": "Ground Floor, Block-A",
+        "text": "3rd Floor, Block A",
         "bgColor": "#ff00ff",
         "fgColor": "#ff00ff",
         "position": {
           "top": 22,
           "left": 3,
           "bottom": 22,
+          "right": 3
+        }
+      }
+    ]
+  },
+  {
+    "row": 22,
+    "data": [
+      {
+        "col": 1,
+        "text": "23",
+        "bgColor": null,
+        "fgColor": null,
+        "position": {
+          "top": 23,
+          "left": 1,
+          "bottom": 23,
+          "right": 1
+        }
+      },
+      {
+        "col": 2,
+        "text": "Auditorium",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 23,
+          "left": 2,
+          "bottom": 23,
+          "right": 2
+        }
+      },
+      {
+        "col": 3,
+        "text": "Ground Floor, Block-A",
+        "bgColor": "#ff00ff",
+        "fgColor": "#ff00ff",
+        "position": {
+          "top": 23,
+          "left": 3,
+          "bottom": 23,
           "right": 3
         }
       }
